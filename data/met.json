@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:00:38.992129+00:00",
+  "updatedAt": "2026-12-20T23:37:10.433061+00:00",
   "items": [
     {
       "id": "met-436535",
@@ -3359,6 +3359,336 @@
       "date": "dated 1759",
       "image": "https://images.metmuseum.org/CRDImages/aa/web-large/37.131.4_002Sept2014.jpg",
       "url": "https://www.metmuseum.org/art/collection/search/24648",
+      "type": "작품"
+    },
+    {
+      "id": "met-44967",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Horn-shaped drinking cup",
+      "artist": "",
+      "date": "5th century",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP252965.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/44967",
+      "type": "한국 작품"
+    },
+    {
+      "id": "met-44971",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Lid",
+      "artist": "",
+      "date": "5th–7th century",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/1991_479_19.JPG",
+      "url": "https://www.metmuseum.org/art/collection/search/44971",
+      "type": "한국 작품"
+    },
+    {
+      "id": "met-44975",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Cup with handle",
+      "artist": "",
+      "date": "5th–6th century",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/1991_479_23.JPG",
+      "url": "https://www.metmuseum.org/art/collection/search/44975",
+      "type": "한국 작품"
+    },
+    {
+      "id": "met-44987",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Box decorated with auspicious symbols",
+      "artist": "",
+      "date": "19th century",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP255501.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/44987",
+      "type": "한국 작품"
+    },
+    {
+      "id": "met-45432",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Moon jar",
+      "artist": "",
+      "date": "second half 18th century",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP231900.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/45432",
+      "type": "한국 작품"
+    },
+    {
+      "id": "met-47083",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Covered Incense Box",
+      "artist": "",
+      "date": "13th–14th century",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/62678.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/47083",
+      "type": "한국 작품"
+    },
+    {
+      "id": "met-48136",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Bowl with phoenixes",
+      "artist": "",
+      "date": "19th century",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP-41795-001.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/48136",
+      "type": "한국 작품"
+    },
+    {
+      "id": "met-10497",
+      "museum": "메트로폴리탄 미술관",
+      "title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+      "artist": "Thomas Cole",
+      "date": "1836",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-12550-001.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/10497",
+      "type": "작품"
+    },
+    {
+      "id": "met-10522",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Daniel Crommelin Verplanck",
+      "artist": "John Singleton Copley",
+      "date": "1771",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT58.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/10522",
+      "type": "작품"
+    },
+    {
+      "id": "met-107375",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Ensemble",
+      "artist": "",
+      "date": "ca. 1730",
+      "image": "https://images.metmuseum.org/CRDImages/ci/web-large/DP156471.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/107375",
+      "type": "작품"
+    },
+    {
+      "id": "met-1083",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Cabinet",
+      "artist": "Daniel Pabst",
+      "date": "ca. 1873–76",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT180.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/1083",
+      "type": "작품"
+    },
+    {
+      "id": "met-10830",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Elijah Boardman",
+      "artist": "Ralph Earl",
+      "date": "1789",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT60.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/10830",
+      "type": "작품"
+    },
+    {
+      "id": "met-10997",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Still Life—Violin and Music",
+      "artist": "William Michael Harnett",
+      "date": "1888",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT2046.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/10997",
+      "type": "작품"
+    },
+    {
+      "id": "met-11145",
+      "museum": "메트로폴리탄 미술관",
+      "title": "The Veteran in a New Field",
+      "artist": "Winslow Homer",
+      "date": "1865",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP102298.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/11145",
+      "type": "작품"
+    },
+    {
+      "id": "met-11311",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Lake George",
+      "artist": "John Frederick Kensett",
+      "date": "1869",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT84.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/11311",
+      "type": "작품"
+    },
+    {
+      "id": "met-11380",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Nocturne",
+      "artist": "John La Farge",
+      "date": "ca. 1885",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT256385.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/11380",
+      "type": "작품"
+    },
+    {
+      "id": "met-11417",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Washington Crossing the Delaware",
+      "artist": "Emanuel Leutze",
+      "date": "1851",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP215410.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/11417",
+      "type": "작품"
+    },
+    {
+      "id": "met-11859",
+      "museum": "메트로폴리탄 미술관",
+      "title": "The Broncho Buster",
+      "artist": "Frederic Remington",
+      "date": "1895, revised 1909, cast by November 1910",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP227346.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/11859",
+      "type": "작품"
+    },
+    {
+      "id": "met-12127",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Madame X (Virginie Amélie Avegno Gautreau)",
+      "artist": "John Singer Sargent",
+      "date": "1883–84",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-29006-001.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/12127",
+      "type": "작품"
+    },
+    {
+      "id": "met-13606",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Phebe Warner Coverlet",
+      "artist": "Sarah Furman Warner Williams",
+      "date": "ca. 1803",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT201.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/13606",
+      "type": "작품"
+    },
+    {
+      "id": "met-13747",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Embroidered Picture",
+      "artist": "Mary Wright",
+      "date": "ca. 1754",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT11595.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/13747",
+      "type": "작품"
+    },
+    {
+      "id": "met-1524",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Century Vase",
+      "artist": "Karl L. H. Müller",
+      "date": "1877",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP222293.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/1524",
+      "type": "작품"
+    },
+    {
+      "id": "met-15387",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Card table",
+      "artist": "Charles-Honoré Lannuier",
+      "date": "1817",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT3927.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/15387",
+      "type": "작품"
+    },
+    {
+      "id": "met-16584",
+      "museum": "메트로폴리탄 미술관",
+      "title": "George Washington",
+      "artist": "Gilbert Stuart",
+      "date": "begun 1795",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DT62.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/16584",
+      "type": "작품"
+    },
+    {
+      "id": "met-1662",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Side Chair",
+      "artist": "Benjamin Randolph",
+      "date": "ca. 1769",
+      "image": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-15536-001.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/1662",
+      "type": "작품"
+    },
+    {
+      "id": "met-193344",
+      "museum": "메트로폴리탄 미술관",
+      "title": "The Deluge",
+      "artist": "Valentin Bousch",
+      "date": "1531",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP-25230-001.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/193344",
+      "type": "작품"
+    },
+    {
+      "id": "met-194432",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Ewer (Brocca)",
+      "artist": "Medici Porcelain Manufactory",
+      "date": "ca. 1575–87",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP169163.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/194432",
+      "type": "작품"
+    },
+    {
+      "id": "met-195456",
+      "museum": "메트로폴리탄 미술관",
+      "title": "The Backgammon Players",
+      "artist": "Philip Webb",
+      "date": "1861",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP169654.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/195456",
+      "type": "작품"
+    },
+    {
+      "id": "met-198715",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Rolltop desk",
+      "artist": "David Roentgen",
+      "date": "ca. 1776–79",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP106652.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/198715",
+      "type": "작품"
+    },
+    {
+      "id": "met-199404",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Ewer from Burghley House, Lincolnshire",
+      "artist": "",
+      "date": "Chinese porcelain 1573– ca. 1585, British mounts ca. 1585",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DT568.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/199404",
+      "type": "작품"
+    },
+    {
+      "id": "met-199737",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Bowl with The Virgin and the Unicorn and arms of Matthias Corvinus and Beatrice of Aragon",
+      "artist": "",
+      "date": "probably ca. 1486–88",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP329019.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/199737",
+      "type": "작품"
+    },
+    {
+      "id": "met-201633",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Platter",
+      "artist": "Bernard Palissy",
+      "date": "last quarter 16th century",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP-34746-001.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/201633",
+      "type": "작품"
+    },
+    {
+      "id": "met-202614",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Winter",
+      "artist": "Jean Antoine Houdon",
+      "date": "1787",
+      "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP162240.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/202614",
       "type": "작품"
     }
   ]
