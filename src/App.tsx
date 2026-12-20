@@ -38,7 +38,7 @@ const today = () => new Date().toISOString().slice(0, 10);
 
 const SOURCE = (
   <p>
-    작품 자료와 이미지는 시카고 미술관 Art Institute of Chicago 공개 API 에서 가져옵니다. 자료는 CC0 이고 이미지는 공개 도메인 작품만 보여 줍니다.{' '}
+    공개 소장품과 전시 자료의 출처는 각 항목에서 확인합니다. 시카고 작품 검색은 Art Institute of Chicago 공개 API를 사용합니다.{' '}
     <a className="link" href="https://api.artic.edu/docs/">API 문서</a>
   </p>
 );
@@ -423,16 +423,17 @@ function About() {
       <Section title="지금 되는 것">
         <ul className="list-disc space-y-1 pl-5 text-sm">
           <li>공개 도메인 작품 검색과 작품 정보 보기</li>
-          <li>즐겨찾기와 감상 기록. 이 브라우저에만 저장됩니다</li>
+          <li>즐겨찾기와 감상 기록을 저장합니다. 로그인하면 계정에 동기화합니다.</li>
           <li>작품을 보고 작가 맞히기</li>
           <li>기록 파일로 내보내기와 불러오기</li>
           <li>구글 로그인과 자동 동기화, 회원 탈퇴. 로그인하지 않아도 모든 기능이 동작합니다</li>
         </ul>
       </Section>
       <Section title="자료 출처">
+        <p className="muted text-sm">박물관 카탈로그는 국립중앙박물관, 메트로폴리탄 미술관, 클리블랜드 미술관과 시카고 미술관의 공개 자료를 수집합니다. 각 항목에서 원본을 확인할 수 있습니다.</p>
         <KV
           rows={[
-            ['자료', <TextLink key="a" to="https://api.artic.edu/docs/">Art Institute of Chicago API</TextLink>],
+            ['시카고 작품 검색', <TextLink key="a" to="https://api.artic.edu/docs/">Art Institute of Chicago API</TextLink>],
             ['자료 조건', 'CC0. 작품 설명 description 필드만 CC BY 4.0 이라서 받지 않습니다'],
             ['이미지', '공개 도메인으로 표시된 작품만 IIIF 이미지 서버에서 직접 불러옵니다'],
             ['요청 제한', '익명 요청은 1분에 60번입니다. 같은 검색은 화면을 닫기 전까지 다시 묻지 않습니다'],

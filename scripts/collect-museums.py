@@ -27,13 +27,18 @@ def output(name, items):
     target = OUT / (name + '.json')
     if target.exists() and not name.endswith('-exhibitions'):
         old = json.loads(target.read_text()).get('items', [])
-        if len(items) < len(old):
-            items = list({v['id']:v for v in old + items}.values())
+        items = list({v['id']:v for v in old + items}.values())
     target.write_text(json.dumps({'updatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'items':items}, ensure_ascii=False, indent=2)+'\n')
     print(f'{name}: {len(items)}')
+def old_count(name):
+    path = OUT / (name + '.json')
+    return len(json.loads(path.read_text()).get('items', [])) if path.exists() else 0
+
 def nmk_collection():
     raw = get(NMK_ART)
-    for offset in (12, 24, 36, 48):
+    # Continue through the official collection listing on each successful daily batch.
+    start = max(12, (old_count('nmk-collection') // 12) * 12)
+    for offset in range(start, start + 60, 12):
         try:
             time.sleep(1)
             raw += get(NMK_ART + "?" + urlencode({"searchId":"search", "startCount":offset,"pageSize":12,"collectionViewCount":12}))
@@ -73,7 +78,18 @@ def aic():
             items.append({'id':'aic-'+str(obj['id']),'museum':'시카고 미술관','title':obj['title'],'artist':obj.get('artist_title') or '', 'date':obj.get('date_display') or '', 'image':'https://www.artic.edu/iiif/2/'+obj['image_id']+'/full/400,/0/default.jpg','url':'https://www.artic.edu/artworks/'+str(obj['id']),'type':'작품'})
     return items
 def cma():
-    objs=json.loads(get('https://openaccess-api.clevelandart.org/api/artworks/?limit=40&cc0=1&has_image=1')).get('data',[])
+    base = 'https://openaccess-api.clevelandart.org/api/artworks/?'
+    objs = []
+    start = old_count('cma')
+    for skip in range(start, start + 500, 100):
+        try:
+            batch = json.loads(get(base + urlencode({'limit': 100, 'skip': skip, 'cc0': 1, 'has_image': 1}))).get('data', [])
+        except Exception as e:
+            print('CMA page', skip, str(e)[:100])
+            break
+        objs.extend(batch)
+        if len(batch) < 100: break
+        time.sleep(1)
     items=[]
     for obj in objs:
         image=(obj.get('images') or {}).get('web') or {}

@@ -35,16 +35,22 @@ jobs:
           elif [ "${{ github.event_name }}" = "push" ]; then
             node scripts/check-commits.mjs "${{ github.event.before }}" "${{ github.sha }}"
           fi
-      - name: Refresh public museum catalog
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+      - name: Restore previously published museum catalog
+        if: github.event_name != 'pull_request'
         run: |
           mkdir -p public/data
           if git fetch --depth=1 origin gh-pages; then
             for f in nmk-collection nmk-exhibitions met aic cma cma-exhibitions; do
-              git show FETCH_HEAD:data/$f.json > /tmp/museum-$f.json 2>/dev/null && cp /tmp/museum-$f.json public/data/$f.json || true
+              if git show FETCH_HEAD:data/$f.json > /tmp/museum-$f.json 2>/dev/null; then
+                if [ ! -f public/data/$f.json ] || [ "$(jq -r .updatedAt /tmp/museum-$f.json)" \> "$(jq -r .updatedAt public/data/$f.json)" ]; then
+                  cp /tmp/museum-$f.json public/data/$f.json
+                fi
+              fi
             done
           fi
-          python3 scripts/collect-museums.py
+      - name: Refresh public museum catalog
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 scripts/collect-museums.py
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
