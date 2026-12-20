@@ -1,0 +1,605 @@
+{
+  "updatedAt": "2026-12-20T08:11:40.815291+00:00",
+  "items": [
+    {
+      "id": "nmk-329",
+      "museum": "국립중앙박물관",
+      "title": "흑갈유 병 (黑褐釉甁)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=329",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-330",
+      "museum": "국립중앙박물관",
+      "title": "금동약사불입상 (金銅藥師佛立像)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=330",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-331",
+      "museum": "국립중앙박물관",
+      "title": "어미개와 강아지 (狗圖,이암 모견도)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=331",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-332",
+      "museum": "국립중앙박물관",
+      "title": "겨울 산수 (冬景山水圖)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=332",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-333",
+      "museum": "국립중앙박물관",
+      "title": "염거화상 탑명동판 탑본 (廉巨和尙塔銘銅板拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=333",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-334",
+      "museum": "국립중앙박물관",
+      "title": "천희오년 탑명 탑본 (天禧 五年 塔銘 拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=334",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-335",
+      "museum": "국립중앙박물관",
+      "title": "금동 약사불 입상 (金銅 藥師佛 立像)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=335",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-338",
+      "museum": "국립중앙박물관",
+      "title": "금동 약사불 입상 (金銅 藥師佛 立像)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=338",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-339",
+      "museum": "국립중앙박물관",
+      "title": "금동 석가불 입상 (金銅佛 立像)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=339",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-340",
+      "museum": "국립중앙박물관",
+      "title": "청동 공양탑 (靑銅 小塔)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=340",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-341",
+      "museum": "국립중앙박물관",
+      "title": "황초령진흥왕순수비기 (黃草嶺眞興王巡狩碑記(咸興))",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=341",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-342",
+      "museum": "국립중앙박물관",
+      "title": "고달사 원종대사 찬유 탑비 탑본 (高達寺元宗大師慧眞塔碑銘 拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=342",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-343",
+      "museum": "국립중앙박물관",
+      "title": "신륵사 보제선사 사리석당기 (神勒寺 普濟禪師 舍利石幢記)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=343",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-344",
+      "museum": "국립중앙박물관",
+      "title": "쌍계사 진감선사비명 탑본 (雙磎寺眞鑑禪師碑銘拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=344",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-345",
+      "museum": "국립중앙박물관",
+      "title": "황산대첩비명 탑본 (荒山大捷碑銘拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=345",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-346",
+      "museum": "국립중앙박물관",
+      "title": "백두산정계비 탑본 (白頭山定界碑拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=346",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-347",
+      "museum": "국립중앙박물관",
+      "title": "석조약사불좌상 (石造藥師佛坐像, 경주 남산 삼릉곡 석조약사여래좌상)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=347",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-348",
+      "museum": "국립중앙박물관",
+      "title": "감산사 석조미륵보살입상 (국보 경주 감산사 석조 미륵보살 입상(1962), 慶州 甘山寺 石造彌勒菩薩立像)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=348",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-349",
+      "museum": "국립중앙박물관",
+      "title": "감산사 석조아미타불입상 (국보 경주 감산사 석조아미타여래입상(1962), 慶州 甘山寺 石造阿彌陀如來立像)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=349",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-350",
+      "museum": "국립중앙박물관",
+      "title": "청자 음각 모란 상감 보자기무늬 뚜껑 매병 (보물 청자 음각 모란 상감 보자기문 유개 매병(1963), 靑磁...",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=350",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-351",
+      "museum": "국립중앙박물관",
+      "title": "청자 상감 구름 학 무늬 네귀 항아리 (靑磁 象嵌 雲鶴文 四耳壺)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=351",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-352",
+      "museum": "국립중앙박물관",
+      "title": "조태억 초상 (趙泰億 肖像)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=352",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-353",
+      "museum": "국립중앙박물관",
+      "title": "흑유 주전자 (天目釉蓋付水注)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=353",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-354",
+      "museum": "국립중앙박물관",
+      "title": "청자 상감 연꽃 넝쿨 무늬 합 (靑磁 象嵌 蓮唐草文 盒)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=354",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-355",
+      "museum": "국립중앙박물관",
+      "title": "백자 철화 포도 원숭이무늬 항아리 (국보 백자 철화포도원숭이문 항아리(1962), 白磁 鐵畵葡萄猿文 壺)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=355",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-356",
+      "museum": "국립중앙박물관",
+      "title": "산수 그림 (山水圖)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=356",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-357",
+      "museum": "국립중앙박물관",
+      "title": "눈속에 매화를 찾아 (雪中探梅圖)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=357",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-358",
+      "museum": "국립중앙박물관",
+      "title": "청자 철채 퇴화 잎무늬 매병 (보물 청자 철채퇴화삼엽문 매병(1963), 靑磁 鐵彩堆花蔘葉文 梅甁)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=358",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-359",
+      "museum": "국립중앙박물관",
+      "title": "천산(天山)에서의 수렵 (천산대렵도,天山大獵圖)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=359",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-360",
+      "museum": "국립중앙박물관",
+      "title": "청자 상감 모란 줄기 무늬 기름병 (靑磁 象嵌 牡丹折枝文 油甁)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=360",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-361",
+      "museum": "국립중앙박물관",
+      "title": "흑유 완 (天目釉碗)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=361",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-362",
+      "museum": "국립중앙박물관",
+      "title": "야은 길재가 썼다고 전해지는 글씨 (傳 吉再 筆 七言絶句)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=362",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-363",
+      "museum": "국립중앙박물관",
+      "title": "꽃과 풀벌레 (花卉草蟲圖)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=363",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-367",
+      "museum": "국립중앙박물관",
+      "title": "흥법사지 진공대사탑비 탑본 (興法寺址 眞空大師 塔碑 拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=367",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-368",
+      "museum": "국립중앙박물관",
+      "title": "영통사 대각국사비 탑본 (靈通寺 大覺國師 碑拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=368",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-369",
+      "museum": "국립중앙박물관",
+      "title": "초방원 진흥왕비 탑본 (草房院眞興王碑拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=369",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-370",
+      "museum": "국립중앙박물관",
+      "title": "대당평일백제비 탑본 (大唐平日百濟碑拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=370",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-371",
+      "museum": "국립중앙박물관",
+      "title": "청자 음각 모란 무늬 사각 접시 (靑磁 陰刻 牡丹文 方形 皿)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=371",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-372",
+      "museum": "국립중앙박물관",
+      "title": "청동 은입사 물가풍경무늬 정병 (국보 청동 은입사 포류수금문 정병(1962), 靑銅銀入絲蒲柳水禽文淨甁)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=372",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-373",
+      "museum": "국립중앙박물관",
+      "title": "물을 바라보는 선비 (高士觀水圖,고사관수도)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=373",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-376",
+      "museum": "국립중앙박물관",
+      "title": "원교 이광사가 쓴 오언시 (李匡師 書 五言絶句)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=376",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-377",
+      "museum": "국립중앙박물관",
+      "title": "단속사 신행선사비 탑본 (斷俗寺神行禪師碑拓本)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=377",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-378",
+      "museum": "국립중앙박물관",
+      "title": "청동 모란 무늬 거울 (靑銅 牧丹文 鏡)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=378",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-379",
+      "museum": "국립중앙박물관",
+      "title": "청동 봉황 무늬 손잡이 거울 (靑銅 鳳凰文 柄鏡)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=379",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-380",
+      "museum": "국립중앙박물관",
+      "title": "청동 종 모양 매다는 거울 (靑銅 鍾形 懸鏡)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=380",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-381",
+      "museum": "국립중앙박물관",
+      "title": "「귀를 씻는 허유」 이야기가 그려진 거울 (許由洗耳 故事文 靑銅 鏡)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=381",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-382",
+      "museum": "국립중앙박물관",
+      "title": "임진년에 만든 작은 활자 (壬辰字小字)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=382",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-383",
+      "museum": "국립중앙박물관",
+      "title": "정리자 활자 (整理字大字)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=383",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-384",
+      "museum": "국립중앙박물관",
+      "title": "철활자 (鐵活字大字)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=384",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-385",
+      "museum": "국립중앙박물관",
+      "title": "철 활자 (鐵 活字 小字)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=385",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-386",
+      "museum": "국립중앙박물관",
+      "title": "임진자 활자판 (식자판, 植字版)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=386",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-387",
+      "museum": "국립중앙박물관",
+      "title": "산수그림 (山水圖)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=387",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-388",
+      "museum": "국립중앙박물관",
+      "title": "묘지 (墓表)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=388",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-389",
+      "museum": "국립중앙박물관",
+      "title": "연꽃 무늬 벽돌 (蓮花文方塼)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=389",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-390",
+      "museum": "국립중앙박물관",
+      "title": "손자국 무늬 벽돌 (手押形長方塼)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=390",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-391",
+      "museum": "국립중앙박물관",
+      "title": "금고 (瓦製古代金庫)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=391",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-392",
+      "museum": "국립중앙박물관",
+      "title": "명기 받침 (明器臺)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=392",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-393",
+      "museum": "국립중앙박물관",
+      "title": "명기 받침 (明器臺)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=393",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-395",
+      "museum": "국립중앙박물관",
+      "title": "조각물 단편 (彫刻物 斷片)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=395",
+      "type": "소장품"
+    },
+    {
+      "id": "nmk-396",
+      "museum": "국립중앙박물관",
+      "title": "항아리 (水甕)",
+      "artist": "",
+      "date": "",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?schM=view&searchId=search&relicId=396",
+      "type": "소장품"
+    }
+  ]
+}

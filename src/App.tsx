@@ -2,13 +2,15 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, Route, Routes, useParams, useSearchParams } from 'react-router-dom';
 import { Layout } from './Layout';
 import { LoginPage } from './LoginPage';
+import { PublicCatalogue } from './PublicCatalogue';
 import { startAutoSync } from './sync';
 import { isArrayOf, isNum, isObj, isStr, newId, useStored } from './store';
 import { Field, KV, Note, PageHeader, Planned, Section, Segmented, TextLink } from './ui';
 import { artworkPage, buildQuestion, seeded, detail, imageUrl, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
 
 const NAV = [
-  { to: '/', label: '둘러보기' },
+  { to: '/', label: '박물관 둘러보기' },
+  { to: '/aic', label: '시카고 작품 검색' },
   { to: '/favorites', label: '즐겨찾기' },
   { to: '/journal', label: '감상 기록' },
   { to: '/quiz', label: '작가 퀴즈' },
@@ -56,7 +58,8 @@ export function App() {
   return (
     <Layout title="Art Lab" nav={NAV} footer={SOURCE}>
       <Routes>
-        <Route path="/" element={<Browse isFaved={isFaved} toggleFav={toggleFav} />} />
+        <Route path="/" element={<PublicCatalogue />} />
+        <Route path="/aic" element={<Browse isFaved={isFaved} toggleFav={toggleFav} />} />
         <Route path="/a/:id" element={<Detail isFaved={isFaved} toggleFav={toggleFav} entries={entries} addEntry={(e) => setEntries((l) => [e, ...l])} />} />
         <Route path="/favorites" element={<Favorites favs={favs} remove={(id) => setFavs((l) => l.filter((f) => f.id !== id))} />} />
         <Route path="/journal" element={<JournalPage entries={entries} remove={(id) => setEntries((l) => l.filter((e) => e.id !== id))} />} />

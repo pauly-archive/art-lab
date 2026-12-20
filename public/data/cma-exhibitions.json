@@ -1,0 +1,275 @@
+{
+  "updatedAt": "2026-12-20T08:13:26.432852+00:00",
+  "items": [
+    {
+      "id": "cma-exhi-692703",
+      "museum": "클리블랜드 미술관",
+      "title": "Courtly Magnificence: Philip the Good of Burgundy and Isabella of Portugal, 1419–1467",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-10-24~2028-02-06",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/692703",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-700587",
+      "museum": "클리블랜드 미술관",
+      "title": "Masterworks by Impressionists from the Norton Simon Museum",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-10-24~2028-03-12",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/700587",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-712725",
+      "museum": "클리블랜드 미술관",
+      "title": "Disegno: Italian Drawing Before 1700",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-10-03~2028-02-13",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/712725",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-684444",
+      "museum": "클리블랜드 미술관",
+      "title": "Named and Unnamed: The Paradox of the Ancient Greek Artist",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-09-05~2028-01-09",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/684444",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-720545",
+      "museum": "클리블랜드 미술관",
+      "title": "Shadows of Time: Photographs of Ruins and Monuments",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-08-15~2028-01-02",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/720545",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-701151",
+      "museum": "클리블랜드 미술관",
+      "title": "Precious Fabrics: Cultural Exchange Along the Silk Roads, 600s–800s",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-04-25~2027-09-12",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/701151",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-714795",
+      "museum": "클리블랜드 미술관",
+      "title": "Surrealism at Atelier 17",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-04-18~2027-09-19",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/714795",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-718624",
+      "museum": "클리블랜드 미술관",
+      "title": "South Asian Art and Music",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-02-28~2027-09-05",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/718624",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-716101",
+      "museum": "클리블랜드 미술관",
+      "title": "Beyond Reality: The Photographs of John Gutmann",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-02-14~2027-07-25",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/716101",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-719271",
+      "museum": "클리블랜드 미술관",
+      "title": "Swahili Style: Arts from Coastal Eastern Africa",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-02-14~2030-01-27",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/719271",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-720908",
+      "museum": "클리블랜드 미술관",
+      "title": "Allora & Calzadilla’s “The Great Silence”",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2027-01-12~2027-06-27",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/720908",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-718855",
+      "museum": "클리블랜드 미술관",
+      "title": "Native North American Textiles",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-12-20~2027-12-05",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/718855",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-718856",
+      "museum": "클리블랜드 미술관",
+      "title": "Ancient Andean Textiles",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-12-20~2027-12-05",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/718856",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-666200",
+      "museum": "클리블랜드 미술관",
+      "title": "Stunning Patterns: Woven Textiles from Madagascar’s Merina Kingdom",
+      "artist": "Kristen Windmuller-Luna",
+      "date": "2026-12-06~2027-11-07",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/666200",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-705729",
+      "museum": "클리블랜드 미술관",
+      "title": "Print Revolutions: Chinese Impressions, 1630s–1960s",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-11-15~2027-04-04",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/705729",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-710916",
+      "museum": "클리블랜드 미술관",
+      "title": "Furnishing American Synagogues: Jewish Ceremonial Art from the Jewish Museum, New York",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-11-01~2027-10-24",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/710916",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-677239",
+      "museum": "클리블랜드 미술관",
+      "title": "Juste-Aurèle Meissonnier: Rococo Goldsmith in Focus",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-10-25~2027-03-14",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/677239",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-709414",
+      "museum": "클리블랜드 미술관",
+      "title": "Provenance: Journeys of Korean Art (part 2)",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-10-23~2027-05-02",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/709414",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-686413",
+      "museum": "클리블랜드 미술관",
+      "title": "Ten Kings of Hell: The Afterlife in Medieval Korea",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-10-11~2027-01-03",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/686413",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-540653",
+      "museum": "클리블랜드 미술관",
+      "title": "Painting the French Riviera",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-10-02~2027-07-11",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/540653",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-699057",
+      "museum": "클리블랜드 미술관",
+      "title": "Spectacular Freedom: Andrew Wyeth and the Modern American Watercolor",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-09-20~2027-07-18",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/699057",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-699635",
+      "museum": "클리블랜드 미술관",
+      "title": "The Gift: Emma Amos with Friends",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-09-13~2027-01-24",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/699635",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-703224",
+      "museum": "클리블랜드 미술관",
+      "title": "Roots of Divinity: Christ’s Family Tree in Northern European Medieval Art",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-09-06~2027-08-08",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/703224",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-707773",
+      "museum": "클리블랜드 미술관",
+      "title": "Art of Pahari India",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-08-30~2027-02-21",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/707773",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-698718",
+      "museum": "클리블랜드 미술관",
+      "title": "Sky Hopinka’s “Visions of an Island”",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-08-11~2027-01-10",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/698718",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-705279",
+      "museum": "클리블랜드 미술관",
+      "title": "ArtLens Reimagined: The Intersection of Art, Technology, and Innovation",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-07-23~2031-09-01",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/705279",
+      "type": "전시"
+    },
+    {
+      "id": "cma-exhi-705668",
+      "museum": "클리블랜드 미술관",
+      "title": "“Bunjin” in Japanese Art",
+      "artist": "The Cleveland Museum of Art",
+      "date": "2026-06-21~2027-06-20",
+      "image": "",
+      "url": "https://openaccess-api.clevelandart.org/api/exhibitions/705668",
+      "type": "전시"
+    }
+  ]
+}

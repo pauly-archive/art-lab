@@ -5,6 +5,8 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: "20 20 * * *"
 
 permissions:
   contents: read
@@ -33,6 +35,16 @@ jobs:
           elif [ "${{ github.event_name }}" = "push" ]; then
             node scripts/check-commits.mjs "${{ github.event.before }}" "${{ github.sha }}"
           fi
+      - name: Refresh public museum catalog
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          mkdir -p public/data
+          if git fetch --depth=1 origin gh-pages; then
+            for f in nmk-collection nmk-exhibitions met aic cma cma-exhibitions; do
+              git show FETCH_HEAD:data/$f.json > /tmp/museum-$f.json 2>/dev/null && cp /tmp/museum-$f.json public/data/$f.json || true
+            done
+          fi
+          python3 scripts/collect-museums.py
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test

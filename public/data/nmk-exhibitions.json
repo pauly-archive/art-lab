@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2026-12-20T08:09:25.963207+00:00",
+  "items": [
+    {
+      "id": "nmk-exhi-3763677",
+      "museum": "국립중앙박물관",
+      "title": "마리 앙투아네트 스타일",
+      "artist": "특별전시실2",
+      "date": "2026-12-18~2027-03-31",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=view&menuId=current&exhiSpThemId=3763677&listType=list",
+      "type": "전시"
+    },
+    {
+      "id": "nmk-exhi-3763678",
+      "museum": "국립중앙박물관",
+      "title": "모던 아트의 탄생 - 스위스 쿤스트하우스 취리히 소장품 특별전",
+      "artist": "특별전시실 1",
+      "date": "2026-11-27~2027-04-18",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=view&menuId=current&exhiSpThemId=3763678&listType=list",
+      "type": "전시"
+    },
+    {
+      "id": "nmk-exhi-3832496",
+      "museum": "국립중앙박물관",
+      "title": "천년의 봉인을 열다-돈황 불교 사경 소장품 특별공개",
+      "artist": "상설전시관 3층 세계문화관 중앙아시아실",
+      "date": "2026-10-23~2027-01-24",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=view&menuId=current&exhiSpThemId=3832496&listType=list",
+      "type": "전시"
+    },
+    {
+      "id": "nmk-exhi-3888807",
+      "museum": "국립중앙박물관",
+      "title": "아는 사람만 아는 문인화가, 이인상",
+      "artist": "서화1실(202-1호) 일부",
+      "date": "2026-11-27~2027-03-14",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=view&menuId=current&exhiSpThemId=3888807&listType=list",
+      "type": "전시"
+    },
+    {
+      "id": "nmk-exhi-3901448",
+      "museum": "국립중앙박물관",
+      "title": "아름다움을 나누는 마음-새로 맞이한 기증유물전 3",
+      "artist": "기증 4실(상설전시관 2층 205호)",
+      "date": "2026-11-23~2027-03-28",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=view&menuId=current&exhiSpThemId=3901448&listType=list",
+      "type": "전시"
+    },
+    {
+      "id": "nmk-exhi-3588283",
+      "museum": "국립중앙박물관",
+      "title": "분청사기·백자실 주제전시 <사계절 푸른 대나무, 도자기에 담다>",
+      "artist": "국립중앙박물관 상설전시실 3층 조각·공예관 분청사기·백자실",
+      "date": "2026-06-23~2027-01-31",
+      "image": "",
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?schM=view&menuId=current&exhiSpThemId=3588283&listType=list",
+      "type": "전시"
+    }
+  ]
+}
