@@ -1,0 +1,3005 @@
+{
+  "updatedAt": "2026-12-20T10:00:42.915995+00:00",
+  "items": [
+    {
+      "id": "aic-11",
+      "museum": "시카고 미술관",
+      "title": "Self-Portrait",
+      "artist": "Walter Shirlaw",
+      "date": "1878",
+      "image": "https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/11",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27992",
+      "museum": "시카고 미술관",
+      "title": "A Sunday on La Grande Jatte — 1884",
+      "artist": "Georges Seurat",
+      "date": "1884–86, border added 1888–89",
+      "image": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27992",
+      "type": "작품"
+    },
+    {
+      "id": "aic-20684",
+      "museum": "시카고 미술관",
+      "title": "Paris Street; Rainy Day",
+      "artist": "Gustave Caillebotte",
+      "date": "1877",
+      "image": "https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/20684",
+      "type": "작품"
+    },
+    {
+      "id": "aic-9",
+      "museum": "시카고 미술관",
+      "title": "Interior of St. Mark's, Venice",
+      "artist": "David Dalhoff Neal",
+      "date": "1869",
+      "image": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/9",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16568",
+      "museum": "시카고 미술관",
+      "title": "Water Lilies",
+      "artist": "Claude Monet",
+      "date": "1906",
+      "image": "https://www.artic.edu/iiif/2/3c27b499-af56-f0d5-93b5-a7f2f1ad5813/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16568",
+      "type": "작품"
+    },
+    {
+      "id": "aic-28560",
+      "museum": "시카고 미술관",
+      "title": "The Bedroom",
+      "artist": "Vincent van Gogh",
+      "date": "1889",
+      "image": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/28560",
+      "type": "작품"
+    },
+    {
+      "id": "aic-863",
+      "museum": "시카고 미술관",
+      "title": "Pastoral Landscape with Ruins",
+      "artist": "Adriaen van de Velde",
+      "date": "1664",
+      "image": "https://www.artic.edu/iiif/2/a34d9d72-c4ec-0750-389e-a01215c9aab0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/863",
+      "type": "작품"
+    },
+    {
+      "id": "aic-94841",
+      "museum": "시카고 미술관",
+      "title": "The Song of the Lark",
+      "artist": "Jules Breton",
+      "date": "1884",
+      "image": "https://www.artic.edu/iiif/2/48b2de88-ba73-8e19-f448-d1cef4a1c847/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/94841",
+      "type": "작품"
+    },
+    {
+      "id": "aic-874",
+      "museum": "시카고 미술관",
+      "title": "Landscape",
+      "artist": "Jean Charles Cazin",
+      "date": "c. 1895",
+      "image": "https://www.artic.edu/iiif/2/3a34f988-f779-2e96-1786-8945b6b9c87d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/874",
+      "type": "작품"
+    },
+    {
+      "id": "aic-80607",
+      "museum": "시카고 미술관",
+      "title": "Self-Portrait",
+      "artist": "Vincent van Gogh",
+      "date": "1887",
+      "image": "https://www.artic.edu/iiif/2/47c5bcb8-62ef-e5d7-55e7-f5121f409a30/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/80607",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14655",
+      "museum": "시카고 미술관",
+      "title": "Two Sisters (On the Terrace)",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1881",
+      "image": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14655",
+      "type": "작품"
+    },
+    {
+      "id": "aic-898",
+      "museum": "시카고 미술관",
+      "title": "Unfinished Study of Sheep",
+      "artist": "Constant Troyon",
+      "date": "c. 1850",
+      "image": "https://www.artic.edu/iiif/2/e204d686-0e19-c10c-cf72-1000aae5be4a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/898",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111436",
+      "museum": "시카고 미술관",
+      "title": "The Basket of Apples",
+      "artist": "Paul Cezanne",
+      "date": "c. 1893",
+      "image": "https://www.artic.edu/iiif/2/52ac8996-3460-cf71-cb42-5c4d0aa29b74/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111436",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16571",
+      "museum": "시카고 미술관",
+      "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+      "artist": "Claude Monet",
+      "date": "1877",
+      "image": "https://www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16571",
+      "type": "작품"
+    },
+    {
+      "id": "aic-4",
+      "museum": "시카고 미술관",
+      "title": "Priest and Boy",
+      "artist": "Lawrence Carmichael Earle",
+      "date": "n.d.",
+      "image": "https://www.artic.edu/iiif/2/1753b638-d4fb-8e45-3db9-92dde7f053da/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/4",
+      "type": "작품"
+    },
+    {
+      "id": "aic-90048",
+      "museum": "시카고 미술관",
+      "title": "Distant View of Niagara Falls",
+      "artist": "Thomas Cole",
+      "date": "1830",
+      "image": "https://www.artic.edu/iiif/2/18092196-50ae-3ff1-9205-1b3110e966c3/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/90048",
+      "type": "작품"
+    },
+    {
+      "id": "aic-862",
+      "museum": "시카고 미술관",
+      "title": "Portrait of an Artist",
+      "artist": "Follower of Frans Hals",
+      "date": "1644",
+      "image": "https://www.artic.edu/iiif/2/c95d58bf-fe9e-e5bb-2c71-ab8bad984759/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/862",
+      "type": "작품"
+    },
+    {
+      "id": "aic-61128",
+      "museum": "시카고 미술관",
+      "title": "At the Moulin Rouge",
+      "artist": "Henri de Toulouse-Lautrec",
+      "date": "1892–95",
+      "image": "https://www.artic.edu/iiif/2/defb4004-b500-218d-3d9b-9a02423f097d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/61128",
+      "type": "작품"
+    },
+    {
+      "id": "aic-64818",
+      "museum": "시카고 미술관",
+      "title": "Stacks of Wheat (End of Summer)",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "image": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/64818",
+      "type": "작품"
+    },
+    {
+      "id": "aic-80084",
+      "museum": "시카고 미술관",
+      "title": "The Crucifixion",
+      "artist": "Francisco de Zurbarán",
+      "date": "1627",
+      "image": "https://www.artic.edu/iiif/2/c8ee825f-bc8c-c76b-1f05-5d692d9a6b47/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/80084",
+      "type": "작품"
+    },
+    {
+      "id": "aic-11723",
+      "museum": "시카고 미술관",
+      "title": "Woman at Her Toilette",
+      "artist": "Berthe Morisot",
+      "date": "1875–80",
+      "image": "https://www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/11723",
+      "type": "작품"
+    },
+    {
+      "id": "aic-8983",
+      "museum": "시카고 미술관",
+      "title": "Painting with Troika",
+      "artist": "Vasily Kandinsky",
+      "date": "January 18, 1911",
+      "image": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/8983",
+      "type": "작품"
+    },
+    {
+      "id": "aic-87088",
+      "museum": "시카고 미술관",
+      "title": "Water Lily Pond",
+      "artist": "Claude Monet",
+      "date": "1900",
+      "image": "https://www.artic.edu/iiif/2/8534685d-1102-e1e3-e194-94f6e925e8b0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/87088",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111442",
+      "museum": "시카고 미술관",
+      "title": "The Child's Bath",
+      "artist": "Mary Cassatt",
+      "date": "1893",
+      "image": "https://www.artic.edu/iiif/2/3b885ae0-4d46-5fe4-d70a-00474827f02c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111442",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14620",
+      "museum": "시카고 미술관",
+      "title": "Cliff Walk at Pourville",
+      "artist": "Claude Monet",
+      "date": "1882",
+      "image": "https://www.artic.edu/iiif/2/b0effb1c-ff23-bbaa-f809-9fd94e31c1a0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14620",
+      "type": "작품"
+    },
+    {
+      "id": "aic-154235",
+      "museum": "시카고 미술관",
+      "title": "The Girl by the Window",
+      "artist": "Edvard Munch",
+      "date": "1893",
+      "image": "https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/154235",
+      "type": "작품"
+    },
+    {
+      "id": "aic-87479",
+      "museum": "시카고 미술관",
+      "title": "The Assumption of the Virgin",
+      "artist": "Domenico Theotokópoulos, called El Greco",
+      "date": "1577–79",
+      "image": "https://www.artic.edu/iiif/2/47fd1564-93f5-f30b-7786-013421133b4a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/87479",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14598",
+      "museum": "시카고 미술관",
+      "title": "The Beach at Sainte-Adresse",
+      "artist": "Claude Monet",
+      "date": "1867",
+      "image": "https://www.artic.edu/iiif/2/95be2572-b53d-8e7b-abc9-10eb48d4fa5d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14598",
+      "type": "작품"
+    },
+    {
+      "id": "aic-869",
+      "museum": "시카고 미술관",
+      "title": "The Watermill with the Great Red Roof",
+      "artist": "Meindert Hobbema",
+      "date": "c. 1665",
+      "image": "https://www.artic.edu/iiif/2/237c25a2-6051-a8e7-1610-a01938d4deab/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/869",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16487",
+      "museum": "시카고 미술관",
+      "title": "The Bay of Marseille, Seen from L'Estaque",
+      "artist": "Paul Cezanne",
+      "date": "c. 1885",
+      "image": "https://www.artic.edu/iiif/2/d4ca6321-8656-3d3f-a362-2ee297b2b813/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16487",
+      "type": "작품"
+    },
+    {
+      "id": "aic-94840",
+      "museum": "시카고 미술관",
+      "title": "Young Woman at an Open Half-Door",
+      "artist": "Workshop of Rembrandt van Rijn",
+      "date": "1645",
+      "image": "https://www.artic.edu/iiif/2/91c51644-871f-cda9-82bb-94f4973ae339/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/94840",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14624",
+      "museum": "시카고 미술관",
+      "title": "Stacks of Wheat (End of Day, Autumn)",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "image": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14624",
+      "type": "작품"
+    },
+    {
+      "id": "aic-561",
+      "museum": "시카고 미술관",
+      "title": "The Family Concert",
+      "artist": "Jan Steen",
+      "date": "1666",
+      "image": "https://www.artic.edu/iiif/2/7f1ea423-7538-3bc7-3d4a-0766522ab62f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/561",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81537",
+      "museum": "시카고 미술관",
+      "title": "Bordighera",
+      "artist": "Claude Monet",
+      "date": "1884",
+      "image": "https://www.artic.edu/iiif/2/4d1b3ad0-14db-0d21-ad9f-17abb8bdfbb5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81537",
+      "type": "작품"
+    },
+    {
+      "id": "aic-8987",
+      "museum": "시카고 미술관",
+      "title": "Painting with Green Center",
+      "artist": "Vasily Kandinsky",
+      "date": "1913",
+      "image": "https://www.artic.edu/iiif/2/c68f33ec-feb1-5277-334b-b71ac15ae394/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/8987",
+      "type": "작품"
+    },
+    {
+      "id": "aic-66042",
+      "museum": "시카고 미술관",
+      "title": "Trompe-l'Oeil Still Life with a Flower Garland and a Curtain",
+      "artist": "Adriaen van der Spelt",
+      "date": "1658",
+      "image": "https://www.artic.edu/iiif/2/4a04138f-43d8-cd9f-5ac4-478cd8828210/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/66042",
+      "type": "작품"
+    },
+    {
+      "id": "aic-79349",
+      "museum": "시카고 미술관",
+      "title": "The Drinkers",
+      "artist": "Vincent van Gogh",
+      "date": "1890",
+      "image": "https://www.artic.edu/iiif/2/107958b1-8367-df7c-be17-bb3a076479d8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/79349",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16564",
+      "museum": "시카고 미술관",
+      "title": "Branch of the Seine near Giverny (Mist)",
+      "artist": "Claude Monet",
+      "date": "1897",
+      "image": "https://www.artic.edu/iiif/2/838d8c33-a3b4-68ea-587b-87ceec2011af/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16564",
+      "type": "작품"
+    },
+    {
+      "id": "aic-5848",
+      "museum": "시카고 미술관",
+      "title": "Landscape with Saint John on Patmos",
+      "artist": "Nicolas Poussin",
+      "date": "1640",
+      "image": "https://www.artic.edu/iiif/2/aa870b0d-5a1b-660a-6dc6-56c12109cf6e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/5848",
+      "type": "작품"
+    },
+    {
+      "id": "aic-59847",
+      "museum": "시카고 미술관",
+      "title": "Cupid Chastised",
+      "artist": "Bartolomeo Manfredi",
+      "date": "1613",
+      "image": "https://www.artic.edu/iiif/2/0f951635-312c-0829-451b-553f461c5518/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/59847",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14572",
+      "museum": "시카고 미술관",
+      "title": "The Millinery Shop",
+      "artist": "Hilaire Germain Edgar Degas",
+      "date": "1879-86",
+      "image": "https://www.artic.edu/iiif/2/6f513908-03cc-b974-633b-adfce56b7936/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14572",
+      "type": "작품"
+    },
+    {
+      "id": "aic-895",
+      "museum": "시카고 미술관",
+      "title": "Man with Lance Riding through the Snow",
+      "artist": "Adolphe Schreyer",
+      "date": "c. 1880",
+      "image": "https://www.artic.edu/iiif/2/fa96ef54-c3b1-8f4d-390a-219f7bc64c4a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/895",
+      "type": "작품"
+    },
+    {
+      "id": "aic-884",
+      "museum": "시카고 미술관",
+      "title": "Tiger Resting",
+      "artist": "Pierre Andrieu",
+      "date": "c. 1845",
+      "image": "https://www.artic.edu/iiif/2/1bc44619-6b1d-5398-cf41-f4af38f6e17f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/884",
+      "type": "작품"
+    },
+    {
+      "id": "aic-19336",
+      "museum": "시카고 미술관",
+      "title": "The Resurrection",
+      "artist": "Cecco del Caravaggio",
+      "date": "c. 1619-20",
+      "image": "https://www.artic.edu/iiif/2/a49c5ada-f461-d7d1-0f1b-468ac577a872/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/19336",
+      "type": "작품"
+    },
+    {
+      "id": "aic-883",
+      "museum": "시카고 미술관",
+      "title": "Wounded Lioness",
+      "artist": "Pierre Andrieu",
+      "date": "c. 1850",
+      "image": "https://www.artic.edu/iiif/2/565dd29f-6c02-3f31-3db2-46902059f047/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/883",
+      "type": "작품"
+    },
+    {
+      "id": "aic-876",
+      "museum": "시카고 미술관",
+      "title": "October Day",
+      "artist": "Jean Charles Cazin",
+      "date": "1890–93",
+      "image": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/876",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81558",
+      "museum": "시카고 미술관",
+      "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg)",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1879",
+      "image": "https://www.artic.edu/iiif/2/321c45f5-22a3-84a2-44cc-cf66642d4cf2/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81558",
+      "type": "작품"
+    },
+    {
+      "id": "aic-149778",
+      "museum": "시카고 미술관",
+      "title": "Allegory of Peace and War",
+      "artist": "Pompeo Girolamo Batoni",
+      "date": "1776",
+      "image": "https://www.artic.edu/iiif/2/92ad2a28-eac9-e358-6e3c-1c1cf39efd91/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/149778",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14586",
+      "museum": "시카고 미술관",
+      "title": "The Poet's Garden",
+      "artist": "Vincent van Gogh",
+      "date": "1888",
+      "image": "https://www.artic.edu/iiif/2/fa5aaa98-8095-07d6-3b7d-3dfccc518191/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14586",
+      "type": "작품"
+    },
+    {
+      "id": "aic-28862",
+      "museum": "시카고 미술관",
+      "title": "A Peasant Woman Digging in Front of Her Cottage",
+      "artist": "Vincent van Gogh",
+      "date": "c. 1885",
+      "image": "https://www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/28862",
+      "type": "작품"
+    },
+    {
+      "id": "aic-84709",
+      "museum": "시카고 미술관",
+      "title": "Still Life with Game Fowl",
+      "artist": "Juan Sánchez Cotán",
+      "date": "c. 1600–3",
+      "image": "https://www.artic.edu/iiif/2/f2021182-1302-f76f-97f1-4e7850030e3b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/84709",
+      "type": "작품"
+    },
+    {
+      "id": "aic-20199",
+      "museum": "시카고 미술관",
+      "title": "Final Study for \"Bathers at Asnières\"",
+      "artist": "Georges Seurat",
+      "date": "1883",
+      "image": "https://www.artic.edu/iiif/2/1db67905-d421-95bf-1e91-4b60dd776886/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/20199",
+      "type": "작품"
+    },
+    {
+      "id": "aic-889",
+      "museum": "시카고 미술관",
+      "title": "Barks Fleeing Before the Storm",
+      "artist": "Jules Dupré",
+      "date": "1870–75",
+      "image": "https://www.artic.edu/iiif/2/80df29cd-493f-23c0-3e51-4ddc38b3f34f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/889",
+      "type": "작품"
+    },
+    {
+      "id": "aic-497",
+      "museum": "시카고 미술관",
+      "title": "A Mother Feeding her Child (The Happy Mother)",
+      "artist": "Willem van Mieris",
+      "date": "1707",
+      "image": "https://www.artic.edu/iiif/2/a9a3e2fa-f7a4-2713-00ed-909062cb48d7/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/497",
+      "type": "작품"
+    },
+    {
+      "id": "aic-886",
+      "museum": "시카고 미술관",
+      "title": "Three Little Girls",
+      "artist": "Narcisse Virgile Diaz de la Peña",
+      "date": "c. 1870",
+      "image": "https://www.artic.edu/iiif/2/8b526140-7667-b1df-97bb-2d0f6e1be095/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/886",
+      "type": "작품"
+    },
+    {
+      "id": "aic-20579",
+      "museum": "시카고 미술관",
+      "title": "Hercules and the Lernaean Hydra",
+      "artist": "Gustave Moreau",
+      "date": "1875–76",
+      "image": "https://www.artic.edu/iiif/2/2ae64c8a-266d-470a-a25a-c83127564636/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/20579",
+      "type": "작품"
+    },
+    {
+      "id": "aic-144969",
+      "museum": "시카고 미술관",
+      "title": "The Interior of the Palm House on the Pfaueninsel Near Potsdam",
+      "artist": "Carl Blechen",
+      "date": "1834",
+      "image": "https://www.artic.edu/iiif/2/38bb6be4-223e-af7a-7e18-f9ad0c388d3c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/144969",
+      "type": "작품"
+    },
+    {
+      "id": "aic-4575",
+      "museum": "시카고 미술관",
+      "title": "Judith",
+      "artist": "Jan Sanders van Hemessen",
+      "date": "c. 1540",
+      "image": "https://www.artic.edu/iiif/2/5b9758c9-24ef-8661-fac0-c9a4229eefd4/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/4575",
+      "type": "작품"
+    },
+    {
+      "id": "aic-4783",
+      "museum": "시카고 미술관",
+      "title": "Poppy Field (Giverny)",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "image": "https://www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/4783",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16549",
+      "museum": "시카고 미술관",
+      "title": "Apples and Grapes",
+      "artist": "Claude Monet",
+      "date": "1880",
+      "image": "https://www.artic.edu/iiif/2/c12058f4-188f-c6ed-f0fe-52b32acfb296/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16549",
+      "type": "작품"
+    },
+    {
+      "id": "aic-4796",
+      "museum": "시카고 미술관",
+      "title": "Fishing Boats with Hucksters Bargaining for Fish",
+      "artist": "Joseph Mallord William Turner",
+      "date": "1837–38",
+      "image": "https://www.artic.edu/iiif/2/8641479e-c93e-f1a8-9925-19be061706da/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/4796",
+      "type": "작품"
+    },
+    {
+      "id": "aic-25825",
+      "museum": "시카고 미술관",
+      "title": "Woman at the Piano",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1875–76",
+      "image": "https://www.artic.edu/iiif/2/8f06717c-9ede-f22b-d13b-327a50c22f9c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/25825",
+      "type": "작품"
+    },
+    {
+      "id": "aic-20545",
+      "museum": "시카고 미술관",
+      "title": "Rocks at Port-Goulphar, Belle-Île",
+      "artist": "Claude Monet",
+      "date": "1886",
+      "image": "https://www.artic.edu/iiif/2/2765aee9-3d78-ec6c-5c66-a1d9dc8173f6/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/20545",
+      "type": "작품"
+    },
+    {
+      "id": "aic-44742",
+      "museum": "시카고 미술관",
+      "title": "Are They Thinking about the Grape? (Pensent-ils au raisin?)",
+      "artist": "François Boucher",
+      "date": "1747",
+      "image": "https://www.artic.edu/iiif/2/12662645-5164-4bb1-cfec-3517a4c9779c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/44742",
+      "type": "작품"
+    },
+    {
+      "id": "aic-95998",
+      "museum": "시카고 미술관",
+      "title": "Old Man with a Gold Chain",
+      "artist": "Rembrandt van Rijn",
+      "date": "1631",
+      "image": "https://www.artic.edu/iiif/2/3eaab3a3-2b47-9fdd-121c-050f6b8d9ccb/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/95998",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111656",
+      "museum": "시카고 미술관",
+      "title": "Pardon in Brittany",
+      "artist": "Gaston La Touche",
+      "date": "1896",
+      "image": "https://www.artic.edu/iiif/2/3fa3855e-d7e7-d2a4-0f95-a38268026bad/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111656",
+      "type": "작품"
+    },
+    {
+      "id": "aic-61616",
+      "museum": "시카고 미술관",
+      "title": "Oil Sketch for \"A Sunday on La Grande Jatte — 1884\"",
+      "artist": "Georges Seurat",
+      "date": "1884",
+      "image": "https://www.artic.edu/iiif/2/081be15c-8812-c174-eeb2-cf318a2e67cf/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/61616",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81539",
+      "museum": "시카고 미술관",
+      "title": "On the Bank of the Seine, Bennecourt",
+      "artist": "Claude Monet",
+      "date": "1868",
+      "image": "https://www.artic.edu/iiif/2/66f95ea3-a11a-1cf4-6599-d0a49bb25744/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81539",
+      "type": "작품"
+    },
+    {
+      "id": "aic-97933",
+      "museum": "시카고 미술관",
+      "title": "Water Lily Pond",
+      "artist": "Claude Monet",
+      "date": "1917–19",
+      "image": "https://www.artic.edu/iiif/2/7a23ad22-2044-6d7d-6315-9b101dadc559/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/97933",
+      "type": "작품"
+    },
+    {
+      "id": "aic-4887",
+      "museum": "시카고 미술관",
+      "title": "Irises",
+      "artist": "Claude Monet",
+      "date": "1914–17",
+      "image": "https://www.artic.edu/iiif/2/1f925e43-ff81-5ad7-da75-b28ea651c09f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/4887",
+      "type": "작품"
+    },
+    {
+      "id": "aic-15705",
+      "museum": "시카고 미술관",
+      "title": "Resting",
+      "artist": "Antonio Mancini",
+      "date": "c. 1887",
+      "image": "https://www.artic.edu/iiif/2/f117b976-3897-fbbd-7a1f-ac8a5ccbfa51/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/15705",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27943",
+      "museum": "시카고 미술관",
+      "title": "Mahana no atua (Day of the God)",
+      "artist": "Paul Gauguin",
+      "date": "1894",
+      "image": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27943",
+      "type": "작품"
+    },
+    {
+      "id": "aic-103139",
+      "museum": "시카고 미술관",
+      "title": "Waterloo Bridge, Gray Weather",
+      "artist": "Claude Monet",
+      "date": "1900",
+      "image": "https://www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/103139",
+      "type": "작품"
+    },
+    {
+      "id": "aic-154121",
+      "museum": "시카고 미술관",
+      "title": "Calf's Head and Ox Tongue",
+      "artist": "Gustave Caillebotte",
+      "date": "c. 1882",
+      "image": "https://www.artic.edu/iiif/2/0274aa9e-95d1-2a8e-12e3-2b09d7749b4f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/154121",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81533",
+      "museum": "시카고 미술관",
+      "title": "The Races at Longchamp",
+      "artist": "Édouard Manet",
+      "date": "1866",
+      "image": "https://www.artic.edu/iiif/2/e9ce5aca-4c34-c8dd-b8a1-91b3e3197211/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81533",
+      "type": "작품"
+    },
+    {
+      "id": "aic-44892",
+      "museum": "시카고 미술관",
+      "title": "Fish (Still Life)",
+      "artist": "Édouard Manet",
+      "date": "1864",
+      "image": "https://www.artic.edu/iiif/2/0cbe27e8-2fec-3445-bc48-ce40a8f2dc25/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/44892",
+      "type": "작품"
+    },
+    {
+      "id": "aic-885",
+      "museum": "시카고 미술관",
+      "title": "A Mounted Officer",
+      "artist": "Jean Baptiste Édouard Detaille",
+      "date": "1877",
+      "image": "https://www.artic.edu/iiif/2/9c1e2826-e79b-4b4d-73f9-2ba8c8b00180/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/885",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81557",
+      "museum": "시카고 미술관",
+      "title": "Seascape",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1879",
+      "image": "https://www.artic.edu/iiif/2/caf4fa39-e2e8-344a-542c-2d9a03ec9d4b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81557",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110673",
+      "museum": "시카고 미술관",
+      "title": "Mater Dolorosa (Sorrowing Virgin)",
+      "artist": "Workshop of Dieric Bouts",
+      "date": "c. 1490",
+      "image": "https://www.artic.edu/iiif/2/66c1797f-b87e-8736-cdf6-c490bd34863b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110673",
+      "type": "작품"
+    },
+    {
+      "id": "aic-20701",
+      "museum": "시카고 미술관",
+      "title": "Waterloo Bridge, Sunlight Effect",
+      "artist": "Claude Monet",
+      "date": "1903",
+      "image": "https://www.artic.edu/iiif/2/827d02ef-6765-9728-c07e-52ad22b73fd3/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/20701",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16584",
+      "museum": "시카고 미술관",
+      "title": "Houses of Parliament, London",
+      "artist": "Claude Monet",
+      "date": "1900–1",
+      "image": "https://www.artic.edu/iiif/2/03930df3-1e6c-eeca-8660-c0b22ca477ff/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16584",
+      "type": "작품"
+    },
+    {
+      "id": "aic-39560",
+      "museum": "시카고 미술관",
+      "title": "The Bathers",
+      "artist": "William Adolphe Bouguereau",
+      "date": "1884",
+      "image": "https://www.artic.edu/iiif/2/31f0a9a3-8a0d-44ed-6de8-66142b75c4c0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/39560",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16554",
+      "museum": "시카고 미술관",
+      "title": "The Artist's House at Argenteuil",
+      "artist": "Claude Monet",
+      "date": "1873",
+      "image": "https://www.artic.edu/iiif/2/7d533ed4-ff54-fa2c-64f4-2b16bfbb5880/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16554",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111318",
+      "museum": "시카고 미술관",
+      "title": "Stack of Wheat",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "image": "https://www.artic.edu/iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111318",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14556",
+      "museum": "시카고 미술관",
+      "title": "Auvers, Panoramic View",
+      "artist": "Paul Cezanne",
+      "date": "1873–75",
+      "image": "https://www.artic.edu/iiif/2/90bc0cec-0d4e-9af5-3912-52a082a428e5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14556",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81545",
+      "museum": "시카고 미술관",
+      "title": "Stacks of Wheat (Sunset, Snow Effect)",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "image": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81545",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16146",
+      "museum": "시카고 미술관",
+      "title": "Equestrienne (At the Cirque Fernando)",
+      "artist": "Henri de Toulouse-Lautrec",
+      "date": "1887–88",
+      "image": "https://www.artic.edu/iiif/2/65db9e21-83c3-1cc6-7240-1e1996d87f52/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16146",
+      "type": "작품"
+    },
+    {
+      "id": "aic-62042",
+      "museum": "시카고 미술관",
+      "title": "Still Life with Dead Game, Fruits, and Vegetables in a Market",
+      "artist": "Frans Snyders",
+      "date": "1614",
+      "image": "https://www.artic.edu/iiif/2/d9bde524-38b2-4262-3338-e4d06a50746d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/62042",
+      "type": "작품"
+    },
+    {
+      "id": "aic-9148",
+      "museum": "시카고 미술관",
+      "title": "Ballet Dancers",
+      "artist": "Henri de Toulouse-Lautrec",
+      "date": "1885–86",
+      "image": "https://www.artic.edu/iiif/2/43249182-2ef0-8d18-3d32-0b9af3606ed3/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/9148",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81512",
+      "museum": "시카고 미술관",
+      "title": "Interrupted Reading",
+      "artist": "Jean Baptiste Camille Corot",
+      "date": "c. 1870",
+      "image": "https://www.artic.edu/iiif/2/1c2d32a7-790c-501a-e124-00f28cf5052d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81512",
+      "type": "작품"
+    },
+    {
+      "id": "aic-20535",
+      "museum": "시카고 미술관",
+      "title": "Étretat: The Beach and the Falaise d'Amont",
+      "artist": "Claude Monet",
+      "date": "1885",
+      "image": "https://www.artic.edu/iiif/2/350b7e7f-e1d8-e58b-8890-0ef6b04afe18/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/20535",
+      "type": "작품"
+    },
+    {
+      "id": "aic-109314",
+      "museum": "시카고 미술관",
+      "title": "Fishing in Spring, the Pont de Clichy (Asnières)",
+      "artist": "Vincent van Gogh",
+      "date": "1887",
+      "image": "https://www.artic.edu/iiif/2/5512cee9-6d00-d01b-b0be-ac7843cc8f76/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/109314",
+      "type": "작품"
+    },
+    {
+      "id": "aic-53495",
+      "museum": "시카고 미술관",
+      "title": "A Witches' Sabbath",
+      "artist": "Cornelis Saftleven",
+      "date": "c. 1650",
+      "image": "https://www.artic.edu/iiif/2/8cd4328f-da34-dec3-00f5-5810a747c8e8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/53495",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16499",
+      "museum": "시카고 미술관",
+      "title": "Jesus Mocked by the Soldiers",
+      "artist": "Édouard Manet",
+      "date": "1865",
+      "image": "https://www.artic.edu/iiif/2/4d03ba14-a01a-d003-404a-cf3f9fb40ede/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16499",
+      "type": "작품"
+    },
+    {
+      "id": "aic-105466",
+      "museum": "시카고 미술관",
+      "title": "The Battle between the Gods and the Giants",
+      "artist": "Joachim Antonisz. Wtewael",
+      "date": "c. 1608",
+      "image": "https://www.artic.edu/iiif/2/8111acce-c8ce-2ef3-5f32-61cd63905c7d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/105466",
+      "type": "작품"
+    },
+    {
+      "id": "aic-193664",
+      "museum": "시카고 미술관",
+      "title": "The Captive Slave (Ira Aldridge)",
+      "artist": "John Philip Simpson",
+      "date": "1827",
+      "image": "https://www.artic.edu/iiif/2/5490fd49-dd52-4fd7-7d41-d871dcffae55/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/193664",
+      "type": "작품"
+    },
+    {
+      "id": "aic-62371",
+      "museum": "시카고 미술관",
+      "title": "Madame Cezanne in a Yellow Chair",
+      "artist": "Paul Cezanne",
+      "date": "1888–90",
+      "image": "https://www.artic.edu/iiif/2/4822cd01-44ac-041a-36b8-c0542377b750/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/62371",
+      "type": "작품"
+    },
+    {
+      "id": "aic-13487",
+      "museum": "시카고 미술관",
+      "title": "Young Spartan Girls Challenging Boys",
+      "artist": "Hilaire Germain Edgar Degas",
+      "date": "c. 1860",
+      "image": "https://www.artic.edu/iiif/2/ca2932b4-6c0c-5482-2ae5-8b74926d7b73/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/13487",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81555",
+      "museum": "시카고 미술관",
+      "title": "Lunch at the Restaurant Fournaise (The Rowers' Lunch)",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1875",
+      "image": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81555",
+      "type": "작품"
+    },
+    {
+      "id": "aic-15708",
+      "museum": "시카고 미술관",
+      "title": "Portrait of a Man with Gray Hair",
+      "artist": "Sir Henry Raeburn",
+      "date": "1810–20",
+      "image": "https://www.artic.edu/iiif/2/51a56e7e-ffa2-bb9e-7f16-99bc0b4b4d66/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/15708",
+      "type": "작품"
+    },
+    {
+      "id": "aic-896",
+      "museum": "시카고 미술관",
+      "title": "The Road to Market",
+      "artist": "Constant Troyon",
+      "date": "1858–59",
+      "image": "https://www.artic.edu/iiif/2/6aaa3537-abbf-f49e-877f-4d8e8e4d50c2/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/896",
+      "type": "작품"
+    },
+    {
+      "id": "aic-15468",
+      "museum": "시카고 미술관",
+      "title": "Saint George and the Dragon",
+      "artist": "Bernat Martorell",
+      "date": "1434–35",
+      "image": "https://www.artic.edu/iiif/2/8a0e4ac9-43ea-bc3e-884b-ee27f8a10501/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/15468",
+      "type": "작품"
+    },
+    {
+      "id": "aic-138",
+      "museum": "시카고 미술관",
+      "title": "Flower Girl in Holland",
+      "artist": "George Hitchcock",
+      "date": "1887",
+      "image": "https://www.artic.edu/iiif/2/e72305c9-1a1c-8a36-7450-582619366338/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/138",
+      "type": "작품"
+    },
+    {
+      "id": "aic-86998",
+      "museum": "시카고 미술관",
+      "title": "Sandvika, Norway",
+      "artist": "Claude Monet",
+      "date": "1895",
+      "image": "https://www.artic.edu/iiif/2/07d8dd31-d44b-85aa-ab09-ca51ee86f631/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/86998",
+      "type": "작품"
+    },
+    {
+      "id": "aic-146701",
+      "museum": "시카고 미술관",
+      "title": "Mountain Brook",
+      "artist": "Albert Bierstadt",
+      "date": "1863",
+      "image": "https://www.artic.edu/iiif/2/d55b0cfc-0716-d6cd-3b38-5742903ce046/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/146701",
+      "type": "작품"
+    },
+    {
+      "id": "aic-57996",
+      "museum": "시카고 미술관",
+      "title": "The Eruption of Vesuvius",
+      "artist": "Pierre-Jacques Volaire",
+      "date": "1771",
+      "image": "https://www.artic.edu/iiif/2/6a676ee7-39c0-0b88-c37e-36ba0c5e3065/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/57996",
+      "type": "작품"
+    },
+    {
+      "id": "aic-97910",
+      "museum": "시카고 미술관",
+      "title": "The Advance-Guard, or The Military Sacrifice (The Ambush)",
+      "artist": "Frederic Remington",
+      "date": "1890",
+      "image": "https://www.artic.edu/iiif/2/f1e03813-f9c7-f4f8-fbe8-a5eeae84fda4/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/97910",
+      "type": "작품"
+    },
+    {
+      "id": "aic-64920",
+      "museum": "시카고 미술관",
+      "title": "Tarquin and Lucretia",
+      "artist": "Tintoretto",
+      "date": "1578–80",
+      "image": "https://www.artic.edu/iiif/2/84bc6762-6a64-dde5-5dc3-ec31c75aa32b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/64920",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14664",
+      "museum": "시카고 미술관",
+      "title": "Moulin de la Galette",
+      "artist": "Henri de Toulouse-Lautrec",
+      "date": "1889",
+      "image": "https://www.artic.edu/iiif/2/156aaed6-fe3c-a13c-f39e-55f381205929/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14664",
+      "type": "작품"
+    },
+    {
+      "id": "aic-153799",
+      "museum": "시카고 미술관",
+      "title": "Woman Bathing Her Feet in a Brook",
+      "artist": "Camille Pissarro",
+      "date": "1895",
+      "image": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/153799",
+      "type": "작품"
+    },
+    {
+      "id": "aic-64957",
+      "museum": "시카고 미술관",
+      "title": "Grapes, Lemons, Pears, and Apples",
+      "artist": "Vincent van Gogh",
+      "date": "1887",
+      "image": "https://www.artic.edu/iiif/2/f11bd233-6cc3-4221-59eb-f7363be4119e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/64957",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14561",
+      "museum": "시카고 미술관",
+      "title": "The Vase of Tulips",
+      "artist": "Paul Cezanne",
+      "date": "c. 1890",
+      "image": "https://www.artic.edu/iiif/2/96f23681-9701-a668-5c3f-6ffa951f7ecc/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14561",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16544",
+      "museum": "시카고 미술관",
+      "title": "Charing Cross Bridge, London",
+      "artist": "Claude Monet",
+      "date": "1901",
+      "image": "https://www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16544",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27949",
+      "museum": "시카고 미술관",
+      "title": "Madame Roulin Rocking the Cradle (La berceuse)",
+      "artist": "Vincent van Gogh",
+      "date": "1889",
+      "image": "https://www.artic.edu/iiif/2/6f3ca8b9-fef6-edfc-a71c-3e7b471d5f6c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27949",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110507",
+      "museum": "시카고 미술관",
+      "title": "In the Sea",
+      "artist": "Arnold Böcklin",
+      "date": "1883",
+      "image": "https://www.artic.edu/iiif/2/fa81bfb9-5a07-5e3c-33b4-4efde68981c8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110507",
+      "type": "작품"
+    },
+    {
+      "id": "aic-21934",
+      "museum": "시카고 미술관",
+      "title": "Kitchen Scene",
+      "artist": "Diego Velázquez",
+      "date": "1618–20",
+      "image": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/21934",
+      "type": "작품"
+    },
+    {
+      "id": "aic-44739",
+      "museum": "시카고 미술관",
+      "title": "Milton Dictating to His Daughter",
+      "artist": "Henry Fuseli",
+      "date": "1794",
+      "image": "https://www.artic.edu/iiif/2/6006b9e7-567a-4fb8-34e2-a120886690fe/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/44739",
+      "type": "작품"
+    },
+    {
+      "id": "aic-95183",
+      "museum": "시카고 미술관",
+      "title": "Beggar with a Duffle Coat (Philosopher)",
+      "artist": "Édouard Manet",
+      "date": "1865–67",
+      "image": "https://www.artic.edu/iiif/2/1a087ef7-8455-e5d0-0b2b-9738cd33058c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/95183",
+      "type": "작품"
+    },
+    {
+      "id": "aic-2166",
+      "museum": "시카고 미술관",
+      "title": "The Wedding at Cana",
+      "artist": "Giuseppe Maria Crespi",
+      "date": "c. 1686",
+      "image": "https://www.artic.edu/iiif/2/0b0b5c15-0633-376b-278e-2660f09b582a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/2166",
+      "type": "작품"
+    },
+    {
+      "id": "aic-56905",
+      "museum": "시카고 미술관",
+      "title": "Nocturne: Blue and Gold—Southampton Water",
+      "artist": "James McNeill Whistler",
+      "date": "1872",
+      "image": "https://www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/56905",
+      "type": "작품"
+    },
+    {
+      "id": "aic-100191",
+      "museum": "시카고 미술관",
+      "title": "Stack of Wheat (Thaw, Sunset)",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "image": "https://www.artic.edu/iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/100191",
+      "type": "작품"
+    },
+    {
+      "id": "aic-28849",
+      "museum": "시카고 미술관",
+      "title": "A City Park",
+      "artist": "William Merritt Chase",
+      "date": "c. 1887",
+      "image": "https://www.artic.edu/iiif/2/72a76270-d6f4-e744-d47b-307873a8e8ff/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/28849",
+      "type": "작품"
+    },
+    {
+      "id": "aic-64724",
+      "museum": "시카고 미술관",
+      "title": "The Home of the Heron",
+      "artist": "George Inness",
+      "date": "1893",
+      "image": "https://www.artic.edu/iiif/2/0f2d999d-0173-2935-a6d0-0175bb97b2a9/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/64724",
+      "type": "작품"
+    },
+    {
+      "id": "aic-893",
+      "museum": "시카고 미술관",
+      "title": "Landscape",
+      "artist": "Théodore Rousseau",
+      "date": "c. 1850",
+      "image": "https://www.artic.edu/iiif/2/3527f037-a9b2-9253-1a92-dcd281b54340/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/893",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27954",
+      "museum": "시카고 미술관",
+      "title": "Terrace and Observation Deck at the Moulin de Blute-Fin, Montmartre",
+      "artist": "Vincent van Gogh",
+      "date": "Early 1887",
+      "image": "https://www.artic.edu/iiif/2/a971fad5-a24d-9985-03fb-1f17db9a9d74/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27954",
+      "type": "작품"
+    },
+    {
+      "id": "aic-18951",
+      "museum": "시카고 미술관",
+      "title": "Yellow Dancers (In the Wings)",
+      "artist": "Hilaire Germain Edgar Degas",
+      "date": "1874–76",
+      "image": "https://www.artic.edu/iiif/2/8fe022ba-e358-5cda-aa70-d96edd0b4f20/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/18951",
+      "type": "작품"
+    },
+    {
+      "id": "aic-8969",
+      "museum": "시카고 미술관",
+      "title": "Beggar with Oysters (Philosopher)",
+      "artist": "Édouard Manet",
+      "date": "1865–67",
+      "image": "https://www.artic.edu/iiif/2/4e074d70-4424-331b-ec89-0776a45d6825/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/8969",
+      "type": "작품"
+    },
+    {
+      "id": "aic-25740",
+      "museum": "시카고 미술관",
+      "title": "Scenes from the Life of Saint John the Baptist",
+      "artist": "Bartolomeo di Giovanni",
+      "date": "1490/95",
+      "image": "https://www.artic.edu/iiif/2/a6c18204-e035-5fd0-408e-46b27d1ee6c5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/25740",
+      "type": "작품"
+    },
+    {
+      "id": "aic-133859",
+      "museum": "시카고 미술관",
+      "title": "Lady Reading the Letters of Heloise and Abelard",
+      "artist": "Bernard d'Agescy",
+      "date": "c. 1780",
+      "image": "https://www.artic.edu/iiif/2/8115bdb2-1a8c-bb25-a37b-5f804f3a84a9/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/133859",
+      "type": "작품"
+    },
+    {
+      "id": "aic-95654",
+      "museum": "시카고 미술관",
+      "title": "Near the Lake",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1879–80",
+      "image": "https://www.artic.edu/iiif/2/26e1c560-acca-3148-46dc-c144ac22bd3e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/95654",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111559",
+      "museum": "시카고 미술관",
+      "title": "Boy on a Ram",
+      "artist": "Francisco José de Goya y Lucientes",
+      "date": "1786–87",
+      "image": "https://www.artic.edu/iiif/2/e54a695c-16df-cf45-9dd4-b517e8c32cc3/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111559",
+      "type": "작품"
+    },
+    {
+      "id": "aic-59927",
+      "museum": "시카고 미술관",
+      "title": "Boats on the Beach at Étretat",
+      "artist": "Claude Monet",
+      "date": "1885",
+      "image": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/59927",
+      "type": "작품"
+    },
+    {
+      "id": "aic-45240",
+      "museum": "시카고 미술관",
+      "title": "The Bathers",
+      "artist": "Paul Cezanne",
+      "date": "1899-1904",
+      "image": "https://www.artic.edu/iiif/2/2e166f7c-a959-d686-eeb0-a63a52a4d368/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/45240",
+      "type": "작품"
+    },
+    {
+      "id": "aic-57048",
+      "museum": "시카고 미술관",
+      "title": "The Old Temple",
+      "artist": "Hubert Robert",
+      "date": "1787/88",
+      "image": "https://www.artic.edu/iiif/2/00fdacbb-872a-1091-3272-39967374ec07/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/57048",
+      "type": "작품"
+    },
+    {
+      "id": "aic-109819",
+      "museum": "시카고 미술관",
+      "title": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray",
+      "artist": "Piet Mondrian",
+      "date": "1921",
+      "image": "https://www.artic.edu/iiif/2/25f660ee-f1db-d13b-42a5-56df97c98ba7/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/109819",
+      "type": "작품"
+    },
+    {
+      "id": "aic-100351",
+      "museum": "시카고 미술관",
+      "title": "Odalisque",
+      "artist": "Jules Joseph Lefebvre",
+      "date": "1874",
+      "image": "https://www.artic.edu/iiif/2/488e2088-06a5-6811-78b4-56d736a25019/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/100351",
+      "type": "작품"
+    },
+    {
+      "id": "aic-8991",
+      "museum": "시카고 미술관",
+      "title": "Improvisation No. 30 (Cannons)",
+      "artist": "Vasily Kandinsky",
+      "date": "1913",
+      "image": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/8991",
+      "type": "작품"
+    },
+    {
+      "id": "aic-76571",
+      "museum": "시카고 미술관",
+      "title": "View of Cotopaxi",
+      "artist": "Frederic Edwin Church",
+      "date": "1857",
+      "image": "https://www.artic.edu/iiif/2/33fc29fc-097b-576b-c9e6-c3352d9d3f15/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/76571",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14591",
+      "museum": "시카고 미술관",
+      "title": "Woman Reading",
+      "artist": "Édouard Manet",
+      "date": "1880–82",
+      "image": "https://www.artic.edu/iiif/2/fd991fea-0c13-8444-7879-aba467f1d9db/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14591",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81551",
+      "museum": "시카고 미술관",
+      "title": "The Place du Havre, Paris",
+      "artist": "Camille Pissarro",
+      "date": "1893",
+      "image": "https://www.artic.edu/iiif/2/0ff20364-c795-c2ca-c1e8-e5a848f09554/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81551",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81546",
+      "museum": "시카고 미술관",
+      "title": "The Petite Creuse River",
+      "artist": "Claude Monet",
+      "date": "1889",
+      "image": "https://www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81546",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14650",
+      "museum": "시카고 미술관",
+      "title": "Alfred Sisley",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1876",
+      "image": "https://www.artic.edu/iiif/2/64693216-bc82-0d21-9e57-86f8fc2e632b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14650",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111317",
+      "museum": "시카고 미술관",
+      "title": "Amédée-David, the Comte de Pastoret",
+      "artist": "Jean Auguste Dominique Ingres",
+      "date": "1823–26",
+      "image": "https://www.artic.edu/iiif/2/8d119fd0-2f57-f20e-a3f5-a573904001e9/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111317",
+      "type": "작품"
+    },
+    {
+      "id": "aic-65811",
+      "museum": "시카고 미술관",
+      "title": "The Plate of Apples",
+      "artist": "Paul Cezanne",
+      "date": "c. 1877",
+      "image": "https://www.artic.edu/iiif/2/2e6d6a89-61bd-5098-59d3-b41d14bf7973/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/65811",
+      "type": "작품"
+    },
+    {
+      "id": "aic-19339",
+      "museum": "시카고 미술관",
+      "title": "Arlésiennes (Mistral)",
+      "artist": "Paul Gauguin",
+      "date": "1888",
+      "image": "https://www.artic.edu/iiif/2/ae6ac285-6887-dd76-4570-d379c786dfae/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/19339",
+      "type": "작품"
+    },
+    {
+      "id": "aic-65509",
+      "museum": "시카고 미술관",
+      "title": "The Feast in the House of Simon",
+      "artist": "El Greco (Doménikos Theotokópoulos) and workshop",
+      "date": "c. 1608–14",
+      "image": "https://www.artic.edu/iiif/2/75886aaa-002a-2047-a05c-baf73f0ac093/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/65509",
+      "type": "작품"
+    },
+    {
+      "id": "aic-57051",
+      "museum": "시카고 미술관",
+      "title": "The Fountains",
+      "artist": "Hubert Robert",
+      "date": "1787–88",
+      "image": "https://www.artic.edu/iiif/2/62fd0e14-d7fe-0d01-ab00-1eed84b4f294/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/57051",
+      "type": "작품"
+    },
+    {
+      "id": "aic-100476",
+      "museum": "시카고 미술관",
+      "title": "Beach at Cabasson (Baigne-Cul)",
+      "artist": "Henri Edmond Cross",
+      "date": "1891–92",
+      "image": "https://www.artic.edu/iiif/2/16e53257-ade2-4f5d-3521-2bc9666bc4cf/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/100476",
+      "type": "작품"
+    },
+    {
+      "id": "aic-21682",
+      "museum": "시카고 미술관",
+      "title": "Still Life",
+      "artist": "Pieter Claesz",
+      "date": "c. 1625",
+      "image": "https://www.artic.edu/iiif/2/574695d5-6bf3-fe58-a1d5-e6cbb5e10c77/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/21682",
+      "type": "작품"
+    },
+    {
+      "id": "aic-68792",
+      "museum": "시카고 미술관",
+      "title": "A Marine",
+      "artist": "George Inness",
+      "date": "c. 1874–75",
+      "image": "https://www.artic.edu/iiif/2/3d2d0842-312e-8d48-708b-d6adde0777bf/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/68792",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27764",
+      "museum": "시카고 미술관",
+      "title": "Approaching Storm",
+      "artist": "Eugène Louis Boudin",
+      "date": "1864",
+      "image": "https://www.artic.edu/iiif/2/04cb7292-b20b-b313-2c08-19e685b70e7e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27764",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16617",
+      "museum": "시카고 미술관",
+      "title": "Chrysanthemums",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1881–82",
+      "image": "https://www.artic.edu/iiif/2/479aff61-784e-e833-fd82-50ba8c819514/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16617",
+      "type": "작품"
+    },
+    {
+      "id": "aic-44018",
+      "museum": "시카고 미술관",
+      "title": "Croquet Scene",
+      "artist": "Winslow Homer",
+      "date": "1866",
+      "image": "https://www.artic.edu/iiif/2/f7b2db45-f393-653c-07ef-84319b0cdb92/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/44018",
+      "type": "작품"
+    },
+    {
+      "id": "aic-25812",
+      "museum": "시카고 미술관",
+      "title": "Bullfight",
+      "artist": "Édouard Manet",
+      "date": "1865–66",
+      "image": "https://www.artic.edu/iiif/2/38636be8-f1bc-c451-ae65-c441919bd0c3/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/25812",
+      "type": "작품"
+    },
+    {
+      "id": "aic-25865",
+      "museum": "시카고 미술관",
+      "title": "The Herring Net",
+      "artist": "Winslow Homer",
+      "date": "1885",
+      "image": "https://www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/25865",
+      "type": "작품"
+    },
+    {
+      "id": "aic-119264",
+      "museum": "시카고 미술관",
+      "title": "Head of a Guillotined Man",
+      "artist": "Jean Louis André Théodore Géricault",
+      "date": "1818–19",
+      "image": "https://www.artic.edu/iiif/2/2b1cba5a-f194-266b-5357-b437fada0b3b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/119264",
+      "type": "작품"
+    },
+    {
+      "id": "aic-894",
+      "museum": "시카고 미술관",
+      "title": "Springtime",
+      "artist": "Théodore Rousseau",
+      "date": "c. 1860",
+      "image": "https://www.artic.edu/iiif/2/f5731565-80bd-6d4c-8790-d0c252d92bd4/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/894",
+      "type": "작품"
+    },
+    {
+      "id": "aic-87467",
+      "museum": "시카고 미술관",
+      "title": "Édouard Manet",
+      "artist": "Henri Fantin-Latour",
+      "date": "1867",
+      "image": "https://www.artic.edu/iiif/2/dd4f9115-150c-2f1a-0f37-50899553d6b4/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/87467",
+      "type": "작품"
+    },
+    {
+      "id": "aic-64996",
+      "museum": "시카고 미술관",
+      "title": "Jupiter Rebuked by Venus",
+      "artist": "Abraham Janssens",
+      "date": "c. 1612",
+      "image": "https://www.artic.edu/iiif/2/06f3c07e-c180-00ef-1f0e-5f1325461459/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/64996",
+      "type": "작품"
+    },
+    {
+      "id": "aic-62460",
+      "museum": "시카고 미술관",
+      "title": "The Terrace",
+      "artist": "Dutch",
+      "date": "c. 1660",
+      "image": "https://www.artic.edu/iiif/2/086f1a92-1a07-1805-3321-d238009fcda0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/62460",
+      "type": "작품"
+    },
+    {
+      "id": "aic-897",
+      "museum": "시카고 미술관",
+      "title": "Pasture in Normandy",
+      "artist": "Constant Troyon",
+      "date": "1852",
+      "image": "https://www.artic.edu/iiif/2/5ae91cbf-66c5-cf9b-f355-629e458cb063/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/897",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81566",
+      "museum": "시카고 미술관",
+      "title": "The Sacred Grove, Beloved of the Arts and the Muses",
+      "artist": "Pierre Puvis de Chavannes",
+      "date": "1884–89",
+      "image": "https://www.artic.edu/iiif/2/94bfb508-31cc-7c9f-63a9-5478c826129a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81566",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81535",
+      "museum": "시카고 미술관",
+      "title": "Sea View, Calm Weather (Vue de mer, temps calme)",
+      "artist": "Édouard Manet",
+      "date": "1864",
+      "image": "https://www.artic.edu/iiif/2/8be90e71-83c3-3f98-a972-4acb9ce0e773/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81535",
+      "type": "작품"
+    },
+    {
+      "id": "aic-873",
+      "museum": "시카고 미술관",
+      "title": "Tobias and the Angel",
+      "artist": "Jean Charles Cazin",
+      "date": "1878",
+      "image": "https://www.artic.edu/iiif/2/3a32bf1b-5094-f06b-1ea1-a54cd847a5d5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/873",
+      "type": "작품"
+    },
+    {
+      "id": "aic-887",
+      "museum": "시카고 미술관",
+      "title": "Landscape with Figures",
+      "artist": "Narcisse Virgile Diaz de la Peña",
+      "date": "c. 1870",
+      "image": "https://www.artic.edu/iiif/2/ad3280c6-611a-c136-29b8-8f303a02f416/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/887",
+      "type": "작품"
+    },
+    {
+      "id": "aic-96559",
+      "museum": "시카고 미술관",
+      "title": "A Turn in the Road",
+      "artist": "Alfred Sisley",
+      "date": "1873",
+      "image": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/96559",
+      "type": "작품"
+    },
+    {
+      "id": "aic-877",
+      "museum": "시카고 미술관",
+      "title": "Landscape",
+      "artist": "Jean Baptiste Camille Corot",
+      "date": "1865/70",
+      "image": "https://www.artic.edu/iiif/2/1501b057-0441-f1fa-e949-298b06ec6270/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/877",
+      "type": "작품"
+    },
+    {
+      "id": "aic-6005",
+      "museum": "시카고 미술관",
+      "title": "The Banks of the Marne in Winter",
+      "artist": "Camille Pissarro",
+      "date": "1866",
+      "image": "https://www.artic.edu/iiif/2/3d950ecc-73f4-c28a-f216-0940b23fa5e8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/6005",
+      "type": "작품"
+    },
+    {
+      "id": "aic-867",
+      "museum": "시카고 미술관",
+      "title": "The Guardhouse",
+      "artist": "David Teniers the Younger",
+      "date": "c. 1645",
+      "image": "https://www.artic.edu/iiif/2/18adfd19-6c76-989e-36ae-1343aa15701b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/867",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111649",
+      "museum": "시카고 미술관",
+      "title": "Abraham's Sacrifice of Isaac",
+      "artist": "David Teniers the Younger",
+      "date": "1654–56",
+      "image": "https://www.artic.edu/iiif/2/11f33728-685f-c85c-2326-cd0e42536044/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111649",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81505",
+      "museum": "시카고 미술관",
+      "title": "Lion Hunt",
+      "artist": "Eugène Delacroix",
+      "date": "1860–61",
+      "image": "https://www.artic.edu/iiif/2/1299b0e5-6a3d-8039-087b-35bf03caea1a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81505",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16551",
+      "museum": "시카고 미술관",
+      "title": "Beata Beatrix",
+      "artist": "Dante Gabriel Rossetti",
+      "date": "1871–72",
+      "image": "https://www.artic.edu/iiif/2/194674a2-f451-65f7-ba46-6aac4d894f0b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16551",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27307",
+      "museum": "시카고 미술관",
+      "title": "Madame de Pastoret and Her Son",
+      "artist": "Jacques Louis David",
+      "date": "1791–92",
+      "image": "https://www.artic.edu/iiif/2/72227c9e-413c-8930-477d-5a90e0a2123c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27307",
+      "type": "작품"
+    },
+    {
+      "id": "aic-120172",
+      "museum": "시카고 미술관",
+      "title": "Penitent Saint Peter",
+      "artist": "Jusepe de Ribera",
+      "date": "c. 1630",
+      "image": "https://www.artic.edu/iiif/2/d51eb11c-da63-0888-0a59-6a5ef0631142/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/120172",
+      "type": "작품"
+    },
+    {
+      "id": "aic-109938",
+      "museum": "시카고 미술관",
+      "title": "Valley of Aosta: Snowstorm, Avalanche, and Thunderstorm",
+      "artist": "Joseph Mallord William Turner",
+      "date": "1836–37",
+      "image": "https://www.artic.edu/iiif/2/564e2e3f-eb93-88a7-d265-8fea006facff/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/109938",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27138",
+      "museum": "시카고 미술관",
+      "title": "A Friendly Warning",
+      "artist": "Thomas Hicks",
+      "date": "1881–90",
+      "image": "https://www.artic.edu/iiif/2/e1f6ef79-7216-4f19-ac78-a307a2fb4f32/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27138",
+      "type": "작품"
+    },
+    {
+      "id": "aic-23972",
+      "museum": "시카고 미술관",
+      "title": "Virgin and Child with the Young Saint John the Baptist",
+      "artist": "Antonio da Correggio",
+      "date": "c. 1515",
+      "image": "https://www.artic.edu/iiif/2/d63b9402-c42b-cce3-aa63-6d213ad621cd/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/23972",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110661",
+      "museum": "시카고 미술관",
+      "title": "Self-Portrait",
+      "artist": "Frédéric Bazille",
+      "date": "1865–66",
+      "image": "https://www.artic.edu/iiif/2/eb2cd58f-db63-0236-cebd-7ca8e63eda54/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110661",
+      "type": "작품"
+    },
+    {
+      "id": "aic-181702",
+      "museum": "시카고 미술관",
+      "title": "A View of Vianen with a Herdsman and Cattle by a River",
+      "artist": "Aelbert Cuyp",
+      "date": "c. 1643–c. 1645",
+      "image": "https://www.artic.edu/iiif/2/571dac0d-3f2e-3463-814a-e56951bbe722/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/181702",
+      "type": "작품"
+    },
+    {
+      "id": "aic-69780",
+      "museum": "시카고 미술관",
+      "title": "The Fountain, Villa Torlonia, Frascati, Italy",
+      "artist": "John Singer Sargent",
+      "date": "1907",
+      "image": "https://www.artic.edu/iiif/2/3f9aa9db-61e1-7060-fdb0-bfd7e41ddd08/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/69780",
+      "type": "작품"
+    },
+    {
+      "id": "aic-19333",
+      "museum": "시카고 미술관",
+      "title": "Kitchen Still Life",
+      "artist": "Paolo Antonio Barbieri",
+      "date": "c. 1640",
+      "image": "https://www.artic.edu/iiif/2/29163982-8310-36bb-3530-2b5000ce7290/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/19333",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14634",
+      "museum": "시카고 미술관",
+      "title": "Vétheuil",
+      "artist": "Claude Monet",
+      "date": "1901",
+      "image": "https://www.artic.edu/iiif/2/d39b1026-7d8d-6e6a-738e-8a136b1a0033/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14634",
+      "type": "작품"
+    },
+    {
+      "id": "aic-184371",
+      "museum": "시카고 미술관",
+      "title": "The Nativity",
+      "artist": "Fra Bartolommeo",
+      "date": "1504–7",
+      "image": "https://www.artic.edu/iiif/2/40fdb1d6-93fe-2916-78fb-f56a1ac261f1/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/184371",
+      "type": "작품"
+    },
+    {
+      "id": "aic-122130",
+      "museum": "시카고 미술관",
+      "title": "Les Andelys, Côte d'Aval",
+      "artist": "Paul Signac",
+      "date": "1886",
+      "image": "https://www.artic.edu/iiif/2/43fcfad0-8256-4923-9f9c-03ca90417907/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/122130",
+      "type": "작품"
+    },
+    {
+      "id": "aic-890",
+      "museum": "시카고 미술관",
+      "title": "On the Road",
+      "artist": "Jules Dupré",
+      "date": "1856",
+      "image": "https://www.artic.edu/iiif/2/e0d8a305-15b0-bdcd-1e83-06d8594a2f7e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/890",
+      "type": "작품"
+    },
+    {
+      "id": "aic-153798",
+      "museum": "시카고 미술관",
+      "title": "Woman in a Garden",
+      "artist": "Berthe Morisot",
+      "date": "1882–83",
+      "image": "https://www.artic.edu/iiif/2/5edb357d-2e8f-8673-d9e8-4b1150af3895/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/153798",
+      "type": "작품"
+    },
+    {
+      "id": "aic-29392",
+      "museum": "시카고 미술관",
+      "title": "Boy with Pitcher (La Régalade)",
+      "artist": "Édouard Manet",
+      "date": "1862–72",
+      "image": "https://www.artic.edu/iiif/2/db370ca6-29bc-af9e-bc57-1d3126076d0e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/29392",
+      "type": "작품"
+    },
+    {
+      "id": "aic-60755",
+      "museum": "시카고 미술관",
+      "title": "Landscape with the Ruins of the Castle of Egmond",
+      "artist": "Jacob van Ruisdael",
+      "date": "1650–55",
+      "image": "https://www.artic.edu/iiif/2/12086520-2e48-cc75-df86-916bb801e61f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/60755",
+      "type": "작품"
+    },
+    {
+      "id": "aic-84076",
+      "museum": "시카고 미술관",
+      "title": "Café Singer",
+      "artist": "Hilaire Germain Edgar Degas",
+      "date": "1879",
+      "image": "https://www.artic.edu/iiif/2/a867af78-9a29-c75b-33ab-2f21a2d92b3f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/84076",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110541",
+      "museum": "시카고 미술관",
+      "title": "The Crystal Palace",
+      "artist": "Camille Pissarro",
+      "date": "1871",
+      "image": "https://www.artic.edu/iiif/2/4eb368b5-3b66-ae2c-bd4a-2643015e05fc/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110541",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111620",
+      "museum": "시카고 미술관",
+      "title": "The Abduction of the Sabine Women",
+      "artist": "Luca Giordano",
+      "date": "c. 1675",
+      "image": "https://www.artic.edu/iiif/2/c01c7f64-0098-a2d5-56c2-3eb0b28f68ae/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111620",
+      "type": "작품"
+    },
+    {
+      "id": "aic-71573",
+      "museum": "시카고 미술관",
+      "title": "A Holiday",
+      "artist": "Edward Henry Potthast",
+      "date": "c. 1915",
+      "image": "https://www.artic.edu/iiif/2/a67c4473-57a4-9807-a94e-1136d3daf876/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/71573",
+      "type": "작품"
+    },
+    {
+      "id": "aic-8953",
+      "museum": "시카고 미술관",
+      "title": "The Capture of Samson",
+      "artist": "Peter Paul Rubens",
+      "date": "1609–10",
+      "image": "https://www.artic.edu/iiif/2/a8fd8a92-d5fd-bb98-5d70-f970ab1788b8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/8953",
+      "type": "작품"
+    },
+    {
+      "id": "aic-109926",
+      "museum": "시카고 미술관",
+      "title": "Landscape: Window Overlooking the Woods",
+      "artist": "Édouard Jean Vuillard",
+      "date": "1899",
+      "image": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/109926",
+      "type": "작품"
+    },
+    {
+      "id": "aic-864",
+      "museum": "시카고 미술관",
+      "title": "Portrait of a Man with a Pink",
+      "artist": "Quentin Massys",
+      "date": "1500–10",
+      "image": "https://www.artic.edu/iiif/2/f731615e-ee25-f8e5-b957-69635e1e2d60/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/864",
+      "type": "작품"
+    },
+    {
+      "id": "aic-512",
+      "museum": "시카고 미술관",
+      "title": "The Music Lesson",
+      "artist": "Gerard ter Borch the Younger",
+      "date": "c. 1670",
+      "image": "https://www.artic.edu/iiif/2/d55ad474-aa3c-6881-b10d-06a9ac6e05b7/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/512",
+      "type": "작품"
+    },
+    {
+      "id": "aic-60812",
+      "museum": "시카고 미술관",
+      "title": "Merahi metua no Tehamana (Tehamana Has Many Parents or The Ancestors of Tehamana)",
+      "artist": "Paul Gauguin",
+      "date": "1893",
+      "image": "https://www.artic.edu/iiif/2/48268fc7-2eb4-ded6-1293-e91f27b66478/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/60812",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14630",
+      "museum": "시카고 미술관",
+      "title": "Venice, Palazzo Dario",
+      "artist": "Claude Monet",
+      "date": "1908",
+      "image": "https://www.artic.edu/iiif/2/64c38f6d-f0d5-b553-a27e-3552550f351a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14630",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16398",
+      "museum": "시카고 미술관",
+      "title": "The Music Lesson",
+      "artist": "Jacob Ochtervelt",
+      "date": "1671",
+      "image": "https://www.artic.edu/iiif/2/c6c6a21a-b985-35d9-b0ef-a2b798ad9fba/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16398",
+      "type": "작품"
+    },
+    {
+      "id": "aic-44816",
+      "museum": "시카고 미술관",
+      "title": "Venus and Cupid",
+      "artist": "Luca Cambiaso",
+      "date": "c. 1570",
+      "image": "https://www.artic.edu/iiif/2/b78bb8b2-48a8-6ccb-7c5d-2b301e06e35a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/44816",
+      "type": "작품"
+    },
+    {
+      "id": "aic-25832",
+      "museum": "시카고 미술관",
+      "title": "Jean Renoir Sewing",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1899–1900",
+      "image": "https://www.artic.edu/iiif/2/41728a11-a073-6efa-387c-a40384477ad2/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/25832",
+      "type": "작품"
+    },
+    {
+      "id": "aic-20530",
+      "museum": "시카고 미술관",
+      "title": "Rabbit Warren at Pontoise, Snow",
+      "artist": "Camille Pissarro",
+      "date": "1879",
+      "image": "https://www.artic.edu/iiif/2/053f9be8-3617-c4ef-36cd-1deb5e13b288/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/20530",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16600",
+      "museum": "시카고 미술관",
+      "title": "Lucie Berard (Child in White)",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1883",
+      "image": "https://www.artic.edu/iiif/2/0e94a829-b3b7-8317-b609-d1826f0369f0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16600",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14574",
+      "museum": "시카고 미술관",
+      "title": "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin)",
+      "artist": "Hilaire Germain Edgar Degas",
+      "date": "1875–76",
+      "image": "https://www.artic.edu/iiif/2/ba4d7ead-bd10-e02d-6f5f-613050d7062e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14574",
+      "type": "작품"
+    },
+    {
+      "id": "aic-116101",
+      "museum": "시카고 미술관",
+      "title": "Two Heads of Damned Souls from Dante's \"Inferno\" (recto and verso)",
+      "artist": "Henry Fuseli",
+      "date": "1770–78",
+      "image": "https://www.artic.edu/iiif/2/e1e16ea4-4f55-e222-7f36-561eab6c68bd/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/116101",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16622",
+      "museum": "시카고 미술관",
+      "title": "Madame Léon Clapisson",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1883",
+      "image": "https://www.artic.edu/iiif/2/a7af09dc-5743-062e-4802-b6435e67eaa5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16622",
+      "type": "작품"
+    },
+    {
+      "id": "aic-6002",
+      "museum": "시카고 미술관",
+      "title": "The Print Collector",
+      "artist": "Honoré-Victorin Daumier",
+      "date": "c. 1860",
+      "image": "https://www.artic.edu/iiif/2/f1dce916-58a3-db57-d5cd-be0994dc98c7/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/6002",
+      "type": "작품"
+    },
+    {
+      "id": "aic-51577",
+      "museum": "시카고 미술관",
+      "title": "The White Tablecloth",
+      "artist": "Jean Siméon Chardin",
+      "date": "c. 1731–32",
+      "image": "https://www.artic.edu/iiif/2/7085f5ee-b5da-bd9f-e8f9-b692be466ea0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/51577",
+      "type": "작품"
+    },
+    {
+      "id": "aic-75507",
+      "museum": "시카고 미술관",
+      "title": "Still Life: Corner of a Table",
+      "artist": "Henri Fantin-Latour",
+      "date": "1873",
+      "image": "https://www.artic.edu/iiif/2/85d05bad-1205-6de5-e75c-ec9113a626ab/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/75507",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16347",
+      "museum": "시카고 미술관",
+      "title": "An Elegant Company",
+      "artist": "Pieter Codde",
+      "date": "1632",
+      "image": "https://www.artic.edu/iiif/2/ae144f13-c81e-804d-fe08-e5783dac27ef/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16347",
+      "type": "작품"
+    },
+    {
+      "id": "aic-64729",
+      "museum": "시카고 미술관",
+      "title": "Early Morning, Tarpon Springs",
+      "artist": "George Inness",
+      "date": "1892",
+      "image": "https://www.artic.edu/iiif/2/ef96e79b-f481-8114-0804-4bd39c101983/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/64729",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16629",
+      "museum": "시카고 미술관",
+      "title": "Fruits of the Midi",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1881",
+      "image": "https://www.artic.edu/iiif/2/3e005f8a-d37f-871b-15bb-89756f1ed2e9/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16629",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16362",
+      "museum": "시카고 미술관",
+      "title": "Friar Pedro Shoots El Maragato as His Horse Runs Off",
+      "artist": "Francisco José de Goya y Lucientes",
+      "date": "c. 1806",
+      "image": "https://www.artic.edu/iiif/2/622998f1-73f9-4c96-08cf-60bda7c9ce4b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16362",
+      "type": "작품"
+    },
+    {
+      "id": "aic-36492",
+      "museum": "시카고 미술관",
+      "title": "Allegory of Charity",
+      "artist": "Francesco de Mura",
+      "date": "c. 1743–44",
+      "image": "https://www.artic.edu/iiif/2/c5333dc5-c2a8-489a-70fc-2371ec6c68be/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/36492",
+      "type": "작품"
+    },
+    {
+      "id": "aic-22857",
+      "museum": "시카고 미술관",
+      "title": "The Garden of Paradise",
+      "artist": "Workshop of Hieronymus Bosch",
+      "date": "c. 1500–c. 1520",
+      "image": "https://www.artic.edu/iiif/2/3e82db48-5f93-ada3-7ab2-f97328ccc1bd/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/22857",
+      "type": "작품"
+    },
+    {
+      "id": "aic-47159",
+      "museum": "시카고 미술관",
+      "title": "Meekness",
+      "artist": "Eustache Le Sueur",
+      "date": "1650",
+      "image": "https://www.artic.edu/iiif/2/d065e4c4-6aef-3d16-b3ac-63883282e8f0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/47159",
+      "type": "작품"
+    },
+    {
+      "id": "aic-21907",
+      "museum": "시카고 미술관",
+      "title": "Saint Francis Kneeling in Meditation",
+      "artist": "Domenico Theotokópoulos, called El Greco",
+      "date": "c. 1595–c. 1600",
+      "image": "https://www.artic.edu/iiif/2/b703b636-976c-b35b-8a8e-f8df3f5ba003/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/21907",
+      "type": "작품"
+    },
+    {
+      "id": "aic-891",
+      "museum": "시카고 미술관",
+      "title": "The Cottage by the Roadside, Stormy Sky",
+      "artist": "Jules Dupré",
+      "date": "c. 1860",
+      "image": "https://www.artic.edu/iiif/2/f4d85da1-5c80-3c7b-38cc-bf324d6ce670/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/891",
+      "type": "작품"
+    },
+    {
+      "id": "aic-4749",
+      "museum": "시카고 미술관",
+      "title": "Mrs. George Swinton (Elizabeth Ebsworth)",
+      "artist": "John Singer Sargent",
+      "date": "1897",
+      "image": "https://www.artic.edu/iiif/2/074c1b1b-fe92-01ce-9e62-cc99369142dd/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/4749",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27984",
+      "museum": "시카고 미술관",
+      "title": "Woman before an Aquarium",
+      "artist": "Henri Matisse",
+      "date": "1921–23",
+      "image": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27984",
+      "type": "작품"
+    },
+    {
+      "id": "aic-88632",
+      "museum": "시카고 미술관",
+      "title": "Madame François Buron",
+      "artist": "Jacques Louis David",
+      "date": "1769",
+      "image": "https://www.artic.edu/iiif/2/77f1c8e3-16c6-1147-f4aa-4cfc8bd3eb8b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/88632",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16560",
+      "museum": "시카고 미술관",
+      "title": "Stack of Wheat (Snow Effect, Overcast Day)",
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "image": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16560",
+      "type": "작품"
+    },
+    {
+      "id": "aic-58052",
+      "museum": "시카고 미술관",
+      "title": "Christ Washing the Feet of His Disciples",
+      "artist": "Nicolas Bertin",
+      "date": "1720–30",
+      "image": "https://www.artic.edu/iiif/2/44fce132-4eb4-7541-06c5-1b6f61c32912/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/58052",
+      "type": "작품"
+    },
+    {
+      "id": "aic-120163",
+      "museum": "시카고 미술관",
+      "title": "Capture of the Tripoli by the Enterprise",
+      "artist": "Thomas Birch",
+      "date": "1806–12",
+      "image": "https://www.artic.edu/iiif/2/2b219d21-c128-ea2e-cb0b-69d2e9e98e5e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/120163",
+      "type": "작품"
+    },
+    {
+      "id": "aic-93394",
+      "museum": "시카고 미술관",
+      "title": "Battle Scene",
+      "artist": "Hippolyte Bellangé",
+      "date": "c. 1825",
+      "image": "https://www.artic.edu/iiif/2/a5274397-409c-1f76-866f-17d55cf31933/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/93394",
+      "type": "작품"
+    },
+    {
+      "id": "aic-4758",
+      "museum": "시카고 미술관",
+      "title": "Stoke-by-Nayland",
+      "artist": "John Constable",
+      "date": "1836",
+      "image": "https://www.artic.edu/iiif/2/400ce9e8-2f67-44e2-dd68-e6c98880d27f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/4758",
+      "type": "작품"
+    },
+    {
+      "id": "aic-51130",
+      "museum": "시카고 미술관",
+      "title": "Time Unveiling Truth",
+      "artist": "Pompeo Girolamo Batoni",
+      "date": "1740–45",
+      "image": "https://www.artic.edu/iiif/2/39018e31-6200-f4e3-7fc0-17ef919a6723/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/51130",
+      "type": "작품"
+    },
+    {
+      "id": "aic-59798",
+      "museum": "시카고 미술관",
+      "title": "Winged Figure",
+      "artist": "Abbott Handerson Thayer",
+      "date": "1889",
+      "image": "https://www.artic.edu/iiif/2/e7f7d1fb-9b18-45b4-1279-204a150279f5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/59798",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16542",
+      "museum": "시카고 미술관",
+      "title": "The Customs House at Varengeville",
+      "artist": "Claude Monet",
+      "date": "1897",
+      "image": "https://www.artic.edu/iiif/2/2b30e687-4526-f487-cedc-448b3188fd19/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16542",
+      "type": "작품"
+    },
+    {
+      "id": "aic-100829",
+      "museum": "시카고 미술관",
+      "title": "Magnolias on Light Blue Velvet Cloth",
+      "artist": "Martin Johnson Heade",
+      "date": "1885–95",
+      "image": "https://www.artic.edu/iiif/2/0729fbba-51e3-a2d7-6d4d-61c2be62af3f/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/100829",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111736",
+      "museum": "시카고 미술관",
+      "title": "Circassian Cavalry Awaiting their Commanding Officer at the Door of a Byzantine Monument; Memory of the Orient",
+      "artist": "Alberto Pasini",
+      "date": "1880",
+      "image": "https://www.artic.edu/iiif/2/f2cf5f64-7c25-7d20-42a2-bd371ee9f68b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111736",
+      "type": "작품"
+    },
+    {
+      "id": "aic-28146",
+      "museum": "시카고 미술관",
+      "title": "Alpine Scene",
+      "artist": "Gustave Doré",
+      "date": "1865",
+      "image": "https://www.artic.edu/iiif/2/07bdc94a-7d44-fde8-c0e1-f19fefce359d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/28146",
+      "type": "작품"
+    },
+    {
+      "id": "aic-11434",
+      "museum": "시카고 미술관",
+      "title": "Salome with the Head of Saint John the Baptist",
+      "artist": "Guido Reni",
+      "date": "c. 1639–42",
+      "image": "https://www.artic.edu/iiif/2/8eccb189-92f3-353a-3337-c0778c2680d9/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/11434",
+      "type": "작품"
+    },
+    {
+      "id": "aic-109780",
+      "museum": "시카고 미술관",
+      "title": "Love of Winter",
+      "artist": "George Wesley Bellows",
+      "date": "1914",
+      "image": "https://www.artic.edu/iiif/2/18ab0c35-e35c-0216-9afd-f93357920db1/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/109780",
+      "type": "작품"
+    },
+    {
+      "id": "aic-581",
+      "museum": "시카고 미술관",
+      "title": "Fan",
+      "artist": "Benjamin West",
+      "date": "1775/1800",
+      "image": "https://www.artic.edu/iiif/2/e71a6cfa-1d27-3810-d976-b5b17638974e/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/581",
+      "type": "작품"
+    },
+    {
+      "id": "aic-57050",
+      "museum": "시카고 미술관",
+      "title": "The Landing Place",
+      "artist": "Hubert Robert",
+      "date": "1788",
+      "image": "https://www.artic.edu/iiif/2/83092988-7180-21d1-b8a3-cf39ddf39a68/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/57050",
+      "type": "작품"
+    },
+    {
+      "id": "aic-64715",
+      "museum": "시카고 미술관",
+      "title": "After a Summer Shower",
+      "artist": "George Inness",
+      "date": "1894",
+      "image": "https://www.artic.edu/iiif/2/a9546ba5-6191-4e04-e209-d22a10e7d0d7/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/64715",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111623",
+      "museum": "시카고 미술관",
+      "title": "A Clump of Trees",
+      "artist": "Constant Troyon",
+      "date": "c. 1860",
+      "image": "https://www.artic.edu/iiif/2/4339f21a-5a1c-8f40-931c-32686eefd8d5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111623",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110760",
+      "museum": "시카고 미술관",
+      "title": "The Adventures of Ulysses",
+      "artist": "Apollonio di Giovanni",
+      "date": "1435–45",
+      "image": "https://www.artic.edu/iiif/2/2295d601-573b-72f8-9760-cfec0d116b48/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110760",
+      "type": "작품"
+    },
+    {
+      "id": "aic-14647",
+      "museum": "시카고 미술관",
+      "title": "Young Woman Sewing",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1879",
+      "image": "https://www.artic.edu/iiif/2/147e3ce7-1c08-fa84-57f7-f59d4ec90d3c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/14647",
+      "type": "작품"
+    },
+    {
+      "id": "aic-100350",
+      "museum": "시카고 미술관",
+      "title": "Chariot Race",
+      "artist": "Jean Léon Gérôme",
+      "date": "1876",
+      "image": "https://www.artic.edu/iiif/2/e728fa6d-c643-2b68-133d-74770ded12ef/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/100350",
+      "type": "작품"
+    },
+    {
+      "id": "aic-160030",
+      "museum": "시카고 미술관",
+      "title": "The Ecstasy of Saint Francis",
+      "artist": "Giovanni Baglione",
+      "date": "1601",
+      "image": "https://www.artic.edu/iiif/2/107dd824-9ae2-b091-9787-5901d5e300da/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/160030",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16496",
+      "museum": "시카고 미술관",
+      "title": "No te aha oe riri (Why Are You Angry?)",
+      "artist": "Paul Gauguin",
+      "date": "1896",
+      "image": "https://www.artic.edu/iiif/2/2adb35ce-8e94-cda5-210e-b04d488bbdc8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16496",
+      "type": "작품"
+    },
+    {
+      "id": "aic-57163",
+      "museum": "시카고 미술관",
+      "title": "New England Scenery",
+      "artist": "Thomas Cole",
+      "date": "1839",
+      "image": "https://www.artic.edu/iiif/2/99e276fd-f076-f396-b5c1-b22c3ce62b45/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/57163",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110867",
+      "museum": "시카고 미술관",
+      "title": "Tight-Rope Walker",
+      "artist": "Jean Louis Forain",
+      "date": "c. 1885",
+      "image": "https://www.artic.edu/iiif/2/f67d49b0-90a6-7aa3-29ab-77e5d1e9fd9c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110867",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110242",
+      "museum": "시카고 미술관",
+      "title": "The Temptation of Saint Jerome",
+      "artist": "Giorgio Vasari",
+      "date": "1541–48",
+      "image": "https://www.artic.edu/iiif/2/8b529ec9-7a47-28bf-8d09-3c993fa5d4aa/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110242",
+      "type": "작품"
+    },
+    {
+      "id": "aic-80530",
+      "museum": "시카고 미술관",
+      "title": "Virgin and Child with an Angel",
+      "artist": "Sandro Botticelli",
+      "date": "1475–85",
+      "image": "https://www.artic.edu/iiif/2/b59cc3e9-a7c0-5aa1-1a22-bb472bb2e6d4/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/80530",
+      "type": "작품"
+    },
+    {
+      "id": "aic-59856",
+      "museum": "시카고 미술관",
+      "title": "The Crucifixion",
+      "artist": "Lucas Cranach the Elder",
+      "date": "1538",
+      "image": "https://www.artic.edu/iiif/2/f5eb11a2-945f-f7cb-9994-ab54e8f24804/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/59856",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16327",
+      "museum": "시카고 미술관",
+      "title": "The Annunciation",
+      "artist": "Jean Hey, (the Master of Moulins)",
+      "date": "1490–95",
+      "image": "https://www.artic.edu/iiif/2/77951d0c-d781-eac6-f4ff-f13cc5cfc0cf/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16327",
+      "type": "작품"
+    },
+    {
+      "id": "aic-878",
+      "museum": "시카고 미술관",
+      "title": "Wounded Eurydice",
+      "artist": "Jean Baptiste Camille Corot",
+      "date": "1868–70",
+      "image": "https://www.artic.edu/iiif/2/f024968c-3cb1-f1cc-b1af-2a1d40b7e193/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/878",
+      "type": "작품"
+    },
+    {
+      "id": "aic-67362",
+      "museum": "시카고 미술관",
+      "title": "Saint Martin and the Beggar",
+      "artist": "Domenico Theotokópoulos, called El Greco",
+      "date": "c. 1597–c. 1600",
+      "image": "https://www.artic.edu/iiif/2/52098776-6e2e-9683-e258-7b1cec8660dd/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/67362",
+      "type": "작품"
+    },
+    {
+      "id": "aic-5304",
+      "museum": "시카고 미술관",
+      "title": "Homer Dictating",
+      "artist": "Pier Francesco Mola",
+      "date": "1660–65",
+      "image": "https://www.artic.edu/iiif/2/8eed2fbf-5090-4fb2-8f7a-74e97c8e6eaf/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/5304",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81540",
+      "museum": "시카고 미술관",
+      "title": "The Departure of the Boats, Étretat",
+      "artist": "Claude Monet",
+      "date": "1885",
+      "image": "https://www.artic.edu/iiif/2/6ca224d1-c3dc-a223-a127-0492301a2ebb/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81540",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110759",
+      "museum": "시카고 미술관",
+      "title": "Alessandro de' Medici",
+      "artist": "Pontormo, (Jacopo Carrucci)",
+      "date": "1534–35",
+      "image": "https://www.artic.edu/iiif/2/2b751a0e-a492-7fa9-749c-6667cdd1c928/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110759",
+      "type": "작품"
+    },
+    {
+      "id": "aic-57049",
+      "museum": "시카고 미술관",
+      "title": "The Obelisk",
+      "artist": "Hubert Robert",
+      "date": "1787",
+      "image": "https://www.artic.edu/iiif/2/3b8084b4-5fb4-700a-bc0a-16e6fa4698b8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/57049",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110782",
+      "museum": "시카고 미술관",
+      "title": "Diana and Actaeon",
+      "artist": "Jacopo Bassano",
+      "date": "1585–92",
+      "image": "https://www.artic.edu/iiif/2/7ee5e05c-9dfa-ef87-2dd9-2696da7dbc74/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110782",
+      "type": "작품"
+    },
+    {
+      "id": "aic-74967",
+      "museum": "시카고 미술관",
+      "title": "The Fates Gathering in the Stars",
+      "artist": "Elihu Vedder",
+      "date": "1887",
+      "image": "https://www.artic.edu/iiif/2/94105fa4-8d1c-cbbd-bd02-80d77e8f0a84/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/74967",
+      "type": "작품"
+    },
+    {
+      "id": "aic-495",
+      "museum": "시카고 미술관",
+      "title": "Coast Scene",
+      "artist": "Reinier Nooms, called Zeeman",
+      "date": "c. 1655",
+      "image": "https://www.artic.edu/iiif/2/5a47a0b8-d21b-b5ae-c8f2-3b99476e6e75/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/495",
+      "type": "작품"
+    },
+    {
+      "id": "aic-87000",
+      "museum": "시카고 미술관",
+      "title": "Haymaking at Éragny",
+      "artist": "Camille Pissarro",
+      "date": "1892",
+      "image": "https://www.artic.edu/iiif/2/b84a9755-ca8d-8bd5-5a59-e910b20e3ba5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/87000",
+      "type": "작품"
+    },
+    {
+      "id": "aic-21668",
+      "museum": "시카고 미술관",
+      "title": "Eve",
+      "artist": "Lucas Cranach the Elder",
+      "date": "1533–37",
+      "image": "https://www.artic.edu/iiif/2/b07c2b88-f2a2-4d0a-e401-ebf8d7928373/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/21668",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16579",
+      "museum": "시카고 미술관",
+      "title": "Vétheuil",
+      "artist": "Claude Monet",
+      "date": "1901",
+      "image": "https://www.artic.edu/iiif/2/5a487230-6002-45a7-08c4-b2198a2a2c60/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16579",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81552",
+      "museum": "시카고 미술관",
+      "title": "Woman and Child at the Well",
+      "artist": "Camille Pissarro",
+      "date": "1882",
+      "image": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81552",
+      "type": "작품"
+    },
+    {
+      "id": "aic-17161",
+      "museum": "시카고 미술관",
+      "title": "Virgil Reading the \"Aeneid\" to Augustus, Octavia, and Livia",
+      "artist": "Jean Baptiste Joseph Wicar",
+      "date": "1790–93",
+      "image": "https://www.artic.edu/iiif/2/2cdaa4b6-c9d0-7230-952b-690b8e1cf4df/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/17161",
+      "type": "작품"
+    },
+    {
+      "id": "aic-110663",
+      "museum": "시카고 미술관",
+      "title": "The Combat of the Giaour and Hassan",
+      "artist": "Eugène Delacroix",
+      "date": "1826",
+      "image": "https://www.artic.edu/iiif/2/ae0793ac-8ace-6c4a-84d4-a33162ae6832/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/110663",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81548",
+      "museum": "시카고 미술관",
+      "title": "Young Peasant Having Her Coffee",
+      "artist": "Camille Pissarro",
+      "date": "1881",
+      "image": "https://www.artic.edu/iiif/2/335a59a4-3f5b-b9db-b8e8-861467d211ef/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81548",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111059",
+      "museum": "시카고 미술관",
+      "title": "Flowers and Fruit in a Porcelain Bowl",
+      "artist": "Juan de Zurbarán",
+      "date": "c. 1645",
+      "image": "https://www.artic.edu/iiif/2/9e4bfbcc-176f-3dac-4529-f67c9a98065c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111059",
+      "type": "작품"
+    },
+    {
+      "id": "aic-59944",
+      "museum": "시카고 미술관",
+      "title": "The Laundress",
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1877–79",
+      "image": "https://www.artic.edu/iiif/2/98d3c331-a4ef-f4a5-53a4-b9632a0b727c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/59944",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16633",
+      "museum": "시카고 미술관",
+      "title": "The Seine at Port-Marly, Piles of Sand",
+      "artist": "Alfred Sisley",
+      "date": "1875",
+      "image": "https://www.artic.edu/iiif/2/c4425cb6-d8b5-6390-603d-7f802406d05d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16633",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27310",
+      "museum": "시카고 미술관",
+      "title": "The Holy Family with Saints Elizabeth and John the Baptist",
+      "artist": "Peter Paul Rubens",
+      "date": "c. 1615",
+      "image": "https://www.artic.edu/iiif/2/caac7478-b78f-a94d-a36c-fc5dde17e7c9/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27310",
+      "type": "작품"
+    },
+    {
+      "id": "aic-72320",
+      "museum": "시카고 미술관",
+      "title": "Elaine",
+      "artist": "Toby Edward Rosenthal",
+      "date": "1874",
+      "image": "https://www.artic.edu/iiif/2/27d70359-d92b-18fb-b31a-f3dd4e3c78ac/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/72320",
+      "type": "작품"
+    },
+    {
+      "id": "aic-44017",
+      "museum": "시카고 미술관",
+      "title": "Landscape at Chailly",
+      "artist": "Frédéric Bazille",
+      "date": "1865",
+      "image": "https://www.artic.edu/iiif/2/c4648834-49dd-3589-6ac3-66d41fd574ef/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/44017",
+      "type": "작품"
+    },
+    {
+      "id": "aic-94126",
+      "museum": "시카고 미술관",
+      "title": "Still Life with Monkey, Fruits, and Flowers",
+      "artist": "Jean-Baptiste Oudry",
+      "date": "1724",
+      "image": "https://www.artic.edu/iiif/2/293ab61e-5536-c2d3-936a-4116f027260c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/94126",
+      "type": "작품"
+    },
+    {
+      "id": "aic-68388",
+      "museum": "시카고 미술관",
+      "title": "Catskill Mountains",
+      "artist": "George Inness",
+      "date": "1870",
+      "image": "https://www.artic.edu/iiif/2/842d212c-c755-f372-d73f-7d0581051c46/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/68388",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81509",
+      "museum": "시카고 미술관",
+      "title": "Arleux-Palluel, The Bridge of Trysts",
+      "artist": "Jean Baptiste Camille Corot",
+      "date": "1871–72",
+      "image": "https://www.artic.edu/iiif/2/2661329a-3c67-6216-82eb-90c755bb42b8/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81509",
+      "type": "작품"
+    },
+    {
+      "id": "aic-663",
+      "museum": "시카고 미술관",
+      "title": "Alice",
+      "artist": "William Merritt Chase",
+      "date": "1892",
+      "image": "https://www.artic.edu/iiif/2/91fcc71a-50eb-f418-85f5-d11fc81e8d83/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/663",
+      "type": "작품"
+    },
+    {
+      "id": "aic-65847",
+      "museum": "시카고 미술관",
+      "title": "A Family Meal",
+      "artist": "Evert Pieters",
+      "date": "1890s (?)",
+      "image": "https://www.artic.edu/iiif/2/d5b9b3c8-66b4-d061-43ee-307cc42e1ae6/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/65847",
+      "type": "작품"
+    },
+    {
+      "id": "aic-120154",
+      "museum": "시카고 미술관",
+      "title": "Still Life—Strawberries, Nuts, &c.",
+      "artist": "Raphaelle Peale",
+      "date": "1822",
+      "image": "https://www.artic.edu/iiif/2/1cddae1c-99d5-462f-4aa6-128c0732ac11/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/120154",
+      "type": "작품"
+    },
+    {
+      "id": "aic-121629",
+      "museum": "시카고 미술관",
+      "title": "Life Study (Study of an Egyptian Girl)",
+      "artist": "John Singer Sargent",
+      "date": "1891",
+      "image": "https://www.artic.edu/iiif/2/e6dd6199-c245-d1b4-a997-ce89eafb48ca/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/121629",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111062",
+      "museum": "시카고 미술관",
+      "title": "Te raau rahi (The Big Tree)",
+      "artist": "Paul Gauguin",
+      "date": "1891",
+      "image": "https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111062",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16495",
+      "museum": "시카고 미술관",
+      "title": "Rinaldo and the Magus of Ascalon",
+      "artist": "Giovanni Battista Tiepolo",
+      "date": "c. 1742–45",
+      "image": "https://www.artic.edu/iiif/2/bd2dd3d8-14f3-7acc-baf7-1033694d3740/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16495",
+      "type": "작품"
+    },
+    {
+      "id": "aic-100060",
+      "museum": "시카고 미술관",
+      "title": "Alexander at the Tomb of Cyrus the Great",
+      "artist": "Pierre Henri de Valenciennes",
+      "date": "1796",
+      "image": "https://www.artic.edu/iiif/2/7403cc73-8d41-1464-18df-4b6e89affff0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/100060",
+      "type": "작품"
+    },
+    {
+      "id": "aic-16488",
+      "museum": "시카고 미술관",
+      "title": "Armida Encounters the Sleeping Rinaldo",
+      "artist": "Giovanni Battista Tiepolo",
+      "date": "c. 1742–45",
+      "image": "https://www.artic.edu/iiif/2/633f464c-203f-f7b9-a251-7a2073f4b05d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/16488",
+      "type": "작품"
+    },
+    {
+      "id": "aic-27027",
+      "museum": "시카고 미술관",
+      "title": "The Rock of Hautepierre",
+      "artist": "Gustave Courbet",
+      "date": "c. 1869",
+      "image": "https://www.artic.edu/iiif/2/e0f47937-a1ee-76b4-6505-35a33119a634/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/27027",
+      "type": "작품"
+    },
+    {
+      "id": "aic-146953",
+      "museum": "시카고 미술관",
+      "title": "Two Cows and a Young Bull beside a Fence in a Meadow",
+      "artist": "Paulus Potter",
+      "date": "1647",
+      "image": "https://www.artic.edu/iiif/2/5de78980-17d7-8fb5-83de-7b2ae4e997f2/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/146953",
+      "type": "작품"
+    },
+    {
+      "id": "aic-100342",
+      "museum": "시카고 미술관",
+      "title": "Saint Francis",
+      "artist": "Peter Paul Rubens",
+      "date": "c. 1615",
+      "image": "https://www.artic.edu/iiif/2/fa4dd0f2-382c-076c-ff20-c59a2774400c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/100342",
+      "type": "작품"
+    },
+    {
+      "id": "aic-59002",
+      "museum": "시카고 미술관",
+      "title": "Souvenir of the Environs of Lake Nemi",
+      "artist": "Jean Baptiste Camille Corot",
+      "date": "1865",
+      "image": "https://www.artic.edu/iiif/2/25cae01d-82c7-7060-0070-643727437126/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/59002",
+      "type": "작품"
+    },
+    {
+      "id": "aic-11392",
+      "museum": "시카고 미술관",
+      "title": "Ecce Agnus Dei",
+      "artist": "Bartolomé Esteban Murillo",
+      "date": "c. 1655",
+      "image": "https://www.artic.edu/iiif/2/666d318a-dc2a-0e58-f734-961ab7c2930a/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/11392",
+      "type": "작품"
+    },
+    {
+      "id": "aic-97907",
+      "museum": "시카고 미술관",
+      "title": "A Mexican Vaquero",
+      "artist": "Frederic Remington",
+      "date": "1890",
+      "image": "https://www.artic.edu/iiif/2/005f82e8-fe78-0395-c03f-894a246fb922/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/97907",
+      "type": "작품"
+    },
+    {
+      "id": "aic-80499",
+      "museum": "시카고 미술관",
+      "title": "Dorothea and Francesca",
+      "artist": "Cecilia Beaux",
+      "date": "1898",
+      "image": "https://www.artic.edu/iiif/2/ed1b3063-8ce3-d4bc-50cb-b96f13f015e2/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/80499",
+      "type": "작품"
+    },
+    {
+      "id": "aic-34461",
+      "museum": "시카고 미술관",
+      "title": "Polynesian Woman with Children",
+      "artist": "Paul Gauguin",
+      "date": "1901",
+      "image": "https://www.artic.edu/iiif/2/cc5cdb81-14cf-27e9-eda8-94c08244ebaa/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/34461",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111617",
+      "museum": "시카고 미술관",
+      "title": "Cabin in the Cotton",
+      "artist": "Horace Pippin",
+      "date": "c. 1931–37",
+      "image": "https://www.artic.edu/iiif/2/18dd28cc-ae57-b852-cbc4-d184c6f0555d/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111617",
+      "type": "작품"
+    },
+    {
+      "id": "aic-43145",
+      "museum": "시카고 미술관",
+      "title": "View of Delphi with a Procession",
+      "artist": "Claude Lorrain",
+      "date": "1673",
+      "image": "https://www.artic.edu/iiif/2/2e7e28aa-a77b-c7f8-852b-708c1171f928/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/43145",
+      "type": "작품"
+    },
+    {
+      "id": "aic-152851",
+      "museum": "시카고 미술관",
+      "title": "Sketch for The Revolt of Cairo",
+      "artist": "Anne-Louis Girodet de Roussy-Trioson",
+      "date": "c. 1810",
+      "image": "https://www.artic.edu/iiif/2/ec14e825-ed02-c8a5-c25d-c04cbbc6a471/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/152851",
+      "type": "작품"
+    },
+    {
+      "id": "aic-9672",
+      "museum": "시카고 미술관",
+      "title": "Christ Receiving the Children",
+      "artist": "Sébastien Bourdon",
+      "date": "c. 1655",
+      "image": "https://www.artic.edu/iiif/2/beeba230-022f-449a-a2fd-c0cf6c47d232/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/9672",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111377",
+      "museum": "시카고 미술관",
+      "title": "For Sunday's Dinner",
+      "artist": "William Michael Harnett",
+      "date": "1888",
+      "image": "https://www.artic.edu/iiif/2/3cea045a-92d6-36cf-1508-2c99ea740218/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111377",
+      "type": "작품"
+    },
+    {
+      "id": "aic-866",
+      "museum": "시카고 미술관",
+      "title": "Helena Tromper Du Bois",
+      "artist": "Anthony van Dyck",
+      "date": "c. 1631",
+      "image": "https://www.artic.edu/iiif/2/8f899167-2faf-bd0d-cf9c-9ca2fcb07a4b/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/866",
+      "type": "작품"
+    },
+    {
+      "id": "aic-109418",
+      "museum": "시카고 미술관",
+      "title": "Bathers",
+      "artist": "Paul Cezanne",
+      "date": "1890–94",
+      "image": "https://www.artic.edu/iiif/2/5ec2faea-0636-15d9-9c95-2fd89f85196c/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/109418",
+      "type": "작품"
+    },
+    {
+      "id": "aic-39554",
+      "museum": "시카고 미술관",
+      "title": "An Alpine Scene",
+      "artist": "Gustave Courbet",
+      "date": "1874",
+      "image": "https://www.artic.edu/iiif/2/54b7fd5e-3467-f777-45e7-0719400ecfc0/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/39554",
+      "type": "작품"
+    },
+    {
+      "id": "aic-111618",
+      "museum": "시카고 미술관",
+      "title": "The Battle of Zama",
+      "artist": "After Cornelis Cort",
+      "date": "After 1567",
+      "image": "https://www.artic.edu/iiif/2/6bde48ea-58f0-33eb-2d0b-a45aff7131e6/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/111618",
+      "type": "작품"
+    },
+    {
+      "id": "aic-81503",
+      "museum": "시카고 미술관",
+      "title": "Arab Horseman Attacked by a Lion",
+      "artist": "Eugène Delacroix",
+      "date": "1849–50",
+      "image": "https://www.artic.edu/iiif/2/c4b0d9da-e89a-df7f-904a-9550697c11f5/full/400,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/81503",
+      "type": "작품"
+    }
+  ]
+}
