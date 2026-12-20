@@ -3,10 +3,11 @@ import { Link, Navigate, Route, Routes, useParams, useSearchParams } from 'react
 import { Layout } from './Layout';
 import { LoginPage } from './LoginPage';
 import { PublicCatalogue } from './PublicCatalogue';
+import { AicArtworkImage } from './AicArtworkImage';
 import { startAutoSync } from './sync';
 import { isArrayOf, isNum, isObj, isStr, newId, useStored } from './store';
 import { Field, KV, Note, PageHeader, Planned, Section, Segmented, TextLink } from './ui';
-import { artworkPage, buildQuestion, seeded, detail, imageUrl, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
+import { artworkPage, buildQuestion, seeded, detail, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
 
 const NAV = [
   { to: '/', label: '박물관 둘러보기' },
@@ -110,7 +111,7 @@ function Card({ a, faved, toggle }: { a: ArtSummary; faved: boolean; toggle: () 
   return (
     <li className="panel flex flex-col overflow-hidden">
       <Link to={`/a/${a.id}`} className="block bg-[var(--bg-subtle)]">
-        {a.image_id ? <img src={imageUrl(a.image_id, 400)} alt={a.thumbnail?.alt_text ?? a.title} loading="lazy" className="aspect-[4/3] w-full object-contain" /> : null}
+        {a.image_id ? <AicArtworkImage id={a.id} imageId={a.image_id} alt={a.thumbnail?.alt_text ?? a.title} sourceLink={false} className="aspect-[4/3] w-full object-contain" /> : null}
       </Link>
       <div className="flex flex-1 flex-col gap-1 p-3">
         <Link to={`/a/${a.id}`} className="line-clamp-2 text-sm font-medium hover:underline">
@@ -226,7 +227,7 @@ function Detail({
           <div className="grid gap-6 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
             <div className="panel bg-[var(--bg-subtle)] p-2">
               {a.is_public_domain && a.image_id ? (
-                <img src={imageUrl(a.image_id)} alt={a.thumbnail?.alt_text ?? a.title} className="mx-auto max-h-[70vh] w-auto" />
+                <AicArtworkImage id={a.id} imageId={a.image_id} alt={a.thumbnail?.alt_text ?? a.title} large className="mx-auto max-h-[70vh] w-auto" />
               ) : (
                 <p className="muted p-4 text-sm">공개 도메인 이미지가 아니어서 이미지를 보여 주지 않습니다.</p>
               )}
@@ -285,7 +286,7 @@ function Favorites({ favs, remove }: { favs: Fav[]; remove: (id: number) => void
           {favs.map((f) => (
             <li key={f.id} className="panel flex flex-col overflow-hidden">
               <Link to={`/a/${f.id}`} className="block bg-[var(--bg-subtle)]">
-                {f.image_id ? <img src={imageUrl(f.image_id, 400)} alt={f.title} loading="lazy" className="aspect-[4/3] w-full object-contain" /> : null}
+                {f.image_id ? <AicArtworkImage id={f.id} imageId={f.image_id} alt={f.title} sourceLink={false} className="aspect-[4/3] w-full object-contain" /> : null}
               </Link>
               <div className="flex flex-1 flex-col gap-1 p-3">
                 <Link to={`/a/${f.id}`} className="line-clamp-2 text-sm font-medium hover:underline">
@@ -378,7 +379,7 @@ function Quiz() {
       {q ? (
         <div className="mt-4 grid gap-4 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
           <div className="panel bg-[var(--bg-subtle)] p-2">
-            <img src={imageUrl(q.art.image_id!)} alt="퀴즈 작품" className="mx-auto max-h-[60vh] w-auto" />
+            <AicArtworkImage key={q.art.id} id={q.art.id} imageId={q.art.image_id!} alt="퀴즈 작품" sourceLink={false} large className="mx-auto max-h-[60vh] w-auto" />
           </div>
           <div>
             <p className="text-sm font-medium">이 작품의 작가는 누구일까요?</p>

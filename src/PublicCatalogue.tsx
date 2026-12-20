@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { isArrayOf, useStored } from './store';
+import { loadCommonsCopies } from './commons';
 import { Note, PageHeader } from './ui';
 import { artworkImage, currentSavedItems, filterCatalogue, imageCredit, isItem, isSaved, type MuseumItem, type Saved } from './catalogue';
 
@@ -67,15 +68,15 @@ export function PublicCatalogue() {
   const search = params.toString() ? '?' + params.toString() : '';
   useEffect(() => {
     const ctl = new AbortController();
-    Promise.allSettled(FILES.map(async f => {
+    Promise.all([loadCommonsCopies(), Promise.allSettled(FILES.map(async f => {
       const r = await fetch(import.meta.env.BASE_URL + 'data/' + f + '.json',{signal:ctl.signal});
       if (!r.ok) throw new Error(f);
       const data = await r.json() as { items: unknown[]; updatedAt: string };
       return { items: data.items.filter(isItem), updatedAt: data.updatedAt };
-    })).then(results => {
+    }))]).then(([copies,results]) => {
       if (ctl.signal.aborted) return;
       const success = results.flatMap(r=>r.status==='fulfilled'?[r.value]:[]);
-      setItems(success.flatMap(r=>r.items));
+      setItems(success.flatMap(r=>r.items).map(x=>({...x,commons:copies[x.id]})));
       setUpdated(success.map(r=>r.updatedAt).filter(Boolean));
       setFailedCount(FILES.length-success.length);
       setLoading(false);
@@ -107,7 +108,7 @@ export function PublicCatalogue() {
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)]">
         <figure className="min-w-0">
           <ArtImage key={found.id+artworkImage(found,true)} item={found} large />
-          {artworkImage(found) ? <figcaption className="muted mt-2 text-xs">{imageCredit(found)} <a href={found.url} className="link" target="_blank" rel="noreferrer">출처 확인</a></figcaption> : null}
+          {artworkImage(found) ? <figcaption className="muted mt-2 text-xs">{imageCredit(found)} <a href={found.url} className="link" target="_blank" rel="noreferrer">출처 확인</a>{found.commons ? <> / <a href={found.commons.source} className="link" target="_blank" rel="noreferrer">이미지 출처</a></> : null}</figcaption> : null}
         </figure>
         <section className="min-w-0">
           <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)] text-sm">
@@ -145,14 +146,14 @@ export function PublicCatalogue() {
           <h2 className="mt-1 text-sm font-medium group-hover:underline">{x.title}</h2>
           <p className="muted text-xs">{[x.artist,x.date].filter(Boolean).join(' / ')}</p>
         </Link>
-        {artworkImage(x) ? <p className="faint mt-1 text-xs">{imageCredit(x)}</p> : null}
+        {artworkImage(x) ? <p className="faint mt-1 text-xs">{imageCredit(x)}{x.commons ? <> / <a href={x.commons.source} className="link" target="_blank" rel="noreferrer">이미지 출처</a></> : null}</p> : null}
         <button className="btn mt-2 w-full" type="button" aria-pressed={saved.some(r=>r.id===x.id)} onClick={()=>toggle(x)}>{saved.some(r=>r.id===x.id)?'내 목록에서 빼기':'내 목록에 추가'}</button>
       </li>)}
     </ul>
     {lastPage > 1 ? <div className="mt-5 flex items-center justify-center gap-3"><button className="btn" disabled={currentPage===1} onClick={()=>showPage(currentPage-1)}>이전</button><span className="muted text-sm">{currentPage} / {lastPage} 페이지</span><button className="btn" disabled={currentPage===lastPage} onClick={()=>showPage(currentPage+1)}>다음</button></div> : null}
     <details className="more mt-6 border-t border-[var(--border)] pt-3">
       <summary>자료 출처와 이미지 이용 조건</summary>
-      <p className="muted mt-2 text-sm">국립중앙박물관은 작품별 공공누리 제1유형 표시를 확인한 이미지만 표시합니다. 해외 작품은 공개 도메인 이미지로 연결합니다. 이미지 이용 조건이 확인되지 않은 자료의 경우 원본에서 확인할 수 있습니다.</p>
+      <p className="muted mt-2 text-sm">국립중앙박물관은 작품별 공공누리 제1유형 표시를 확인한 이미지만 표시합니다. 해외 작품은 공개 도메인 이미지로 연결합니다. 시카고 작품은 공식 작품 ID와 일치하는 Wikimedia Commons 공개 도메인 이미지도 활용합니다. 이미지 이용 조건이 확인되지 않은 자료의 경우 원본에서 확인할 수 있습니다.</p>
       <ul className="mt-2 text-sm">{sources.map(([name,url])=><li key={name}><a className="link" href={url} target="_blank" rel="noreferrer">{name}</a></li>)}</ul>
       {updated.length ? <p className="muted mt-2 text-xs">마지막 수집 {new Date([...updated].sort().at(-1)!).toLocaleDateString('ko-KR')}</p> : null}
     </details>

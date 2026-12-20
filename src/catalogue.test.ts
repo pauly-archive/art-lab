@@ -15,6 +15,12 @@ describe('museum gallery',()=>{
     expect(artworkImage(aic,true)).toContain('/full/843,/');
     expect(artworkImage(aic)).toContain('/full/400,/');
   });
+  it('uses an exact ID matched and independently licensed Commons copy',()=>{
+    const copy={image:'https://thumb.wikimedia.org/wikipedia/commons/thumb/P/abc.jpg', source:'https://commons.wikimedia.org/wiki/File:Abc.jpg',license:'Public domain' as const};
+    expect(artworkImage({...aic,commons:copy})).toBe(copy.image);
+    expect(artworkImage({...aic,commons:{...copy,image:'https://bad.test/a.jpg'}})).toBe(aic.image);
+    expect(artworkImage({...nmk,commons:copy})).toBe(nmk.image);
+  });
   it('rejects unexpected sources and poster URLs',()=>{
     expect(artworkImage({...nmk,image:'https://other.test/relic_image/a.jpg'})).toBe('');
     expect(artworkImage({...aic,id:'aic-exhi-1'})).toBe('');

@@ -17,7 +17,7 @@ beforeEach(()=>{
   root=createRoot(host);
   vi.spyOn(window,'scrollTo').mockImplementation(()=>{});
   vi.stubGlobal('fetch',vi.fn(async (url:string)=>({
-    ok:true, json:async()=>({updatedAt:'2026-12-20',items:url.includes('nmk-collection')?[item,listing]:[]})
+    ok:true, json:async()=>({updatedAt:'2026-12-20',items:url.includes('nmk-collection')?[item,listing]:[],copies:{}})
   })));
 });
 afterEach(async()=>{

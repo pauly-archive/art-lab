@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p public/data
           if git fetch --depth=1 origin gh-pages; then
-            for f in nmk-collection nmk-exhibitions met aic cma cma-exhibitions; do
+            for f in nmk-collection nmk-exhibitions met aic aic-images cma cma-exhibitions; do
               if git show FETCH_HEAD:data/$f.json > /tmp/museum-$f.json 2>/dev/null; then
                 if [ ! -f public/data/$f.json ] || [ "$(jq -r .updatedAt /tmp/museum-$f.json)" \> "$(jq -r .updatedAt public/data/$f.json)" ]; then
                   cp /tmp/museum-$f.json public/data/$f.json
@@ -51,6 +51,10 @@ jobs:
       - name: Refresh public museum catalog
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 scripts/collect-museums.py
+      - name: Refresh licensed Wikimedia copies
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: node scripts/collect-aic-images.mjs
+      - run: node --test scripts/test-aic-images.mjs
       - run: python3 scripts/test-collect-museums.py
       - run: npm run typecheck
       - run: npm run lint
