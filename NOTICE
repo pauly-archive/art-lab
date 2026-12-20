@@ -1,0 +1,13 @@
+Art Lab
+
+This project uses data from the Art Institute of Chicago API.
+https://api.artic.edu/docs/
+
+Artwork data is licensed under a Creative Commons Zero (CC0) 1.0 designation
+and the Terms and Conditions of artic.edu, except the description field, which is
+licensed under CC BY 4.0. This project does not request or display the
+description field.
+
+Images are loaded directly from the Art Institute of Chicago IIIF image server
+and only for artworks marked as public domain (is_public_domain = true).
+No images or data are stored in this repository.
