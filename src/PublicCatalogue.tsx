@@ -53,7 +53,7 @@ export function PublicCatalogue() {
     <PageHeader title="박물관과 미술관" desc="국내외 박물관의 전시와 공개 소장품을 한곳에서 둘러봅니다." actions={<Link className="btn" to="/aic">시카고 작품 검색</Link>}/>
     <div className="grid gap-2 sm:grid-cols-3">
       <label><span className="label">기관</span><select className="input" value={museum} onChange={e=>{setMuseum(e.target.value);setPage(1);}}><option>전체</option>{sources.map(s=><option key={s[0]}>{s[0]}</option>)}</select></label>
-      <label><span className="label">분류</span><select className="input" value={kind} onChange={e=>{setKind(e.target.value);setPage(1);}}>{['전체','전시','소장품','작품','내 목록'].map(k=><option key={k}>{k}</option>)}</select></label>
+      <label><span className="label">분류</span><select className="input" value={kind} onChange={e=>{setKind(e.target.value);setPage(1);}}>{['전체',...new Set(items.map(x=>x.type)),'내 목록'].map(k=><option key={k}>{k}</option>)}</select></label>
       <label><span className="label">작품 또는 전시 검색</span><input className="input" value={query} onChange={e=>{setQuery(e.target.value);setPage(1);}} /></label>
     </div>
     <p className="faint text-xs">공개 수집 자료 {items.length}건, 표시 {filtered.length}건{updated.length ? ' / 마지막 수집 '+new Date(updated.sort().at(-1)!).toLocaleDateString('ko-KR') : ''}</p>

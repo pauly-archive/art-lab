@@ -58,24 +58,44 @@ def nmk_exhibitions():
         id=re.search(r'exhiSpThemId=(\d+)',url).group(1)
         items.append({'id':'nmk-exhi-'+id,'museum':'국립중앙박물관','title':clean(title),'artist':clean(place),'date':clean(date),'image':'','url':urljoin(NMK_EXHI,html.unescape(url)), 'type':'전시'})
     return items
-def met():
-    items=[]
-    for id in MET_IDS:
-        try:
-            obj=json.loads(get(MET_API+str(id)))
-            if obj.get('isPublicDomain') and obj.get('primaryImageSmall') and obj.get('objectURL'):
-                items.append({'id':'met-'+str(id),'museum':'메트로폴리탄 미술관','title':obj['title'],'artist':obj.get('artistDisplayName',''),'date':obj.get('objectDate',''),'image':obj['primaryImageSmall'],'url':obj['objectURL'],'type':'작품'})
-        except Exception as e: print('Met',id,str(e)[:100])
+MET_SEARCH = 'https://collectionapi.metmuseum.org/public/collection/v1.1/search?'
+# v1 search was retired on 2026-10-01; v1.1 is paginated with offset and limit.
+MET_QUERIES = [
+    {'q': 'Korea', 'departmentId': 6, 'hasImages': 'true'},
+    {'q': '*', 'isHighlight': 'true', 'hasImages': 'true'},
+]
+def met_ids(params, limit):
+    ids = []
+    for offset in range(0, limit, 100):
+        batch = json.loads(get(MET_SEARCH + urlencode({**params, 'offset': offset, 'limit': 100}))).get('objectIDs') or []
+        ids.extend(batch)
+        if len(batch) < 100: break
         time.sleep(1)
+    return ids[:limit]
+def met():
+    items = []
+    ids = list(dict.fromkeys(MET_IDS + [i for q in MET_QUERIES for i in met_ids(q, 200)]))
+    done = {x['id'] for x in json.loads((OUT / 'met.json').read_text()).get('items', [])} if (OUT / 'met.json').exists() else set()
+    for id in ids:
+        if 'met-' + str(id) in done: continue
+        try:
+            obj = json.loads(get(MET_API + str(id)))
+            if obj.get('isPublicDomain') and obj.get('primaryImageSmall') and obj.get('objectURL'):
+                kind = '한국 작품' if obj.get('culture') == 'Korea' or 'Korea' in (obj.get('country') or '') else '작품'
+                items.append({'id': 'met-' + str(id), 'museum': '메트로폴리탄 미술관', 'title': obj['title'], 'artist': obj.get('artistDisplayName', ''), 'date': obj.get('objectDate', ''), 'image': obj['primaryImageSmall'], 'url': obj['objectURL'], 'type': kind})
+        except Exception as e: print('Met', id, str(e)[:100])
+        time.sleep(0.3)
     return items
 def aic():
-    items=[]
-    # Single collection search and licensed image links rather than downloading images.
-    params=urlencode({'q':'painting','limit':50,'fields':'id,title,artist_title,date_display,image_id,is_public_domain','query[term][is_public_domain]':'true'})
-    objs=json.loads(get(AIC_API+'/artworks/search?'+params)).get('data',[])
-    for obj in objs:
-        if obj.get('is_public_domain') and obj.get('image_id'):
-            items.append({'id':'aic-'+str(obj['id']),'museum':'시카고 미술관','title':obj['title'],'artist':obj.get('artist_title') or '', 'date':obj.get('date_display') or '', 'image':'https://www.artic.edu/iiif/2/'+obj['image_id']+'/full/400,/0/default.jpg','url':'https://www.artic.edu/artworks/'+str(obj['id']),'type':'작품'})
+    items = []
+    # Only public-domain records; images stay on the museum's IIIF server.
+    for page in range(1, 4):
+        params = urlencode({'q': 'painting', 'page': page, 'limit': 100, 'fields': 'id,title,artist_title,date_display,image_id,is_public_domain', 'query[term][is_public_domain]': 'true'})
+        objs = json.loads(get(AIC_API + '/artworks/search?' + params)).get('data', [])
+        for obj in objs:
+            if obj.get('is_public_domain') and obj.get('image_id'):
+                items.append({'id': 'aic-' + str(obj['id']), 'museum': '시카고 미술관', 'title': obj['title'], 'artist': obj.get('artist_title') or '', 'date': obj.get('date_display') or '', 'image': 'https://www.artic.edu/iiif/2/' + obj['image_id'] + '/full/400,/0/default.jpg', 'url': 'https://www.artic.edu/artworks/' + str(obj['id']), 'type': '작품'})
+        time.sleep(1)
     return items
 def cma():
     base = 'https://openaccess-api.clevelandart.org/api/artworks/?'
