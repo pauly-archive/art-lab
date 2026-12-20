@@ -1,0 +1,405 @@
+{
+  "updatedAt": "2026-12-20T08:12:30.307075+00:00",
+  "items": [
+    {
+      "id": "cma-94979",
+      "museum": "클리블랜드 미술관",
+      "title": "Nathaniel Hurd",
+      "artist": "John Singleton Copley (American, born the thirteen colonies, 1738–1815)",
+      "date": "c. 1765",
+      "image": "https://openaccess-cdn.clevelandart.org/1915.534/1915.534_web.jpg",
+      "url": "https://clevelandart.org/art/1915.534",
+      "type": "작품"
+    },
+    {
+      "id": "cma-102578",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of Dora Wheeler",
+      "artist": "William Merritt Chase (American, 1849–1916)",
+      "date": "1882–83",
+      "image": "https://openaccess-cdn.clevelandart.org/1921.1239/1921.1239_web.jpg",
+      "url": "https://clevelandart.org/art/1921.1239",
+      "type": "작품"
+    },
+    {
+      "id": "cma-92937",
+      "museum": "클리블랜드 미술관",
+      "title": "Stag at Sharkey's",
+      "artist": "George Bellows (American, 1882–1925)",
+      "date": "1909",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_web.jpg",
+      "url": "https://clevelandart.org/art/1922.1133",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151904",
+      "museum": "클리블랜드 미술관",
+      "title": "The Biglin Brothers Turning the Stake",
+      "artist": "Thomas Eakins (American, 1844–1916)",
+      "date": "1873",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.1984/1927.1984_web.jpg",
+      "url": "https://clevelandart.org/art/1927.1984",
+      "type": "작품"
+    },
+    {
+      "id": "cma-110180",
+      "museum": "클리블랜드 미술관",
+      "title": "The Race Track (Death on a Pale Horse)",
+      "artist": "Albert Pinkham Ryder (American, 1847–1917)",
+      "date": "c. 1896–1908",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.8/1928.8_web.jpg",
+      "url": "https://clevelandart.org/art/1928.8",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141639",
+      "museum": "클리블랜드 미술관",
+      "title": "Twilight in the Wilderness",
+      "artist": "Frederic Edwin Church (American, 1826–1900)",
+      "date": "1860",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_web.jpg",
+      "url": "https://clevelandart.org/art/1965.233",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149112",
+      "museum": "클리블랜드 미술관",
+      "title": "Church Street El",
+      "artist": "Charles Sheeler (American, 1883–1965)",
+      "date": "1920",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.43/1977.43_web.jpg",
+      "url": "https://clevelandart.org/art/1977.43",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135299",
+      "museum": "클리블랜드 미술관",
+      "title": "Adeline Ravoux",
+      "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+      "date": "1890",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg",
+      "url": "https://clevelandart.org/art/1958.31",
+      "type": "작품"
+    },
+    {
+      "id": "cma-93014",
+      "museum": "클리블랜드 미술관",
+      "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
+      "artist": "Thomas Cole (American, born England,1801–1848)",
+      "date": "1838",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_web.jpg",
+      "url": "https://clevelandart.org/art/1917.1335",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135382",
+      "museum": "클리블랜드 미술관",
+      "title": "The Red Kerchief",
+      "artist": "Claude Monet (French, 1840–1926)",
+      "date": "c. 1868–73",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.39/1958.39_web.jpg",
+      "url": "https://clevelandart.org/art/1958.39",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128391",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Family Playing Music",
+      "artist": "Pieter de Hooch (Dutch, 1629–1684)",
+      "date": "1663",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.355/1951.355_web.jpg",
+      "url": "https://clevelandart.org/art/1951.355",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140161",
+      "museum": "클리블랜드 미술관",
+      "title": "A Woman's Work",
+      "artist": "John Sloan (American, 1871–1951)",
+      "date": "1912",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.160/1964.160_web.jpg",
+      "url": "https://clevelandart.org/art/1964.160",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125104",
+      "museum": "클리블랜드 미술관",
+      "title": "Frieze of Dancers",
+      "artist": "Edgar Degas (French, 1834–1917)",
+      "date": "c. 1895",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.83/1946.83_web.jpg",
+      "url": "https://clevelandart.org/art/1946.83",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138464",
+      "museum": "클리블랜드 미술관",
+      "title": "Cupid and Psyche",
+      "artist": "Jacques-Louis David (French, 1748–1825)",
+      "date": "1817",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.37/1962.37_web.jpg",
+      "url": "https://clevelandart.org/art/1962.37",
+      "type": "작품"
+    },
+    {
+      "id": "cma-127571",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Man, Possibly Girolamo Rosati",
+      "artist": "Lorenzo Lotto (Italian, 1480–1556)",
+      "date": "1533–34",
+      "image": "https://openaccess-cdn.clevelandart.org/1950.250/1950.250_web.jpg",
+      "url": "https://clevelandart.org/art/1950.250",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109245",
+      "museum": "클리블랜드 미술관",
+      "title": "Elizabeth Shewell West and Her Son, Raphael",
+      "artist": "Benjamin West (American, born the thirteen colonies, 1738–1820)",
+      "date": "c. 1770",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.393/1927.393_web.jpg",
+      "url": "https://clevelandart.org/art/1927.393",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160885",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of Tieleman Roosterman",
+      "artist": "Frans Hals (Dutch, c. 1581–1666)",
+      "date": "1634",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.173/1999.173_web.jpg",
+      "url": "https://clevelandart.org/art/1999.173",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140408",
+      "museum": "클리블랜드 미술관",
+      "title": "Peregrine Falcons (Duck Hawks)",
+      "artist": "John James Audubon (American, born Haiti, 1785–1851)",
+      "date": "c. 1827",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.351/1964.351_web.jpg",
+      "url": "https://clevelandart.org/art/1964.351",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117032",
+      "museum": "클리블랜드 미술관",
+      "title": "The Sacrifice of Isaac",
+      "artist": "Andrea del Sarto (Italian, 1486–1530)",
+      "date": "c. 1527",
+      "image": "https://openaccess-cdn.clevelandart.org/1937.577/1937.577_web.jpg",
+      "url": "https://clevelandart.org/art/1937.577",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135428",
+      "museum": "클리블랜드 미술관",
+      "title": "Hunting near Hartenfels Castle",
+      "artist": "Lucas Cranach the Elder (German, 1472–1553)",
+      "date": "1540",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.425/1958.425_web.jpg",
+      "url": "https://clevelandart.org/art/1958.425",
+      "type": "작품"
+    },
+    {
+      "id": "cma-131819",
+      "museum": "클리블랜드 미술관",
+      "title": "A Genoese Lady with Her Child",
+      "artist": "Anthony van Dyck (Flemish, 1599–1641)",
+      "date": "c. 1623–25",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.392/1954.392_web.jpg",
+      "url": "https://clevelandart.org/art/1954.392",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150389",
+      "museum": "클리블랜드 미술관",
+      "title": "The Holy Family on the Steps",
+      "artist": "Nicolas Poussin (French, 1594–1665)",
+      "date": "1648",
+      "image": "https://openaccess-cdn.clevelandart.org/1981.18/1981.18_web.jpg",
+      "url": "https://clevelandart.org/art/1981.18",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148758",
+      "museum": "클리블랜드 미술관",
+      "title": "The Crucifixion of Saint Andrew",
+      "artist": "Caravaggio (Italian, 1571–1610)",
+      "date": "1606–7",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.2/1976.2_web.jpg",
+      "url": "https://clevelandart.org/art/1976.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138359",
+      "museum": "클리블랜드 미술관",
+      "title": "Wineglass and a Bowl of Fruit",
+      "artist": "Willem Kalf (Dutch, 1619–1693)",
+      "date": "1663",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.292/1962.292_web.jpg",
+      "url": "https://clevelandart.org/art/1962.292",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137259",
+      "museum": "클리블랜드 미술관",
+      "title": "Mme L . . . (Laure Borreau)",
+      "artist": "Gustave Courbet (French, 1819–1877)",
+      "date": "1863",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.2/1962.2_web.jpg",
+      "url": "https://clevelandart.org/art/1962.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98268",
+      "museum": "클리블랜드 미술관",
+      "title": "George Washington at Princeton",
+      "artist": "Charles Willson Peale (American, born the thirteen colonies, 1741–1827), Workshop",
+      "date": "c. 1779",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.946/1917.946_web.jpg",
+      "url": "https://clevelandart.org/art/1917.946",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122351",
+      "museum": "클리블랜드 미술관",
+      "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+      "artist": "Joseph Mallord William Turner (British, 1775–1851)",
+      "date": "1835",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.647/1942.647_web.jpg",
+      "url": "https://clevelandart.org/art/1942.647",
+      "type": "작품"
+    },
+    {
+      "id": "cma-126769",
+      "museum": "클리블랜드 미술관",
+      "title": "Fight Between a Tiger and a Buffalo",
+      "artist": "Henri Rousseau (French, 1844–1910)",
+      "date": "1908",
+      "image": "https://openaccess-cdn.clevelandart.org/1949.186/1949.186_web.jpg",
+      "url": "https://clevelandart.org/art/1949.186",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149410",
+      "museum": "클리블랜드 미술관",
+      "title": "In the Waves (Dans les Vagues)",
+      "artist": "Paul Gauguin (French, 1848–1903)",
+      "date": "1889",
+      "image": "https://openaccess-cdn.clevelandart.org/1978.63/1978.63_web.jpg",
+      "url": "https://clevelandart.org/art/1978.63",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135661",
+      "museum": "클리블랜드 미술관",
+      "title": "Diana and Her Nymphs Departing for the Hunt",
+      "artist": "Peter Paul Rubens (Flemish, 1577–1640), Workshop",
+      "date": "c. 1615",
+      "image": "https://openaccess-cdn.clevelandart.org/1959.190/1959.190_web.jpg",
+      "url": "https://clevelandart.org/art/1959.190",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135214",
+      "museum": "클리블랜드 미술관",
+      "title": "The Troubadour",
+      "artist": "Honoré Daumier (French, 1808–1879)",
+      "date": "1868–73",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.23/1958.23_web.jpg",
+      "url": "https://clevelandart.org/art/1958.23",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97155",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Couple",
+      "artist": "",
+      "date": "c. 1580–88",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.793/1916.793_web.jpg",
+      "url": "https://clevelandart.org/art/1916.793",
+      "type": "작품"
+    },
+    {
+      "id": "cma-134072",
+      "museum": "클리블랜드 미술관",
+      "title": "Sunny Autumn Day",
+      "artist": "George Inness (American, 1825–1894)",
+      "date": "1892",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.578/1956.578_web.jpg",
+      "url": "https://clevelandart.org/art/1956.578",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125249",
+      "museum": "클리블랜드 미술관",
+      "title": "The Large Plane Trees (Road Menders at Saint-Rémy)",
+      "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+      "date": "1889",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.209/1947.209_web.jpg",
+      "url": "https://clevelandart.org/art/1947.209",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124089",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Woman",
+      "artist": "Rembrandt van Rijn (Dutch, 1606–1669), Studio",
+      "date": "1635 or earlier",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.90/1944.90_web.jpg",
+      "url": "https://clevelandart.org/art/1944.90",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136510",
+      "museum": "클리블랜드 미술관",
+      "title": "Water Lilies (Agapanthus)",
+      "artist": "Claude Monet (French, 1840–1926)",
+      "date": "c. 1915–26",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_web.jpg",
+      "url": "https://clevelandart.org/art/1960.81",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155783",
+      "museum": "클리블랜드 미술관",
+      "title": "The Power of Music",
+      "artist": "William Sidney Mount (American, 1807–1868)",
+      "date": "1847",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.110/1991.110_web.jpg",
+      "url": "https://clevelandart.org/art/1991.110",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136911",
+      "museum": "클리블랜드 미술관",
+      "title": "View of Florence",
+      "artist": "Thomas Cole (American, born England,1801–1848)",
+      "date": "1837",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.39/1961.39_web.jpg",
+      "url": "https://clevelandart.org/art/1961.39",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147017",
+      "museum": "클리블랜드 미술관",
+      "title": "Branch Hill Pond, Hampstead",
+      "artist": "John Constable (British, 1776–1837)",
+      "date": "1828",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.48/1972.48_web.jpg",
+      "url": "https://clevelandart.org/art/1972.48",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143602",
+      "museum": "클리블랜드 미술관",
+      "title": "Low Waterfall in a Wooded Landscape with a Dead Beech Tree",
+      "artist": "Jacob van Ruisdael (Dutch, 1628/29–1682)",
+      "date": "c. 1660–70",
+      "image": "https://openaccess-cdn.clevelandart.org/1967.63/1967.63_web.jpg",
+      "url": "https://clevelandart.org/art/1967.63",
+      "type": "작품"
+    }
+  ]
+}
