@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Route, Routes, useParams, useSearchParams } from 'react-router-dom';
 import { Layout } from './Layout';
+import { SyncPage } from './SyncPage';
 import { isArrayOf, isNum, isObj, isStr, newId, useStored } from './store';
 import { Field, KV, Note, PageHeader, Planned, Section, Segmented, TextLink } from './ui';
 import { artworkPage, buildQuestion, seeded, detail, imageUrl, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
@@ -10,6 +11,7 @@ const NAV = [
   { to: '/favorites', label: '즐겨찾기' },
   { to: '/journal', label: '감상 기록' },
   { to: '/quiz', label: '작가 퀴즈' },
+  { to: '/sync', label: '동기화' },
   { to: '/about', label: '안내와 출처' },
 ];
 
@@ -57,6 +59,7 @@ export function App() {
         <Route path="/favorites" element={<Favorites favs={favs} remove={(id) => setFavs((l) => l.filter((f) => f.id !== id))} />} />
         <Route path="/journal" element={<JournalPage entries={entries} remove={(id) => setEntries((l) => l.filter((e) => e.id !== id))} />} />
         <Route path="/quiz" element={<Quiz />} />
+        <Route path="/sync" element={<SyncPage />} />
         <Route path="/about" element={<About />} />
         <Route path="*" element={<p className="muted">없는 화면입니다. <TextLink to="/">둘러보기로</TextLink></p>} />
       </Routes>
@@ -417,6 +420,7 @@ function About() {
           <li>즐겨찾기와 감상 기록. 이 브라우저에만 저장됩니다</li>
           <li>작품을 보고 작가 맞히기</li>
           <li>기록 파일로 내보내기와 불러오기</li>
+          <li>Google 로그인 뒤 서버로 올리기와 받기. 로그인하지 않아도 모든 기능이 동작합니다</li>
         </ul>
       </Section>
       <Section title="자료 출처">
@@ -431,7 +435,7 @@ function About() {
         <p className="faint mt-2 text-xs">작품 정보는 미술관이 제공한 영어 원문 그대로이며 이 사이트가 번역하거나 덧붙이지 않았습니다.</p>
       </Section>
       <Section title="앞으로">
-        <Planned title="로그인과 동기화" phase="공통 백엔드 pauly-api 가 준비된 뒤" items={['Google 계정으로 로그인', '여러 기기에서 즐겨찾기와 감상 기록 동기화']} />
+        <Planned title="자동 동기화" phase="공통 백엔드 pauly-api 연결 다음 단계" items={['저장할 때 자동으로 올리기', '여러 기기의 변경을 합치기']} />
       </Section>
     </>
   );

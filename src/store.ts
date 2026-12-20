@@ -6,7 +6,8 @@
  */
 import { useEffect, useState } from 'react';
 
-export const PREFIX = 'art-lab:';
+export const APP = 'art-lab';
+export const PREFIX = `${APP}:`;
 
 export function load<T>(key: string, fallback: T, isValid: (x: unknown) => x is T): T {
   try {
