@@ -51,6 +51,7 @@ jobs:
       - name: Refresh public museum catalog
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 scripts/collect-museums.py
+      - run: python3 scripts/test-collect-museums.py
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test

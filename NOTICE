@@ -10,4 +10,15 @@ description field.
 
 Images are loaded directly from the Art Institute of Chicago IIIF image server
 and only for artworks marked as public domain (is_public_domain = true).
-No images or data are stored in this repository.
+The repository stores public catalogue metadata and URLs, not image files.
+
+Images from The Metropolitan Museum of Art and Cleveland Museum of Art are
+displayed from their official open-access image services.
+https://www.metmuseum.org/hubs/open-access
+https://www.clevelandart.org/open-access
+
+National Museum of Korea collection images are displayed only when the
+individual collection page confirms Korea Open Government License Type 1.
+Artwork attribution and the original collection record are shown in the gallery.
+https://www.museum.go.kr/MUSEUM/contents/M3304000000.do
+https://www.kogl.or.kr/info/licenseType1.do

@@ -59,6 +59,7 @@ export function App() {
     <Layout title="Art Lab" nav={NAV} footer={SOURCE}>
       <Routes>
         <Route path="/" element={<PublicCatalogue />} />
+        <Route path="/museum/:museumItemId" element={<PublicCatalogue />} />
         <Route path="/aic" element={<Browse isFaved={isFaved} toggleFav={toggleFav} />} />
         <Route path="/a/:id" element={<Detail isFaved={isFaved} toggleFav={toggleFav} entries={entries} addEntry={(e) => setEntries((l) => [e, ...l])} />} />
         <Route path="/favorites" element={<Favorites favs={favs} remove={(id) => setFavs((l) => l.filter((f) => f.id !== id))} />} />
@@ -435,7 +436,7 @@ function About() {
           rows={[
             ['시카고 작품 검색', <TextLink key="a" to="https://api.artic.edu/docs/">Art Institute of Chicago API</TextLink>],
             ['자료 조건', 'CC0. 작품 설명 description 필드만 CC BY 4.0 이라서 받지 않습니다'],
-            ['이미지', '공개 도메인으로 표시된 작품만 IIIF 이미지 서버에서 직접 불러옵니다'],
+            ['이미지', '공개 도메인 또는 작품별 공공누리 제1유형으로 확인된 이미지를 공식 제공처에서 불러옵니다'],
             ['요청 제한', '익명 요청은 1분에 60번입니다. 같은 검색은 화면을 닫기 전까지 다시 묻지 않습니다'],
           ]}
         />
