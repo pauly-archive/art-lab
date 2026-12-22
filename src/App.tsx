@@ -363,7 +363,7 @@ function Quiz() {
     <>
       <PageHeader title="작가 퀴즈" desc="작품을 보고 작가를 맞힙니다. 문제와 보기는 미술관 자료에서 그대로 만듭니다." />
       <div className="flex flex-wrap items-center gap-3">
-        <Field label="주제">
+        <Field label="주제" group>
           <Segmented size="sm" value={theme} onChange={setTheme} options={THEMES} />
         </Field>
         <span className="muted text-sm">
