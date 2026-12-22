@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:37:41.514938+00:00",
+  "updatedAt": "2026-12-22T02:11:41.511473+00:00",
   "items": [
     {
       "id": "cma-94979",
@@ -6399,6 +6399,5006 @@
       "date": "1507",
       "image": "https://openaccess-cdn.clevelandart.org/1965.470/1965.470_web.jpg",
       "url": "https://clevelandart.org/art/1965.470",
+      "type": "작품"
+    },
+    {
+      "id": "cma-132015",
+      "museum": "클리블랜드 미술관",
+      "title": "The Poet Lin Bu Wandering in the Moonlight",
+      "artist": "Du Jin (Chinese, 1446–c. 1519)",
+      "date": "late 1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.582/1954.582_web.jpg",
+      "url": "https://clevelandart.org/art/1954.582",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138515",
+      "museum": "클리블랜드 미술관",
+      "title": "First Steps",
+      "artist": "Jean-François Millet (French, 1814–1875)",
+      "date": "c. 1859–66",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.407/1962.407_web.jpg",
+      "url": "https://clevelandart.org/art/1962.407",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149377",
+      "museum": "클리블랜드 미술관",
+      "title": "Studies of a Seated Female, Child's Head, and Three Studies of a Baby",
+      "artist": "Raphael (Italian, 1483–1520)",
+      "date": "c. 1507–8",
+      "image": "https://openaccess-cdn.clevelandart.org/1978.37/1978.37_web.jpg",
+      "url": "https://clevelandart.org/art/1978.37",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135964",
+      "museum": "클리블랜드 미술관",
+      "title": "River and Mountains on a Clear Autumn Day",
+      "artist": "Dong Qichang (Chinese, 1555–1636)",
+      "date": "c. 1624–27",
+      "image": "https://openaccess-cdn.clevelandart.org/1959.46/1959.46_web.jpg",
+      "url": "https://clevelandart.org/art/1959.46",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136668",
+      "museum": "클리블랜드 미술관",
+      "title": "The Lantern Night Excursion of Zhong Kui",
+      "artist": "Yan Hui (Chinese, active 1270–1310)",
+      "date": "late 1200s–early 1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.206/1961.206_web.jpg",
+      "url": "https://clevelandart.org/art/1961.206",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141207",
+      "museum": "클리블랜드 미술관",
+      "title": "Temperance",
+      "artist": "Domenichino (Italian, 1581–1641)",
+      "date": "1628–30",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.445/1964.445_web.jpg",
+      "url": "https://clevelandart.org/art/1964.445",
+      "type": "작품"
+    },
+    {
+      "id": "cma-173728",
+      "museum": "클리블랜드 미술관",
+      "title": "Red-Figure Kylix (Drinking Cup): Dionysos and Satyr (I); Satyrs and Maenads (A, B)",
+      "artist": "Douris (Greek, Attic, active c. 500–470 BCE), Painter of London E 55",
+      "date": "c. 480 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1915.718/1915.718_web.jpg",
+      "url": "https://clevelandart.org/art/1915.718",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128187",
+      "museum": "클리블랜드 미술관",
+      "title": "Kneeling Figure",
+      "artist": "",
+      "date": "c. 1200–600 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.179/1951.179_web.jpg",
+      "url": "https://clevelandart.org/art/1951.179",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128161",
+      "museum": "클리블랜드 미술관",
+      "title": "Ornament from Sitio Conte: Small Plaque",
+      "artist": "",
+      "date": "c. 400–500",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.155/1951.155_web.jpg",
+      "url": "https://clevelandart.org/art/1951.155",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153369",
+      "museum": "클리블랜드 미술관",
+      "title": "Seated Buddha",
+      "artist": "",
+      "date": "1000s",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.6/1986.6_web.jpg",
+      "url": "https://clevelandart.org/art/1986.6",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128808",
+      "museum": "클리블랜드 미술관",
+      "title": "Sheet of Studies and Sketches",
+      "artist": "Edgar Degas (French, 1834–1917)",
+      "date": "1858",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.430/1951.430_web.jpg",
+      "url": "https://clevelandart.org/art/1951.430",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130528",
+      "museum": "클리블랜드 미술관",
+      "title": "Diego Martelli",
+      "artist": "Edgar Degas (French, 1834–1917)",
+      "date": "1879",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.268/1953.268_web.jpg",
+      "url": "https://clevelandart.org/art/1953.268",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144216",
+      "museum": "클리블랜드 미술관",
+      "title": "Madonna Nursing the Christ Child",
+      "artist": "Bartolomé Esteban Murillo (Spanish, 1617–1682)",
+      "date": "c. 1670–72",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.66/1968.66_web.jpg",
+      "url": "https://clevelandart.org/art/1968.66",
+      "type": "작품"
+    },
+    {
+      "id": "cma-93015",
+      "museum": "클리블랜드 미술관",
+      "title": "The Park-Winter",
+      "artist": "Leon Kroll (American, 1884–1974)",
+      "date": "1923",
+      "image": "https://openaccess-cdn.clevelandart.org/1923.1339/1923.1339_web.jpg",
+      "url": "https://clevelandart.org/art/1923.1339",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146469",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Woman",
+      "artist": "Agnolo Bronzino (Italian, 1503–1572)",
+      "date": "c. 1550",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.121/1972.121_web.jpg",
+      "url": "https://clevelandart.org/art/1972.121",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122253",
+      "museum": "클리블랜드 미술관",
+      "title": "Vishnu",
+      "artist": "",
+      "date": "650–99",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.562/1942.562_web.jpg",
+      "url": "https://clevelandart.org/art/1942.562",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141927",
+      "museum": "클리블랜드 미술관",
+      "title": "Monteith Bowl",
+      "artist": "Benjamin Pyne (English, active 1693–1727)",
+      "date": "1715–16",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.467/1965.467_web.jpg",
+      "url": "https://clevelandart.org/art/1965.467",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142739",
+      "museum": "클리블랜드 미술관",
+      "title": "Parrot from the Parrot on a Perch",
+      "artist": "Mikhail Evlampievich Perkhin (Russian, 1860–1903), House of Fabergé (Russian, 1842–1918)",
+      "date": "1896–1903",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.447.a/1966.447.a_web.jpg",
+      "url": "https://clevelandart.org/art/1966.447.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-320778",
+      "museum": "클리블랜드 미술관",
+      "title": "Banks of the Oise at Dawn",
+      "artist": "Louis Hayet (French, 1864–1940)",
+      "date": "1888",
+      "image": "https://openaccess-cdn.clevelandart.org/2019.18/2019.18_web.jpg",
+      "url": "https://clevelandart.org/art/2019.18",
+      "type": "작품"
+    },
+    {
+      "id": "cma-399499",
+      "museum": "클리블랜드 미술관",
+      "title": "Gorgoneion Antefix (Ornamental Roof Tile)",
+      "artist": "",
+      "date": "c. 500 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/2021.3/2021.3_web.jpg",
+      "url": "https://clevelandart.org/art/2021.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109391",
+      "museum": "클리블랜드 미술관",
+      "title": "Geometric Neck-Handled Amphora (Storage Vessel): Prothesis (Laying out of Corpse), Mourners, Chariots",
+      "artist": "Workshop of Athens 894 (Greek, Attic, Late Geometric llb)",
+      "date": "c. 720–700 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.6/1927.6_web.jpg",
+      "url": "https://clevelandart.org/art/1927.6",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108313",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait Head of a Man",
+      "artist": "",
+      "date": "c. 100 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.944/1925.944_web.jpg",
+      "url": "https://clevelandart.org/art/1925.944",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122350",
+      "museum": "클리블랜드 미술관",
+      "title": "Tarquinius Priscus Entering Rome",
+      "artist": "Jacopo del Sellaio (Italian, c. 1441–1493)",
+      "date": "c. 1470",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.646/1942.646_web.jpg",
+      "url": "https://clevelandart.org/art/1942.646",
+      "type": "작품"
+    },
+    {
+      "id": "cma-129830",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait Head of a Noble or Official",
+      "artist": "",
+      "date": "175–200 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.260/1952.260_web.jpg",
+      "url": "https://clevelandart.org/art/1952.260",
+      "type": "작품"
+    },
+    {
+      "id": "cma-131719",
+      "museum": "클리블랜드 미술관",
+      "title": "Necklace with Pendants",
+      "artist": "",
+      "date": "500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.3/1954.3_web.jpg",
+      "url": "https://clevelandart.org/art/1954.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137276",
+      "museum": "클리블랜드 미술관",
+      "title": "Adoring Monk",
+      "artist": "",
+      "date": "early 500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.213/1962.213_web.jpg",
+      "url": "https://clevelandart.org/art/1962.213",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138014",
+      "museum": "클리블랜드 미술관",
+      "title": "Virgin and Child",
+      "artist": "",
+      "date": "c. 1385–90",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.28/1962.28_web.jpg",
+      "url": "https://clevelandart.org/art/1962.28",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141744",
+      "museum": "클리블랜드 미술관",
+      "title": "Headdress (chi wara)",
+      "artist": "",
+      "date": "early to mid-1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.325/1965.325_web.jpg",
+      "url": "https://clevelandart.org/art/1965.325",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146236",
+      "museum": "클리블랜드 미술관",
+      "title": "Oil Ampulla in the Form of a Dancing Bear",
+      "artist": "",
+      "date": "200s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.102/1972.102_web.jpg",
+      "url": "https://clevelandart.org/art/1972.102",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149104",
+      "museum": "클리블랜드 미술관",
+      "title": "Scenes of Witchcraft",
+      "artist": "Salvator Rosa (Italian, 1615–1673)",
+      "date": "c. 1645–49",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.37/1977.37_web.jpg",
+      "url": "https://clevelandart.org/art/1977.37",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150036",
+      "museum": "클리블랜드 미술관",
+      "title": "Ascetic Holding a Skull",
+      "artist": "",
+      "date": "c. 500 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.25/1980.25_web.jpg",
+      "url": "https://clevelandart.org/art/1980.25",
+      "type": "작품"
+    },
+    {
+      "id": "cma-118663",
+      "museum": "클리블랜드 미술관",
+      "title": "Various Sketches of the Madonna and Child (recto); Architectural Studies (verso) [partially visible on recto]",
+      "artist": "Paolo Veronese (Italian, 1528–1588)",
+      "date": "c. 1570",
+      "image": "https://openaccess-cdn.clevelandart.org/1939.670/1939.670_web.jpg",
+      "url": "https://clevelandart.org/art/1939.670",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123021",
+      "museum": "클리블랜드 미술관",
+      "title": "Standing Buddha",
+      "artist": "",
+      "date": "400s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.278/1943.278_web.jpg",
+      "url": "https://clevelandart.org/art/1943.278",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135658",
+      "museum": "클리블랜드 미술관",
+      "title": "Talatat: Portrait of Nefertiti",
+      "artist": "",
+      "date": "c. 1353–1347 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1959.188/1959.188_web.jpg",
+      "url": "https://clevelandart.org/art/1959.188",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154216",
+      "museum": "클리블랜드 미술관",
+      "title": "Standing Amitabha",
+      "artist": "",
+      "date": "800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1988.34/1988.34_web.jpg",
+      "url": "https://clevelandart.org/art/1988.34",
+      "type": "작품"
+    },
+    {
+      "id": "cma-538229",
+      "museum": "클리블랜드 미술관",
+      "title": "Red-Figure Stamnos (Mixing/Storage Vessel): Komos (Musicians and Revelers)",
+      "artist": "Kleophon Painter (Greek, Attic, active c. 440–410 BCE)",
+      "date": "c. 435–425 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/2023.3/2023.3_web.jpg",
+      "url": "https://clevelandart.org/art/2023.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123039",
+      "museum": "클리블랜드 미술관",
+      "title": "Bird Pendant",
+      "artist": "",
+      "date": "c. 1000–1550",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.289/1943.289_web.jpg",
+      "url": "https://clevelandart.org/art/1943.289",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156951",
+      "museum": "클리블랜드 미술관",
+      "title": "Statuette of Isis and Horus",
+      "artist": "",
+      "date": "664–30 BCE OR 664–330 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1993.110/1993.110_web.jpg",
+      "url": "https://clevelandart.org/art/1993.110",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108878",
+      "museum": "클리블랜드 미술관",
+      "title": "Red-Figure Column Krater (Mixing Vessel): Komos (Revel)",
+      "artist": "Pig Painter (Greek, Attic, active c. 480–460 BCE)",
+      "date": "c. 470–460 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.549/1926.549_web.jpg",
+      "url": "https://clevelandart.org/art/1926.549",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117767",
+      "museum": "클리블랜드 미술관",
+      "title": "A Flying Angel (recto); Studies of Hands Playing Instruments (verso)",
+      "artist": "Giovanni Battista Piazzetta (Italian, 1682–1754)",
+      "date": "1723–27",
+      "image": "https://openaccess-cdn.clevelandart.org/1938.388/1938.388_web.jpg",
+      "url": "https://clevelandart.org/art/1938.388",
+      "type": "작품"
+    },
+    {
+      "id": "cma-111807",
+      "museum": "클리블랜드 미술관",
+      "title": "Dancers and Musicians from Phrygia",
+      "artist": "",
+      "date": "1–100 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.328.1/1930.328.1_web.jpg",
+      "url": "https://clevelandart.org/art/1930.328.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123171",
+      "museum": "클리블랜드 미술관",
+      "title": "Adoring Attendant from a Buddhist Shrine",
+      "artist": "",
+      "date": "c. 300s–400s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.395/1943.395_web.jpg",
+      "url": "https://clevelandart.org/art/1943.395",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151517",
+      "museum": "클리블랜드 미술관",
+      "title": "Study for \"The Bear Hunt\" (for the Alcázar, Madrid)",
+      "artist": "Peter Paul Rubens (Flemish, 1577–1640)",
+      "date": "c. 1639",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.69/1983.69_web.jpg",
+      "url": "https://clevelandart.org/art/1983.69",
+      "type": "작품"
+    },
+    {
+      "id": "cma-127561",
+      "museum": "클리블랜드 미술관",
+      "title": "The Holy Family (Christ in the Lap of Truth)",
+      "artist": "William Blake (British, 1757–1827)",
+      "date": "c. 1805",
+      "image": "https://openaccess-cdn.clevelandart.org/1950.239/1950.239_web.jpg",
+      "url": "https://clevelandart.org/art/1950.239",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95286",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Woman",
+      "artist": "Jan Anthonisz. van Ravesteyn (Dutch, c. 1570–1657)",
+      "date": "1620s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1055/1916.1055_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1055",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133068",
+      "museum": "클리블랜드 미술관",
+      "title": "Seven Leaves from a Manuscript of the Gandavyuha-sutra (Scripture of the Supreme Array)",
+      "artist": "",
+      "date": "1000s-1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1955.49/1955.49_web.jpg",
+      "url": "https://clevelandart.org/art/1955.49",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144692",
+      "museum": "클리블랜드 미술관",
+      "title": "Frieze with Dancer and Musicians",
+      "artist": "",
+      "date": "c. 973",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.34/1969.34_web.jpg",
+      "url": "https://clevelandart.org/art/1969.34",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125026",
+      "museum": "클리블랜드 미술관",
+      "title": "Lime Dipper",
+      "artist": "",
+      "date": "c. 1–800 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.461/1946.461_web.jpg",
+      "url": "https://clevelandart.org/art/1946.461",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112877",
+      "museum": "클리블랜드 미술관",
+      "title": "Portable Altar of Countess Gertrude",
+      "artist": "",
+      "date": "shortly after 1038",
+      "image": "https://openaccess-cdn.clevelandart.org/1931.462.a/1931.462.a_web.jpg",
+      "url": "https://clevelandart.org/art/1931.462.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130707",
+      "museum": "클리블랜드 미술관",
+      "title": "Head of Saint John the Baptist",
+      "artist": "",
+      "date": "c. 1550–1650",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.424/1953.424_web.jpg",
+      "url": "https://clevelandart.org/art/1953.424",
+      "type": "작품"
+    },
+    {
+      "id": "cma-145209",
+      "museum": "클리블랜드 미술관",
+      "title": "Worshippers at a sacred tree",
+      "artist": "",
+      "date": "about 50 BCE to 50 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.43/1970.43_web.jpg",
+      "url": "https://clevelandart.org/art/1970.43",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123024",
+      "museum": "클리블랜드 미술관",
+      "title": "Processional Cross",
+      "artist": "Master of Santa Chiara (Italian)",
+      "date": "c. 1320",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.280/1943.280_web.jpg",
+      "url": "https://clevelandart.org/art/1943.280",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149791",
+      "museum": "클리블랜드 미술관",
+      "title": "Mt. Qingbian",
+      "artist": "Dong Qichang (Chinese, 1555–1636)",
+      "date": "1617",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.10/1980.10_web.jpg",
+      "url": "https://clevelandart.org/art/1980.10",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155626",
+      "museum": "클리블랜드 미술관",
+      "title": "The Lock at Pontoise",
+      "artist": "Camille Pissarro (French, 1830–1903)",
+      "date": "1872",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.7/1990.7_web.jpg",
+      "url": "https://clevelandart.org/art/1990.7",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142731",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower Study of a Wild Rose",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.440/1966.440_web.jpg",
+      "url": "https://clevelandart.org/art/1966.440",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142737",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower Study of a Lowbush Cranberry or Lingonberry",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.446/1966.446_web.jpg",
+      "url": "https://clevelandart.org/art/1966.446",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142740",
+      "museum": "클리블랜드 미술관",
+      "title": "Perch for the Parrot on a Perch",
+      "artist": "Mikhail Evlampievich Perkhin (Russian, 1860–1903), House of Fabergé (Russian, 1842–1918)",
+      "date": "1896–1903",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.447.b/1966.447.b_web.jpg",
+      "url": "https://clevelandart.org/art/1966.447.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142745",
+      "museum": "클리블랜드 미술관",
+      "title": "Sleeping Puppies on a Mat",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1895–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.451/1966.451_web.jpg",
+      "url": "https://clevelandart.org/art/1966.451",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142785",
+      "museum": "클리블랜드 미술관",
+      "title": "Imperial Barometer",
+      "artist": "Johan Viktor Aarne (Finnish, 1863–1934), House of Fabergé (Russian, 1842–1918)",
+      "date": "1900–1901",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.484/1966.484_web.jpg",
+      "url": "https://clevelandart.org/art/1966.484",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151000",
+      "museum": "클리블랜드 미술관",
+      "title": "Goddess Uma",
+      "artist": "",
+      "date": "1000s",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.49/1982.49_web.jpg",
+      "url": "https://clevelandart.org/art/1982.49",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151938",
+      "museum": "클리블랜드 미술관",
+      "title": "Head of a Bodhisattva",
+      "artist": "",
+      "date": "75–early 100s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1984.220/1984.220_web.jpg",
+      "url": "https://clevelandart.org/art/1984.220",
+      "type": "작품"
+    },
+    {
+      "id": "cma-83373",
+      "museum": "클리블랜드 미술관",
+      "title": "Woman Ironing",
+      "artist": "Édouard Vuillard (French, 1868–1940)",
+      "date": "1892",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.119/2020.119_web.jpg",
+      "url": "https://clevelandart.org/art/2020.119",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128048",
+      "museum": "클리블랜드 미술관",
+      "title": "Equestrian Portrait of the Emperor Maximilian",
+      "artist": "Hans Burgkmair (German, 1473–1531)",
+      "date": "1508",
+      "image": "https://openaccess-cdn.clevelandart.org/1950.72/1950.72_web.jpg",
+      "url": "https://clevelandart.org/art/1950.72",
+      "type": "작품"
+    },
+    {
+      "id": "cma-131791",
+      "museum": "클리블랜드 미술관",
+      "title": "The Conversion of Saul with Christ and the Cross",
+      "artist": "Jacob Jordaens (Flemish, 1593–1678)",
+      "date": "c. 1645–47",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.367/1954.367_web.jpg",
+      "url": "https://clevelandart.org/art/1954.367",
+      "type": "작품"
+    },
+    {
+      "id": "cma-93239",
+      "museum": "클리블랜드 미술관",
+      "title": "Still Life",
+      "artist": "Preston Dickinson (American, 1891–1930)",
+      "date": "c. 1924",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.1664/1926.1664_web.jpg",
+      "url": "https://clevelandart.org/art/1926.1664",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149685",
+      "museum": "클리블랜드 미술관",
+      "title": "Reverberations of Taiga",
+      "artist": "Aoki Shukuya (Japanese, d. 1802)",
+      "date": "mid-1700s–1802",
+      "image": "https://openaccess-cdn.clevelandart.org/1979.73/1979.73_web.jpg",
+      "url": "https://clevelandart.org/art/1979.73",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154238",
+      "museum": "클리블랜드 미술관",
+      "title": "A Heavenly General (One of the Junishinshō)",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1988.53/1988.53_web.jpg",
+      "url": "https://clevelandart.org/art/1988.53",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123433",
+      "museum": "클리블랜드 미술관",
+      "title": "Bahram Gur Arrives at the House of a Merchant, text page (recto), from a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025), known as the Great Mongol Shahnama",
+      "artist": "",
+      "date": "1330–35",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.658.a/1943.658.a_web.jpg",
+      "url": "https://clevelandart.org/art/1943.658.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-139454",
+      "museum": "클리블랜드 미술관",
+      "title": "Landscape",
+      "artist": "Sōami (Japanese, d. 1525)",
+      "date": "early 1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.262/1963.262_web.jpg",
+      "url": "https://clevelandart.org/art/1963.262",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136507",
+      "museum": "클리블랜드 미술관",
+      "title": "The Trinity",
+      "artist": "Laurent Girardin (French, 1478)",
+      "date": "c. 1460",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.79/1960.79_web.jpg",
+      "url": "https://clevelandart.org/art/1960.79",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142311",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of Infante Don Luis de Borbon",
+      "artist": "Anton Raphael Mengs (German, 1728–1779)",
+      "date": "c. 1776",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.14/1966.14_web.jpg",
+      "url": "https://clevelandart.org/art/1966.14",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142470",
+      "museum": "클리블랜드 미술관",
+      "title": "Figure Group of Love Carried by the Three Graces",
+      "artist": "Sèvres Porcelain Factory (French, est. 1756), François Boucher (French, 1703–1770)",
+      "date": "c. 1768–78",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.235/1966.235_web.jpg",
+      "url": "https://clevelandart.org/art/1966.235",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143649",
+      "museum": "클리블랜드 미술관",
+      "title": "Nature Divinity (Yakshi)",
+      "artist": "",
+      "date": "c. 75 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.104/1968.104_web.jpg",
+      "url": "https://clevelandart.org/art/1968.104",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148796",
+      "museum": "클리블랜드 미술관",
+      "title": "Statue of Heqat, the Frog Goddess",
+      "artist": "",
+      "date": "c. 2950 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.5/1976.5_web.jpg",
+      "url": "https://clevelandart.org/art/1976.5",
+      "type": "작품"
+    },
+    {
+      "id": "cma-166209",
+      "museum": "클리블랜드 미술관",
+      "title": "Female Mask (Gambanda or Kambanda)",
+      "artist": "",
+      "date": "early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/2008.150/2008.150_web.jpg",
+      "url": "https://clevelandart.org/art/2008.150",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143744",
+      "museum": "클리블랜드 미술관",
+      "title": "The Judgment of Solomon",
+      "artist": "Dirk Vellert (Netherlandish, 1480/85–1547)",
+      "date": "c. 1530",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.188.1/1968.188.1_web.jpg",
+      "url": "https://clevelandart.org/art/1968.188.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136822",
+      "museum": "클리블랜드 미술관",
+      "title": "Study of a Nude Woman, Seated Looking to the Right (recto) Study of a Male Nude (verso)",
+      "artist": "Pierre-Paul Prud'hon (French, 1758–1823)",
+      "date": "c. 1810",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.318/1961.318_web.jpg",
+      "url": "https://clevelandart.org/art/1961.318",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148395",
+      "museum": "클리블랜드 미술관",
+      "title": "In the Palace",
+      "artist": "Zhou Wenju (Chinese, active 942–961)",
+      "date": "before 1140",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.1/1976.1_web.jpg",
+      "url": "https://clevelandart.org/art/1976.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151044",
+      "museum": "클리블랜드 미술관",
+      "title": "Hanging with Christian Images",
+      "artist": "",
+      "date": "500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.73/1982.73_web.jpg",
+      "url": "https://clevelandart.org/art/1982.73",
+      "type": "작품"
+    },
+    {
+      "id": "cma-172784",
+      "museum": "클리블랜드 미술관",
+      "title": "White Flower",
+      "artist": "Georgia O'Keeffe (American, 1887–1986)",
+      "date": "1929",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.2162/1930.2162_web.jpg",
+      "url": "https://clevelandart.org/art/1930.2162",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97797",
+      "museum": "클리블랜드 미술관",
+      "title": "The Thinker",
+      "artist": "Auguste Rodin (French, 1840–1917)",
+      "date": "1880–81",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.42/1917.42_web.jpg",
+      "url": "https://clevelandart.org/art/1917.42",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170835",
+      "museum": "클리블랜드 미술관",
+      "title": "Nur Jahan holding a portrait of Emperor Jahangir",
+      "artist": "Bishandas (Indian)",
+      "date": "c. 1627",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.325/2013.325_web.jpg",
+      "url": "https://clevelandart.org/art/2013.325",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148368",
+      "museum": "클리블랜드 미술관",
+      "title": "English Warship Firing a Salute",
+      "artist": "",
+      "date": "1690",
+      "image": "https://openaccess-cdn.clevelandart.org/1975.80/1975.80_web.jpg",
+      "url": "https://clevelandart.org/art/1975.80",
+      "type": "작품"
+    },
+    {
+      "id": "cma-105919",
+      "museum": "클리블랜드 미술관",
+      "title": "Sketches of Virgin and Child",
+      "artist": "Giulio Campi (Italian, c. 1500–1572)",
+      "date": "1550–1600",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.1002/1924.1002_web.jpg",
+      "url": "https://clevelandart.org/art/1924.1002",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97971",
+      "museum": "클리블랜드 미술관",
+      "title": "Figures Depicting the Four Seasons",
+      "artist": "Bristol Porcelain Factory (British, 1770–81)",
+      "date": "c. 1775",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.611/1917.611_web.jpg",
+      "url": "https://clevelandart.org/art/1917.611",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112878",
+      "museum": "클리블랜드 미술관",
+      "title": "Trap door for the Portable Altar of Countess Gertrude",
+      "artist": "",
+      "date": "c. 1045",
+      "image": "https://openaccess-cdn.clevelandart.org/1931.462.b/1931.462.b_web.jpg",
+      "url": "https://clevelandart.org/art/1931.462.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-119220",
+      "museum": "클리블랜드 미술관",
+      "title": "Candelabrum Pair ",
+      "artist": "François Thomas Germain (French, 1726–1791)",
+      "date": "1757–1758",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.14/1940.14_web.jpg",
+      "url": "https://clevelandart.org/art/1940.14",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124286",
+      "museum": "클리블랜드 미술관",
+      "title": "Twelve-sided Ewer with Sphinxes and Human-Headed Inscriptions",
+      "artist": "",
+      "date": "1300–1350",
+      "image": "https://openaccess-cdn.clevelandart.org/1945.27/1945.27_web.jpg",
+      "url": "https://clevelandart.org/art/1945.27",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140164",
+      "museum": "클리블랜드 미술관",
+      "title": "Fluted Cup with Dragon Handle",
+      "artist": "",
+      "date": "early 1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.163/1964.163_web.jpg",
+      "url": "https://clevelandart.org/art/1964.163",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142025",
+      "museum": "클리블랜드 미술관",
+      "title": "Monogram of Christ (Chrismon)",
+      "artist": "",
+      "date": "500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.551/1965.551_web.jpg",
+      "url": "https://clevelandart.org/art/1965.551",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142724",
+      "museum": "클리블랜드 미술관",
+      "title": "Lapis Lazuli Easter Egg",
+      "artist": "Peter Carl Fabergé (Russian, 1846–1920), House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–90",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.436.a/1966.436.a_web.jpg",
+      "url": "https://clevelandart.org/art/1966.436.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142725",
+      "museum": "클리블랜드 미술관",
+      "title": "Miniature Crown Surprise from the Lapis Lazuli Easter Egg",
+      "artist": "Peter Carl Fabergé (Russian, 1846–1920), House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–90",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.436.b/1966.436.b_web.jpg",
+      "url": "https://clevelandart.org/art/1966.436.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142726",
+      "museum": "클리블랜드 미술관",
+      "title": "Ruby or Pink Sapphire Surprise from the Lapis Lazuli Easter Egg",
+      "artist": "Peter Carl Fabergé (Russian, 1846–1920), House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–90",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.436.c/1966.436.c_web.jpg",
+      "url": "https://clevelandart.org/art/1966.436.c",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125175",
+      "museum": "클리블랜드 미술관",
+      "title": "Animal-Headed Figure Pendant",
+      "artist": "",
+      "date": "1–800 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.15/1947.15_web.jpg",
+      "url": "https://clevelandart.org/art/1947.15",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146727",
+      "museum": "클리블랜드 미술관",
+      "title": "Egyptian Family (Sketch for \"The Battle of the Pyramids\")",
+      "artist": "Antoine-Jean Gros (French, 1771–1835)",
+      "date": "c. 1835",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.17.2/1972.17.2_web.jpg",
+      "url": "https://clevelandart.org/art/1972.17.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148861",
+      "museum": "클리블랜드 미술관",
+      "title": "The Colonnade of Saint Peter's, Rome, during the Conclave",
+      "artist": "Hubert Robert (French, 1733–1808)",
+      "date": "c.1769",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.97.1/1976.97.1_web.jpg",
+      "url": "https://clevelandart.org/art/1976.97.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-134430",
+      "museum": "클리블랜드 미술관",
+      "title": "The Illustrated Miraculous Origins of the Yūzū Nenbutsu School",
+      "artist": "",
+      "date": "early 1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.87/1956.87_web.jpg",
+      "url": "https://clevelandart.org/art/1956.87",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124115",
+      "museum": "클리블랜드 미술관",
+      "title": "Two Bohemian Peasants in Half-Length",
+      "artist": "Roelant Savery (Flemish, 1576–1639)",
+      "date": "c. 1600",
+      "image": "https://openaccess-cdn.clevelandart.org/1945.114/1945.114_web.jpg",
+      "url": "https://clevelandart.org/art/1945.114",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130361",
+      "museum": "클리블랜드 미술관",
+      "title": "Streams and Mountains without End",
+      "artist": "",
+      "date": "1100–1150",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_web.jpg",
+      "url": "https://clevelandart.org/art/1953.126",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156281",
+      "museum": "클리블랜드 미술관",
+      "title": "Bronze Ritual Bell",
+      "artist": "",
+      "date": "1226",
+      "image": "https://openaccess-cdn.clevelandart.org/1992.118/1992.118_web.jpg",
+      "url": "https://clevelandart.org/art/1992.118",
+      "type": "작품"
+    },
+    {
+      "id": "cma-101378",
+      "museum": "클리블랜드 미술관",
+      "title": "Vulture Headdress Inlay",
+      "artist": "",
+      "date": "100–1 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1920.1991/1920.1991_web.jpg",
+      "url": "https://clevelandart.org/art/1920.1991",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125700",
+      "museum": "클리블랜드 미술관",
+      "title": "Pair of Bottle Coolers (seaux à rafraîchir)",
+      "artist": "Villeroy Factory, Mennecy- Villeroy Factory (French)",
+      "date": "c. 1740",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.60/1947.60_web.jpg",
+      "url": "https://clevelandart.org/art/1947.60",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128299",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait Bust of a Girl",
+      "artist": "",
+      "date": "c. 250–75 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.288/1951.288_web.jpg",
+      "url": "https://clevelandart.org/art/1951.288",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151352",
+      "museum": "클리블랜드 미술관",
+      "title": "Caryatid Mirror",
+      "artist": "",
+      "date": "c. 1540–1296 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.196/1983.196_web.jpg",
+      "url": "https://clevelandart.org/art/1983.196",
+      "type": "작품"
+    },
+    {
+      "id": "cma-167456",
+      "museum": "클리블랜드 미술관",
+      "title": "Rock at Sea",
+      "artist": "Raymond Jonson (American, 1891–1982)",
+      "date": "1920–22",
+      "image": "https://openaccess-cdn.clevelandart.org/2009.269/2009.269_web.jpg",
+      "url": "https://clevelandart.org/art/2009.269",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98363",
+      "museum": "클리블랜드 미술관",
+      "title": "Cat Coffin",
+      "artist": "",
+      "date": "305–30 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.998/1917.998_web.jpg",
+      "url": "https://clevelandart.org/art/1917.998",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142753",
+      "museum": "클리블랜드 미술관",
+      "title": "Imperial Framed Miniature of Tsar Nicholas II",
+      "artist": "Johannes Zehngraf (Russian, 1857–1908), Mikhail Evlampievich Perkhin (Russian, 1860–1903), House of Fabergé, (Russian, 1842–1918)",
+      "date": "1896",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.458.1/1966.458.1_web.jpg",
+      "url": "https://clevelandart.org/art/1966.458.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144696",
+      "museum": "클리블랜드 미술관",
+      "title": "Segmentum from a Tunic",
+      "artist": "",
+      "date": "750–99",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.38/1969.38_web.jpg",
+      "url": "https://clevelandart.org/art/1969.38",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151374",
+      "museum": "클리블랜드 미술관",
+      "title": "Tripod Container with Dragon-Head Handle (Zhadou)",
+      "artist": "",
+      "date": "500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.214/1983.214_web.jpg",
+      "url": "https://clevelandart.org/art/1983.214",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161684",
+      "museum": "클리블랜드 미술관",
+      "title": "Curtain Panel with Scenes of Merrymaking",
+      "artist": "",
+      "date": "500s",
+      "image": "https://openaccess-cdn.clevelandart.org/2000.5/2000.5_web.jpg",
+      "url": "https://clevelandart.org/art/2000.5",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142292",
+      "museum": "클리블랜드 미술관",
+      "title": "Costumed Dancers Performing in a Garden Tavern",
+      "artist": "Gabriel de Saint-Aubin (French, 1724–1780)",
+      "date": "1756",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.124/1966.124_web.jpg",
+      "url": "https://clevelandart.org/art/1966.124",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149378",
+      "museum": "클리블랜드 미술관",
+      "title": "Shah Jahan",
+      "artist": "Rembrandt van Rijn (Dutch, 1606–1669)",
+      "date": "c. 1656–61",
+      "image": "https://openaccess-cdn.clevelandart.org/1978.38/1978.38_web.jpg",
+      "url": "https://clevelandart.org/art/1978.38",
+      "type": "작품"
+    },
+    {
+      "id": "cma-145923",
+      "museum": "클리블랜드 미술관",
+      "title": "Funerary Panel of a Man",
+      "artist": "",
+      "date": "about 138–92 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.135/1971.135_web.jpg",
+      "url": "https://clevelandart.org/art/1971.135",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117026",
+      "museum": "클리블랜드 미술관",
+      "title": "The Game of Bowls",
+      "artist": "Giovanni Domenico Tiepolo (Italian, 1727–1804)",
+      "date": "1797–1804",
+      "image": "https://openaccess-cdn.clevelandart.org/1937.571/1937.571_web.jpg",
+      "url": "https://clevelandart.org/art/1937.571",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140413",
+      "museum": "클리블랜드 미술관",
+      "title": "Altarpiece with Relics",
+      "artist": "Joseph Matthias Götz (German, 1696–1760), Workshop",
+      "date": "c. 1735–40",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.357/1964.357_web.jpg",
+      "url": "https://clevelandart.org/art/1964.357",
+      "type": "작품"
+    },
+    {
+      "id": "cma-162623",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of King Louis XIII of France",
+      "artist": "Frans Pourbus (Flemish, 1569–1622)",
+      "date": "1611",
+      "image": "https://openaccess-cdn.clevelandart.org/2003.225/2003.225_web.jpg",
+      "url": "https://clevelandart.org/art/2003.225",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163448",
+      "museum": "클리블랜드 미술관",
+      "title": "The Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer",
+      "artist": "Praxiteles (Greek, Athenian, c. 400–330 BCE), Follower",
+      "date": "c. 350–200 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/2004.30/2004.30_web.jpg",
+      "url": "https://clevelandart.org/art/2004.30",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133313",
+      "museum": "클리블랜드 미술관",
+      "title": "Athlete Making an Offering",
+      "artist": "",
+      "date": "c. 450–425 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1955.684/1955.684_web.jpg",
+      "url": "https://clevelandart.org/art/1955.684",
+      "type": "작품"
+    },
+    {
+      "id": "cma-145925",
+      "museum": "클리블랜드 미술관",
+      "title": "Funerary Portrait of a Young Girl",
+      "artist": "",
+      "date": "c. 25–37 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.137/1971.137_web.jpg",
+      "url": "https://clevelandart.org/art/1971.137",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108884",
+      "museum": "클리블랜드 미술관",
+      "title": "Sir Anthony Mildmay, Knight of Apethorpe, Northamptonshire",
+      "artist": "Nicholas Hilliard (English, c. 1547–1619)",
+      "date": "c. 1590–93",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.554/1926.554_web.jpg",
+      "url": "https://clevelandart.org/art/1926.554",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144689",
+      "museum": "클리블랜드 미술관",
+      "title": "Portraits of the Qianlong Emperor and His Twelve Consorts",
+      "artist": "Giuseppe Castiglione (Italian, 1688–1766), others (Chinese)",
+      "date": "1736–70s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.31/1969.31_web.jpg",
+      "url": "https://clevelandart.org/art/1969.31",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160137",
+      "museum": "클리블랜드 미술관",
+      "title": "Mountains of the Immortals",
+      "artist": "Chen Ruyan (Chinese, c. 1331–1371), Ni Zan (Chinese, 1301–1374)",
+      "date": "1300–1370",
+      "image": "https://openaccess-cdn.clevelandart.org/1997.95/1997.95_web.jpg",
+      "url": "https://clevelandart.org/art/1997.95",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96097",
+      "museum": "클리블랜드 미술관",
+      "title": "Bill",
+      "artist": "",
+      "date": "c. 1480",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1835/1916.1835_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1835",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98798",
+      "museum": "클리블랜드 미술관",
+      "title": "Prunus Vase with Inlaid Lotus and Reed Design",
+      "artist": "",
+      "date": "1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.472/1918.472_web.jpg",
+      "url": "https://clevelandart.org/art/1918.472",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109043",
+      "museum": "클리블랜드 미술관",
+      "title": "Head of Alexander the Great",
+      "artist": "",
+      "date": "c. 300–200 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.209/1927.209_web.jpg",
+      "url": "https://clevelandart.org/art/1927.209",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146721",
+      "museum": "클리블랜드 미술관",
+      "title": "Standing Disciple Mahakasyapa Holding a Cylindrical Reliquary",
+      "artist": "",
+      "date": "c. 550",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.166/1972.166_web.jpg",
+      "url": "https://clevelandart.org/art/1972.166",
+      "type": "작품"
+    },
+    {
+      "id": "cma-515375",
+      "museum": "클리블랜드 미술관",
+      "title": "Triptych with The Lamentation of Christ (center), St. Barbara (left wing), St. Catherine of Alexandria (right wing), The Annunciation (reverse wings)",
+      "artist": "Master of the Krainburg Altar (Austrian, active c. 1485–1510)",
+      "date": "c. 1500",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.86/2022.86_web.jpg",
+      "url": "https://clevelandart.org/art/2022.86",
+      "type": "작품"
+    },
+    {
+      "id": "cma-93986",
+      "museum": "클리블랜드 미술관",
+      "title": "Coffin of Bakenmut (lid)",
+      "artist": "",
+      "date": "c. 1000–900 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1914.561.b/1914.561.b_web.jpg",
+      "url": "https://clevelandart.org/art/1914.561.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95986",
+      "museum": "클리블랜드 미술관",
+      "title": "Crossbow of Elector Augustus I of Saxony",
+      "artist": "",
+      "date": "c. 1553–73",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1723.a/1916.1723.a_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1723.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95987",
+      "museum": "클리블랜드 미술관",
+      "title": "Cranequin with Arms of Elector Augustus I of Saxony",
+      "artist": "",
+      "date": "c. 1553–73",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1723.b/1916.1723.b_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1723.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112971",
+      "museum": "클리블랜드 미술관",
+      "title": "Monstrance with a Relic of Saint Sebastian",
+      "artist": "",
+      "date": "1484",
+      "image": "https://openaccess-cdn.clevelandart.org/1931.65/1931.65_web.jpg",
+      "url": "https://clevelandart.org/art/1931.65",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117714",
+      "museum": "클리블랜드 미술관",
+      "title": "Punch Bowl",
+      "artist": "Worcester Porcelain Factory (British, established 1751)",
+      "date": "c. 1770",
+      "image": "https://openaccess-cdn.clevelandart.org/1938.331/1938.331_web.jpg",
+      "url": "https://clevelandart.org/art/1938.331",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130309",
+      "museum": "클리블랜드 미술관",
+      "title": "Disk Pendant (akrafokɔnmu)",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.84/1952.84_web.jpg",
+      "url": "https://clevelandart.org/art/1952.84",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142781",
+      "museum": "클리블랜드 미술관",
+      "title": "Miniature Table with Compass",
+      "artist": "House of Fabergé (Russian, 1842–1918), Mikhail Evlampievich Perkhin (Russian, 1860–1903)",
+      "date": "c. 1890–95",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.480/1966.480_web.jpg",
+      "url": "https://clevelandart.org/art/1966.480",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151369",
+      "museum": "클리블랜드 미술관",
+      "title": "Bodhidharma on a Reed",
+      "artist": "Shingo (Japanese, active 1500s)",
+      "date": "1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.21/1983.21_web.jpg",
+      "url": "https://clevelandart.org/art/1983.21",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153402",
+      "museum": "클리블랜드 미술관",
+      "title": "Square-shaped Bottle with the Scenery of the Han River",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.86/1986.86_web.jpg",
+      "url": "https://clevelandart.org/art/1986.86",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161595",
+      "museum": "클리블랜드 미술관",
+      "title": "René-Charles Dassy and His Brother Jean-Baptiste-Claude-Amédé Dassy",
+      "artist": "Hippolyte Jean Flandrin (French, 1809–1864)",
+      "date": "1850",
+      "image": "https://openaccess-cdn.clevelandart.org/2000.17/2000.17_web.jpg",
+      "url": "https://clevelandart.org/art/2000.17",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169261",
+      "museum": "클리블랜드 미술관",
+      "title": "Hevajra",
+      "artist": "",
+      "date": "c. 1200",
+      "image": "https://openaccess-cdn.clevelandart.org/2011.143/2011.143_web.jpg",
+      "url": "https://clevelandart.org/art/2011.143",
+      "type": "작품"
+    },
+    {
+      "id": "cma-114776",
+      "museum": "클리블랜드 미술관",
+      "title": "Horse Stable",
+      "artist": "",
+      "date": "early 1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1934.373/1934.373_web.jpg",
+      "url": "https://clevelandart.org/art/1934.373",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124167",
+      "museum": "클리블랜드 미술관",
+      "title": "Royal Reception in a Landscape, right folio from the double frontispiece of a Shahnama (Book of Kings) of Firdausi (Persian, about 940–1019 or 1025) (verso)",
+      "artist": "",
+      "date": "1444",
+      "image": "https://openaccess-cdn.clevelandart.org/1945.169.b/1945.169.b_web.jpg",
+      "url": "https://clevelandart.org/art/1945.169.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128285",
+      "museum": "클리블랜드 미술관",
+      "title": "View of a Castle (recto); Eight-Sided Cup (verso)",
+      "artist": "Wolfgang Huber (Austrian, 1490–1553)",
+      "date": "1513",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.277/1951.277_web.jpg",
+      "url": "https://clevelandart.org/art/1951.277",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136949",
+      "museum": "클리블랜드 미술관",
+      "title": "Scholar Reclining and Watching Rising Clouds; Poem by Wang Wei",
+      "artist": "Ma Lin (Chinese, c. 1185–after 1260)",
+      "date": "c. 1256",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.421/1961.421_web.jpg",
+      "url": "https://clevelandart.org/art/1961.421",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143142",
+      "museum": "클리블랜드 미술관",
+      "title": "Battle of the Nudes",
+      "artist": "Antonio del Pollaiuolo (Italian, 1431/32–1498)",
+      "date": "1470s–80s",
+      "image": "https://openaccess-cdn.clevelandart.org/1967.127/1967.127_web.jpg",
+      "url": "https://clevelandart.org/art/1967.127",
+      "type": "작품"
+    },
+    {
+      "id": "cma-86491",
+      "museum": "클리블랜드 미술관",
+      "title": "The Bread Line",
+      "artist": "Max Kalish (American, born Russia [now Belarus], 1891–1945)",
+      "date": "1926",
+      "image": "https://openaccess-cdn.clevelandart.org/2015.161/2015.161_web.jpg",
+      "url": "https://clevelandart.org/art/2015.161",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159102",
+      "museum": "클리블랜드 미술관",
+      "title": "TLV Mirror with Multiple Nipples",
+      "artist": "",
+      "date": "9–23 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.298/1995.298_web.jpg",
+      "url": "https://clevelandart.org/art/1995.298",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155057",
+      "museum": "클리블랜드 미술관",
+      "title": "Red-Figure Bell-Krater (Mixing Vessel): Bust of Dionysos and Comic Actors (A); Dionysos, Satyr, Maenad (B)",
+      "artist": "Choregos Painter (South Italian, Apulian, active c. 390–380 BCE)",
+      "date": "c. 390–380 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.73/1989.73_web.jpg",
+      "url": "https://clevelandart.org/art/1989.73",
+      "type": "작품"
+    },
+    {
+      "id": "cma-684923",
+      "museum": "클리블랜드 미술관",
+      "title": "Gold Box",
+      "artist": "Juste-Aurèle Meissonnier (French, 1695–1750)",
+      "date": "1728–29",
+      "image": "https://openaccess-cdn.clevelandart.org/2026.12/2026.12_web.jpg",
+      "url": "https://clevelandart.org/art/2026.12",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122341",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of the Marquise d'Aguirandes",
+      "artist": "François Hubert Drouais (French, 1727–1775)",
+      "date": "1759",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.638/1942.638_web.jpg",
+      "url": "https://clevelandart.org/art/1942.638",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124796",
+      "museum": "클리블랜드 미술관",
+      "title": "Study for \"The Martyrdom of Saint Sebastian\" (for the Augustinian monastery at Diessen, Germany)",
+      "artist": "Giovanni Battista Tiepolo (Italian, 1696–1770)",
+      "date": "1739",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.277/1946.277_web.jpg",
+      "url": "https://clevelandart.org/art/1946.277",
+      "type": "작품"
+    },
+    {
+      "id": "cma-134236",
+      "museum": "클리블랜드 미술관",
+      "title": "Claire Campbell",
+      "artist": "Édouard Manet (French, 1832–1883)",
+      "date": "1876",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.718/1956.718_web.jpg",
+      "url": "https://clevelandart.org/art/1956.718",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137890",
+      "museum": "클리블랜드 미술관",
+      "title": "The Parrot Addresses Khujasta at the Beginning of the Seventh Night, from a Tuti-nama (Tales of a Parrot)",
+      "artist": "",
+      "date": "c. 1560",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.279.43.a/1962.279.43.a_web.jpg",
+      "url": "https://clevelandart.org/art/1962.279.43.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124733",
+      "museum": "클리블랜드 미술관",
+      "title": "Dead Blue Roller",
+      "artist": "Hans Hoffmann (German, 1545/50–1591/92), Albrecht Dürer (German, 1471–1528)",
+      "date": "1583",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.217/1946.217_web.jpg",
+      "url": "https://clevelandart.org/art/1946.217",
+      "type": "작품"
+    },
+    {
+      "id": "cma-172929",
+      "museum": "클리블랜드 미술관",
+      "title": "George Washington",
+      "artist": "",
+      "date": "c. 1790s",
+      "image": "https://openaccess-cdn.clevelandart.org/1921.2552/1921.2552_web.jpg",
+      "url": "https://clevelandart.org/art/1921.2552",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117918",
+      "museum": "클리블랜드 미술관",
+      "title": "Dish with Falcon Attacking a Water Bird",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1938.7/1938.7_web.jpg",
+      "url": "https://clevelandart.org/art/1938.7",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142474",
+      "museum": "클리블랜드 미술관",
+      "title": "The Crucifixion of St. Andrew, with St. Francis and St. Paul below",
+      "artist": "Berlinghiero (Italian, before 1242)",
+      "date": "c. 1230s",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.237.b/1966.237.b_web.jpg",
+      "url": "https://clevelandart.org/art/1966.237.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147518",
+      "museum": "클리블랜드 미술관",
+      "title": "Amulet of Bastet",
+      "artist": "",
+      "date": "c. 1069–715 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.29/1973.29_web.jpg",
+      "url": "https://clevelandart.org/art/1973.29",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152256",
+      "museum": "클리블랜드 미술관",
+      "title": "Boxer",
+      "artist": "",
+      "date": "100–30 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.137/1985.137_web.jpg",
+      "url": "https://clevelandart.org/art/1985.137",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156127",
+      "museum": "클리블랜드 미술관",
+      "title": "Water Ewer for Rituals (Kundika)",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.58/1991.58_web.jpg",
+      "url": "https://clevelandart.org/art/1991.58",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157104",
+      "museum": "클리블랜드 미술관",
+      "title": "The Seine at Bas-Meudon",
+      "artist": "Johan Barthold Jongkind (Dutch, 1819–1891)",
+      "date": "1865",
+      "image": "https://openaccess-cdn.clevelandart.org/1993.236/1993.236_web.jpg",
+      "url": "https://clevelandart.org/art/1993.236",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141484",
+      "museum": "클리블랜드 미술관",
+      "title": "Beggars and Street Characters",
+      "artist": "Zhou Chen (Chinese, c. 1450–c. 1536)",
+      "date": "1516",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.94/1964.94_web.jpg",
+      "url": "https://clevelandart.org/art/1964.94",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124084",
+      "museum": "클리블랜드 미술관",
+      "title": "Declaration of Love",
+      "artist": "Nicolas Lancret (French, 1690–1743)",
+      "date": "c. 1720",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.86/1944.86_web.jpg",
+      "url": "https://clevelandart.org/art/1944.86",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122339",
+      "museum": "클리블랜드 미술관",
+      "title": "Virgin and Child with Saints and Donors",
+      "artist": "Giovanni Battista Cima da Conegliano (Italian, c. 1459–1518), Workshop",
+      "date": "c. 1515",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.636/1942.636_web.jpg",
+      "url": "https://clevelandart.org/art/1942.636",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125723",
+      "museum": "클리블랜드 미술관",
+      "title": "Figure of Budai or Hotei with Jar",
+      "artist": "Chantilly Porcelain Factory (French)",
+      "date": "c. 1735–40",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.62/1947.62_web.jpg",
+      "url": "https://clevelandart.org/art/1947.62",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128833",
+      "museum": "클리블랜드 미술관",
+      "title": "Triptych: The Life of the Virgin",
+      "artist": "",
+      "date": "c. 1325–1350",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.450/1951.450_web.jpg",
+      "url": "https://clevelandart.org/art/1951.450",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138765",
+      "museum": "클리블랜드 미술관",
+      "title": "Statue of Gudea",
+      "artist": "",
+      "date": "c. 2144–2124 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.154/1963.154_web.jpg",
+      "url": "https://clevelandart.org/art/1963.154",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152818",
+      "museum": "클리블랜드 미술관",
+      "title": "Wall Charger Depicting Two Birds",
+      "artist": "Edouard Lievre (French, 1829–1886), Fernand Thesmar (French, 1843–1912)",
+      "date": "1879",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.69/1985.69_web.jpg",
+      "url": "https://clevelandart.org/art/1985.69",
+      "type": "작품"
+    },
+    {
+      "id": "cma-101376",
+      "museum": "클리블랜드 미술관",
+      "title": "Shawabty of Nectanebo II",
+      "artist": "",
+      "date": "360–342 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1920.1989/1920.1989_web.jpg",
+      "url": "https://clevelandart.org/art/1920.1989",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153366",
+      "museum": "클리블랜드 미술관",
+      "title": "Platter",
+      "artist": "Bernard Palissy (French, 1510–1589)",
+      "date": "late 1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.57/1986.57_web.jpg",
+      "url": "https://clevelandart.org/art/1986.57",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147520",
+      "museum": "클리블랜드 미술관",
+      "title": "Card Rack with a Jack of Hearts",
+      "artist": "John F. Peto (American, 1854–1907)",
+      "date": "c.1895",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.30/1973.30_web.jpg",
+      "url": "https://clevelandart.org/art/1973.30",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123038",
+      "museum": "클리블랜드 미술관",
+      "title": "Curly-Tailed Animal Pendant",
+      "artist": "",
+      "date": "100–800 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.288/1943.288_web.jpg",
+      "url": "https://clevelandart.org/art/1943.288",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123041",
+      "museum": "클리블랜드 미술관",
+      "title": "Lobster Pendant",
+      "artist": "",
+      "date": "c. 1000–1500",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.290/1943.290_web.jpg",
+      "url": "https://clevelandart.org/art/1943.290",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128821",
+      "museum": "클리블랜드 미술관",
+      "title": "Double Bird-Headed Figure Pendant",
+      "artist": "",
+      "date": "c. 1000–1500",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.442/1951.442_web.jpg",
+      "url": "https://clevelandart.org/art/1951.442",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141926",
+      "museum": "클리블랜드 미술관",
+      "title": "Bird Pendant",
+      "artist": "",
+      "date": "900–1550",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.466/1965.466_web.jpg",
+      "url": "https://clevelandart.org/art/1965.466",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130388",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Cocharelli Treatise on the Vices: Acedia and Her Court",
+      "artist": "",
+      "date": "c. 1330",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.152/1953.152_web.jpg",
+      "url": "https://clevelandart.org/art/1953.152",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133012",
+      "museum": "클리블랜드 미술관",
+      "title": "The White Path Between Two Rivers",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1955.44/1955.44_web.jpg",
+      "url": "https://clevelandart.org/art/1955.44",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117768",
+      "museum": "클리블랜드 미술관",
+      "title": "A Flying Angel (recto)",
+      "artist": "Giovanni Battista Piazzetta (Italian, 1682–1754)",
+      "date": "1723–27",
+      "image": "https://openaccess-cdn.clevelandart.org/1938.388.a/1938.388.a_web.jpg",
+      "url": "https://clevelandart.org/art/1938.388.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-131790",
+      "museum": "클리블랜드 미술관",
+      "title": "The Conversion of Saul with Horseman and Banner",
+      "artist": "Jacob Jordaens (Flemish, 1593–1678)",
+      "date": "c. 1645–47",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.366/1954.366_web.jpg",
+      "url": "https://clevelandart.org/art/1954.366",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135430",
+      "museum": "클리블랜드 미술관",
+      "title": "Dragon; Tiger",
+      "artist": "Fachang Muqi (Chinese, 1220–1280)",
+      "date": "c. 1250–79",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.427/1958.427_web.jpg",
+      "url": "https://clevelandart.org/art/1958.427",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133799",
+      "museum": "클리블랜드 미술관",
+      "title": "A Lady with Three Suitors",
+      "artist": "",
+      "date": "c. 1500",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.40/1956.40_web.jpg",
+      "url": "https://clevelandart.org/art/1956.40",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97197",
+      "museum": "클리블랜드 미술관",
+      "title": "Head of a Woman",
+      "artist": "",
+      "date": "300–200 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.831/1916.831_web.jpg",
+      "url": "https://clevelandart.org/art/1916.831",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140309",
+      "museum": "클리블랜드 미술관",
+      "title": "Dish with Reeds and Mist",
+      "artist": "",
+      "date": "c. 1700",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.271/1964.271_web.jpg",
+      "url": "https://clevelandart.org/art/1964.271",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153341",
+      "museum": "클리블랜드 미술관",
+      "title": "Incense Burner (Boshan Lu)",
+      "artist": "",
+      "date": "200–100 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.46.a/1986.46.a_web.jpg",
+      "url": "https://clevelandart.org/art/1986.46.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153342",
+      "museum": "클리블랜드 미술관",
+      "title": "Incense Burner (Boshan Lu)",
+      "artist": "",
+      "date": "200–100 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.46.b/1986.46.b_web.jpg",
+      "url": "https://clevelandart.org/art/1986.46.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97997",
+      "museum": "클리블랜드 미술관",
+      "title": "Pair of Candelabra Depicting Allegorical Figures of Liberty and Matrimony",
+      "artist": "Derby Porcelain Factory (Chelsea-Derby Period, 1770–84)",
+      "date": "c. 1775",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.627/1917.627_web.jpg",
+      "url": "https://clevelandart.org/art/1917.627",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142735",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower Study of Forget-Me-Nots",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.444/1966.444_web.jpg",
+      "url": "https://clevelandart.org/art/1966.444",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142736",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower Study of a Miniature Lily of the Valley",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.445/1966.445_web.jpg",
+      "url": "https://clevelandart.org/art/1966.445",
+      "type": "작품"
+    },
+    {
+      "id": "cma-286015",
+      "museum": "클리블랜드 미술관",
+      "title": "Male Figure (Ofika)",
+      "artist": "",
+      "date": "late 1800s or early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/2016.33/2016.33_web.jpg",
+      "url": "https://clevelandart.org/art/2016.33",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112932",
+      "museum": "클리블랜드 미술관",
+      "title": "Beatrice",
+      "artist": "Odilon Redon (French, 1840–1916), Auguste Clot (French, 1858–1936), Ambroise Vollard (French, 1867–1939)",
+      "date": "1897",
+      "image": "https://openaccess-cdn.clevelandart.org/1931.50/1931.50_web.jpg",
+      "url": "https://clevelandart.org/art/1931.50",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108998",
+      "museum": "클리블랜드 미술관",
+      "title": "Athlete or Apollo",
+      "artist": "",
+      "date": "probably 100–1 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.170/1927.170_web.jpg",
+      "url": "https://clevelandart.org/art/1927.170",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123468",
+      "museum": "클리블랜드 미술관",
+      "title": "Veneration of the Buddha as a Fiery Pillar",
+      "artist": "",
+      "date": "200s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.72/1943.72_web.jpg",
+      "url": "https://clevelandart.org/art/1943.72",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123585",
+      "museum": "클리블랜드 미술관",
+      "title": "Vase in the Form of a Melon",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.164/1944.164_web.jpg",
+      "url": "https://clevelandart.org/art/1944.164",
+      "type": "작품"
+    },
+    {
+      "id": "cma-134794",
+      "museum": "클리블랜드 미술관",
+      "title": "Kneeling Winged Monster",
+      "artist": "",
+      "date": "550–77",
+      "image": "https://openaccess-cdn.clevelandart.org/1957.360/1957.360_web.jpg",
+      "url": "https://clevelandart.org/art/1957.360",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153927",
+      "museum": "클리블랜드 미술관",
+      "title": "Saint Mary Magdalen",
+      "artist": "Simon Vouet (French, 1590–1649)",
+      "date": "c. 1630",
+      "image": "https://openaccess-cdn.clevelandart.org/1988.108/1988.108_web.jpg",
+      "url": "https://clevelandart.org/art/1988.108",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95900",
+      "museum": "클리블랜드 미술관",
+      "title": "Sword",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1600/1916.1600_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1600",
+      "type": "작품"
+    },
+    {
+      "id": "cma-121288",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of Sandford Peacocke",
+      "artist": "William Wood (British, c. 1768–1809)",
+      "date": "1801",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.1159/1942.1159_web.jpg",
+      "url": "https://clevelandart.org/art/1942.1159",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128390",
+      "museum": "클리블랜드 미술관",
+      "title": "Saint John the Baptist",
+      "artist": "Dieric Bouts (Netherlandish, 1415–1475)",
+      "date": "c. 1475–85",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.354/1951.354_web.jpg",
+      "url": "https://clevelandart.org/art/1951.354",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142473",
+      "museum": "클리블랜드 미술관",
+      "title": "Virgin and Child with Saints",
+      "artist": "Berlinghiero (Italian, before 1242)",
+      "date": "c. 1230s",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.237.a/1966.237.a_web.jpg",
+      "url": "https://clevelandart.org/art/1966.237.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149149",
+      "museum": "클리블랜드 미술관",
+      "title": "Cupid Secretly Drawing an Arrow",
+      "artist": "Gilles-Lambert Godecharle (Belgian, 1750–1835)",
+      "date": "1807",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.72/1977.72_web.jpg",
+      "url": "https://clevelandart.org/art/1977.72",
+      "type": "작품"
+    },
+    {
+      "id": "cma-127235",
+      "museum": "클리블랜드 미술관",
+      "title": "Peasant Girl with Dog",
+      "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+      "date": "c. 1894",
+      "image": "https://openaccess-cdn.clevelandart.org/1949.551/1949.551_web.jpg",
+      "url": "https://clevelandart.org/art/1949.551",
+      "type": "작품"
+    },
+    {
+      "id": "cma-127182",
+      "museum": "클리블랜드 미술관",
+      "title": "Orphrey Band: The Tree of Jesse",
+      "artist": "",
+      "date": "c. 1350",
+      "image": "https://openaccess-cdn.clevelandart.org/1949.503/1949.503_web.jpg",
+      "url": "https://clevelandart.org/art/1949.503",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135265",
+      "museum": "클리블랜드 미술관",
+      "title": "Stefanina Primicile Carafa, Marchioness of Cicerale and Duchess of Montejasi",
+      "artist": "Edgar Degas (French, 1834–1917)",
+      "date": "c. 1875",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.28/1958.28_web.jpg",
+      "url": "https://clevelandart.org/art/1958.28",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108452",
+      "museum": "클리블랜드 미술관",
+      "title": "May Day, Central Park",
+      "artist": "Maurice Prendergast (American, born Newfoundland [now Canada], 1858–1924)",
+      "date": "1901",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.17/1926.17_web.jpg",
+      "url": "https://clevelandart.org/art/1926.17",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136312",
+      "museum": "클리블랜드 미술관",
+      "title": "Arrival of the \"Southern Barbarians\"",
+      "artist": "",
+      "date": "c. 1600",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.193.1/1960.193.1_web.jpg",
+      "url": "https://clevelandart.org/art/1960.193.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149399",
+      "museum": "클리블랜드 미술관",
+      "title": "François Tronchin",
+      "artist": "Jean-Etienne Liotard (Swiss, 1702–1789)",
+      "date": "1757",
+      "image": "https://openaccess-cdn.clevelandart.org/1978.54/1978.54_web.jpg",
+      "url": "https://clevelandart.org/art/1978.54",
+      "type": "작품"
+    },
+    {
+      "id": "cma-110924",
+      "museum": "클리블랜드 미술관",
+      "title": "Togatus Figure",
+      "artist": "",
+      "date": "1–200 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1929.439/1929.439_web.jpg",
+      "url": "https://clevelandart.org/art/1929.439",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135909",
+      "museum": "클리블랜드 미술관",
+      "title": "Bloodstone Cameo with Saint George",
+      "artist": "",
+      "date": "1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1959.41/1959.41_web.jpg",
+      "url": "https://clevelandart.org/art/1959.41",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141480",
+      "museum": "클리블랜드 미술관",
+      "title": "Askos",
+      "artist": "",
+      "date": "200–1 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.92/1964.92_web.jpg",
+      "url": "https://clevelandart.org/art/1964.92",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144908",
+      "museum": "클리블랜드 미술관",
+      "title": "Mother Goddess",
+      "artist": "",
+      "date": "c. 600",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.12/1970.12_web.jpg",
+      "url": "https://clevelandart.org/art/1970.12",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138369",
+      "museum": "클리블랜드 미술관",
+      "title": "Mlle. Alexandrine-Julie de la Boutraye",
+      "artist": "Eugène Delacroix (French, 1798–1863)",
+      "date": "c. 1832–34",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.3/1962.3_web.jpg",
+      "url": "https://clevelandart.org/art/1962.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112021",
+      "museum": "클리블랜드 미술관",
+      "title": "Medallion with the Bust of Christ (\"The Cumberland Medallion\"), from the Guelph Treasure",
+      "artist": "",
+      "date": "late 700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.504/1930.504_web.jpg",
+      "url": "https://clevelandart.org/art/1930.504",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136950",
+      "museum": "클리블랜드 미술관",
+      "title": "Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei",
+      "artist": "Ma Lin (Chinese, c. 1185–after 1260)",
+      "date": "c. 1256",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.421.1/1961.421.1_web.jpg",
+      "url": "https://clevelandart.org/art/1961.421.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-84662",
+      "museum": "클리블랜드 미술관",
+      "title": "The Orange Christ",
+      "artist": "Maurice Denis (French, 1870–1943)",
+      "date": "1889",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.107/2020.107_web.jpg",
+      "url": "https://clevelandart.org/art/2020.107",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128364",
+      "museum": "클리블랜드 미술관",
+      "title": "Young Woman Arranging Her Earring",
+      "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+      "date": "1905",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.324/1951.324_web.jpg",
+      "url": "https://clevelandart.org/art/1951.324",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130051",
+      "museum": "클리블랜드 미술관",
+      "title": "Gospel Book with Evangelist Portraits",
+      "artist": "Master of the House-Book (German, c. 1470–1500)",
+      "date": "c. 1480",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.465/1952.465_web.jpg",
+      "url": "https://clevelandart.org/art/1952.465",
+      "type": "작품"
+    },
+    {
+      "id": "cma-132616",
+      "museum": "클리블랜드 미술관",
+      "title": "Still Life with Birds and Fruit",
+      "artist": "Giovanna Garzoni (Italian, 1600–1670)",
+      "date": "c. 1650",
+      "image": "https://openaccess-cdn.clevelandart.org/1955.140/1955.140_web.jpg",
+      "url": "https://clevelandart.org/art/1955.140",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147607",
+      "museum": "클리블랜드 미술관",
+      "title": "Still Life with Herrings",
+      "artist": "Jean-Siméon Chardin (French, 1699–1779)",
+      "date": "c. 1735",
+      "image": "https://openaccess-cdn.clevelandart.org/1974.1/1974.1_web.jpg",
+      "url": "https://clevelandart.org/art/1974.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96102",
+      "museum": "클리블랜드 미술관",
+      "title": "Chanfron in Maximilian Style",
+      "artist": "",
+      "date": "c. 1510",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1845/1916.1845_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1845",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96175",
+      "museum": "클리블랜드 미술관",
+      "title": "Pommel Plates from the Garniture of Rudolf II",
+      "artist": "Anton Peffenhauser (German, 1525–1603)",
+      "date": "c. 1571",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1888/1916.1888_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1888",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98773",
+      "museum": "클리블랜드 미술관",
+      "title": "Bottle with Chrysanthemum Design",
+      "artist": "",
+      "date": "1200s-1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.454/1918.454_web.jpg",
+      "url": "https://clevelandart.org/art/1918.454",
+      "type": "작품"
+    },
+    {
+      "id": "cma-105998",
+      "museum": "클리블랜드 미술관",
+      "title": "Idealized Head",
+      "artist": "",
+      "date": "50 BCE–100 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.125/1924.125_web.jpg",
+      "url": "https://clevelandart.org/art/1924.125",
+      "type": "작품"
+    },
+    {
+      "id": "cma-120839",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Man",
+      "artist": "Nathaniel Plimer (British, 1757–1822)",
+      "date": "c. 1795",
+      "image": "https://openaccess-cdn.clevelandart.org/1941.562.1/1941.562.1_web.jpg",
+      "url": "https://clevelandart.org/art/1941.562.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122323",
+      "museum": "클리블랜드 미술관",
+      "title": "Charger Depicting a Chariot Race",
+      "artist": "Fontana Family (Italian)",
+      "date": "c. 1575",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.622/1942.622_web.jpg",
+      "url": "https://clevelandart.org/art/1942.622",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130674",
+      "museum": "클리블랜드 미술관",
+      "title": "Feast Ladle",
+      "artist": "",
+      "date": "late 1800s–early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.386/1953.386_web.jpg",
+      "url": "https://clevelandart.org/art/1953.386",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135812",
+      "museum": "클리블랜드 미술관",
+      "title": "Stela Fragment",
+      "artist": "",
+      "date": "600–950",
+      "image": "https://openaccess-cdn.clevelandart.org/1959.334/1959.334_web.jpg",
+      "url": "https://clevelandart.org/art/1959.334",
+      "type": "작품"
+    },
+    {
+      "id": "cma-139730",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Man",
+      "artist": "",
+      "date": "c. 1480–1500",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.503/1963.503_web.jpg",
+      "url": "https://clevelandart.org/art/1963.503",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142284",
+      "museum": "클리블랜드 미술관",
+      "title": "River Goddess Ganga",
+      "artist": "",
+      "date": "c. 700",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.119/1966.119_web.jpg",
+      "url": "https://clevelandart.org/art/1966.119",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146110",
+      "museum": "클리블랜드 미술관",
+      "title": "Figure Pair (asye usu)",
+      "artist": "",
+      "date": "late 1800s–early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.297/1971.297_web.jpg",
+      "url": "https://clevelandart.org/art/1971.297",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148366",
+      "museum": "클리블랜드 미술관",
+      "title": "Salome with the Head of Saint John the Baptist",
+      "artist": "Jacob Duck (Dutch, c. 1600–1667)",
+      "date": "mid-1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1975.79/1975.79_web.jpg",
+      "url": "https://clevelandart.org/art/1975.79",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149955",
+      "museum": "클리블랜드 미술관",
+      "title": "Vase (Meiping) with Waves",
+      "artist": "",
+      "date": "1200s–1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.186/1980.186_web.jpg",
+      "url": "https://clevelandart.org/art/1980.186",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152322",
+      "museum": "클리블랜드 미술관",
+      "title": "Tritoness or Scylla Relief Applique",
+      "artist": "",
+      "date": "late 200s BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.184/1985.184_web.jpg",
+      "url": "https://clevelandart.org/art/1985.184",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154507",
+      "museum": "클리블랜드 미술관",
+      "title": "Jar (Hu)",
+      "artist": "",
+      "date": "202 BCE–9 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.15/1989.15_web.jpg",
+      "url": "https://clevelandart.org/art/1989.15",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159190",
+      "museum": "클리블랜드 미술관",
+      "title": "Octafoil-shaped Mirror Featuring Ci Fei, the Dragon Slayer",
+      "artist": "",
+      "date": "900s–1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.376/1995.376_web.jpg",
+      "url": "https://clevelandart.org/art/1995.376",
+      "type": "작품"
+    },
+    {
+      "id": "cma-168751",
+      "museum": "클리블랜드 미술관",
+      "title": "Female Bowl-Bearing Figure",
+      "artist": "",
+      "date": "late 1800s-early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.454.a/2010.454.a_web.jpg",
+      "url": "https://clevelandart.org/art/2010.454.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-168752",
+      "museum": "클리블랜드 미술관",
+      "title": "Female Bowl-Bearing Figure (lid)",
+      "artist": "",
+      "date": "late 1800s-early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.454.b/2010.454.b_web.jpg",
+      "url": "https://clevelandart.org/art/2010.454.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-115987",
+      "museum": "클리블랜드 미술관",
+      "title": "Bhima’s consultation with the astrologer, from a Nala-Damayanti",
+      "artist": "",
+      "date": "c. 1790–1800",
+      "image": "https://openaccess-cdn.clevelandart.org/1936.684/1936.684_web.jpg",
+      "url": "https://clevelandart.org/art/1936.684",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122324",
+      "museum": "클리블랜드 미술관",
+      "title": "Charger Depicting a Boar Hunt",
+      "artist": "Fontana Family (Italian)",
+      "date": "c. 1575",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.623/1942.623_web.jpg",
+      "url": "https://clevelandart.org/art/1942.623",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142733",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower Study of a Violet",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1885–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.442/1966.442_web.jpg",
+      "url": "https://clevelandart.org/art/1966.442",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142741",
+      "museum": "클리블랜드 미술관",
+      "title": "Begging Poodle",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1895–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.448/1966.448_web.jpg",
+      "url": "https://clevelandart.org/art/1966.448",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142744",
+      "museum": "클리블랜드 미술관",
+      "title": "Bulldog",
+      "artist": "House of Fabergé (Russian, 1842–1918)",
+      "date": "c. 1895–1915",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.450/1966.450_web.jpg",
+      "url": "https://clevelandart.org/art/1966.450",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142761",
+      "museum": "클리블랜드 미술관",
+      "title": "Pill or Snuff Box",
+      "artist": "Feodor Ivanovich Rückert (Russian, 1840–1917), House of Fabergé (Russian, 1842–1918)",
+      "date": "1906–16",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.466/1966.466_web.jpg",
+      "url": "https://clevelandart.org/art/1966.466",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143465",
+      "museum": "클리블랜드 미술관",
+      "title": "Seated Buddha",
+      "artist": "",
+      "date": "c. 300 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1967.39/1967.39_web.jpg",
+      "url": "https://clevelandart.org/art/1967.39",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144270",
+      "museum": "클리블랜드 미술관",
+      "title": "Saint Paul the Hermit",
+      "artist": "Mattia Preti (Italian, 1613–1699)",
+      "date": "c. 1662–64",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.109/1969.109_web.jpg",
+      "url": "https://clevelandart.org/art/1969.109",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155060",
+      "museum": "클리블랜드 미술관",
+      "title": "Prince Shōtoku at Age Two (Shōtoku Taishi)",
+      "artist": "",
+      "date": "early 1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.76/1989.76_web.jpg",
+      "url": "https://clevelandart.org/art/1989.76",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160953",
+      "museum": "클리블랜드 미술관",
+      "title": "Double-tier Mirror",
+      "artist": "",
+      "date": "300s BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.220/1999.220_web.jpg",
+      "url": "https://clevelandart.org/art/1999.220",
+      "type": "작품"
+    },
+    {
+      "id": "cma-104693",
+      "museum": "클리블랜드 미술관",
+      "title": "The \"Spitzer Cross\"",
+      "artist": "Master of the Royal Plantagenet Workshop (French)",
+      "date": "c. 1190",
+      "image": "https://openaccess-cdn.clevelandart.org/1923.1051/1923.1051_web.jpg",
+      "url": "https://clevelandart.org/art/1923.1051",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108314",
+      "museum": "클리블랜드 미술관",
+      "title": "Relief Portrait Head of the Emperor Balbinus",
+      "artist": "",
+      "date": "c. 238 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.945/1925.945_web.jpg",
+      "url": "https://clevelandart.org/art/1925.945",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112041",
+      "museum": "클리블랜드 미술관",
+      "title": "Relief of Apollo with Nike",
+      "artist": "",
+      "date": "27 BCE–14 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.522/1930.522_web.jpg",
+      "url": "https://clevelandart.org/art/1930.522",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130646",
+      "museum": "클리블랜드 미술관",
+      "title": "Ewer",
+      "artist": "Saint-Porchaire (French)",
+      "date": "c. 1540–67",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.363/1953.363_web.jpg",
+      "url": "https://clevelandart.org/art/1953.363",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140439",
+      "museum": "클리블랜드 미술관",
+      "title": "Bodhisattva of Wisdom (Manjushri)",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.370/1964.370_web.jpg",
+      "url": "https://clevelandart.org/art/1964.370",
+      "type": "작품"
+    },
+    {
+      "id": "cma-174043",
+      "museum": "클리블랜드 미술관",
+      "title": "A Builder of Boats",
+      "artist": "John George Brown (American, born England, 1831–1913)",
+      "date": "c. 1904",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.905/1972.905_web.jpg",
+      "url": "https://clevelandart.org/art/1972.905",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151257",
+      "museum": "클리블랜드 미술관",
+      "title": "View of the Gulf of Pozzuoli from Solfatara",
+      "artist": "Philipp Hackert (German, 1737–1807)",
+      "date": "1803",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.14/1983.14_web.jpg",
+      "url": "https://clevelandart.org/art/1983.14",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112626",
+      "museum": "클리블랜드 미술관",
+      "title": "The Supper at Emmaus",
+      "artist": "Giovanni Battista Piazzetta (Italian, 1682–1754)",
+      "date": "c. 1720",
+      "image": "https://openaccess-cdn.clevelandart.org/1931.245/1931.245_web.jpg",
+      "url": "https://clevelandart.org/art/1931.245",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160089",
+      "museum": "클리블랜드 미술관",
+      "title": "Fire Screen",
+      "artist": "Herter Brothers (American)",
+      "date": "c. 1878–80",
+      "image": "https://openaccess-cdn.clevelandart.org/1997.58/1997.58_web.jpg",
+      "url": "https://clevelandart.org/art/1997.58",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163924",
+      "museum": "클리블랜드 미술관",
+      "title": "Figure (iginga)",
+      "artist": "",
+      "date": "probably 1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.3/2005.3_web.jpg",
+      "url": "https://clevelandart.org/art/2005.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144303",
+      "museum": "클리블랜드 미술관",
+      "title": "Adoration of the Magi",
+      "artist": "Guido Reni (Italian, 1575–1642)",
+      "date": "1642",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.132/1969.132_web.jpg",
+      "url": "https://clevelandart.org/art/1969.132",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147526",
+      "museum": "클리블랜드 미술관",
+      "title": "The Prisoner",
+      "artist": "Jacques-Louis David (French, 1748–1825)",
+      "date": "c. 1816–22",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.36/1973.36_web.jpg",
+      "url": "https://clevelandart.org/art/1973.36",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149684",
+      "museum": "클리블랜드 미술관",
+      "title": "The Ninth Day Literary Gathering at Xing’an [Temporary Retreat]",
+      "artist": "Fang Shishu (Chinese, 1693–1751), Ye Fanglin (Chinese, active late 1600s–mid-1700s)",
+      "date": "1743",
+      "image": "https://openaccess-cdn.clevelandart.org/1979.72/1979.72_web.jpg",
+      "url": "https://clevelandart.org/art/1979.72",
+      "type": "작품"
+    },
+    {
+      "id": "cma-118664",
+      "museum": "클리블랜드 미술관",
+      "title": "Various Sketches of the Madonna and Child (recto)",
+      "artist": "Paolo Veronese (Italian, 1528–1588)",
+      "date": "c. 1580",
+      "image": "https://openaccess-cdn.clevelandart.org/1939.670.a/1939.670.a_web.jpg",
+      "url": "https://clevelandart.org/art/1939.670.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124001",
+      "museum": "클리블랜드 미술관",
+      "title": "Left side of a double-page album folio: Outside a Royal Encampment (recto) and Calligraphy, Persian Verses (verso)",
+      "artist": "Bihzad (Iranian, active 1470–1506)",
+      "date": "c. 1485",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.490/1944.490_web.jpg",
+      "url": "https://clevelandart.org/art/1944.490",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128874",
+      "museum": "클리블랜드 미술관",
+      "title": "Victoria Dubourg",
+      "artist": "Edgar Degas (French, 1834–1917)",
+      "date": "c. 1866",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.483/1951.483_web.jpg",
+      "url": "https://clevelandart.org/art/1951.483",
+      "type": "작품"
+    },
+    {
+      "id": "cma-376229",
+      "museum": "클리블랜드 미술관",
+      "title": "Quasimodo",
+      "artist": "Odilon Redon (French, 1840–1916)",
+      "date": "c. 1875–80",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.63/2020.63_web.jpg",
+      "url": "https://clevelandart.org/art/2020.63",
+      "type": "작품"
+    },
+    {
+      "id": "cma-105933",
+      "museum": "클리블랜드 미술관",
+      "title": "Single Miniature Excised from Boccaccio's Des Cleres et nobles femmes: Queen Medusa and Her Court",
+      "artist": "Maître François (French)",
+      "date": "c. 1470",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.1015/1924.1015_web.jpg",
+      "url": "https://clevelandart.org/art/1924.1015",
+      "type": "작품"
+    },
+    {
+      "id": "cma-129204",
+      "museum": "클리블랜드 미술관",
+      "title": "Roundel with curvilinear palmette tree, from a tunic",
+      "artist": "",
+      "date": "600–850",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.102/1952.102_web.jpg",
+      "url": "https://clevelandart.org/art/1952.102",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150162",
+      "museum": "클리블랜드 미술관",
+      "title": "Communion Cup",
+      "artist": "",
+      "date": "1671–72",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.79/1980.79_web.jpg",
+      "url": "https://clevelandart.org/art/1980.79",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117030",
+      "museum": "클리블랜드 미술관",
+      "title": "Self-Portrait",
+      "artist": "Joseph Paelinck (Belgian, 1781–1839)",
+      "date": "c. 1812",
+      "image": "https://openaccess-cdn.clevelandart.org/1937.575/1937.575_web.jpg",
+      "url": "https://clevelandart.org/art/1937.575",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170221",
+      "museum": "클리블랜드 미술관",
+      "title": "The Seed Received among the Thorns, from the Parable of the Sower",
+      "artist": "Gerard P. van Groningen (Netherlandish, active late 1500s)",
+      "date": "c. 1573",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.4/2012.4_web.jpg",
+      "url": "https://clevelandart.org/art/2012.4",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95969",
+      "museum": "클리블랜드 미술관",
+      "title": "Partial Suit of Armor in Maximilian Style",
+      "artist": "",
+      "date": "c. 1525",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1714/1916.1714_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1714",
+      "type": "작품"
+    },
+    {
+      "id": "cma-120995",
+      "museum": "클리블랜드 미술관",
+      "title": "Triptych with the Adoration of the Magi ",
+      "artist": "",
+      "date": "c. 1424",
+      "image": "https://openaccess-cdn.clevelandart.org/1941.68/1941.68_web.jpg",
+      "url": "https://clevelandart.org/art/1941.68",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123676",
+      "museum": "클리블랜드 미술관",
+      "title": "Covered Sugar Bowl (Pot à sucre)",
+      "artist": "Vincennes Porcelain Manufactory (French, 1740–1756)",
+      "date": "1745–48",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.225/1944.225_web.jpg",
+      "url": "https://clevelandart.org/art/1944.225",
+      "type": "작품"
+    },
+    {
+      "id": "cma-132819",
+      "museum": "클리블랜드 미술관",
+      "title": "Horse",
+      "artist": "",
+      "date": "late 600s–800",
+      "image": "https://openaccess-cdn.clevelandart.org/1955.295/1955.295_web.jpg",
+      "url": "https://clevelandart.org/art/1955.295",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159536",
+      "museum": "클리블랜드 미술관",
+      "title": "Half Armor for the Foot Tournament",
+      "artist": "Pompeo della Cesa (Italian, active 1572–93)",
+      "date": "c. 1590",
+      "image": "https://openaccess-cdn.clevelandart.org/1996.299/1996.299_web.jpg",
+      "url": "https://clevelandart.org/art/1996.299",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98749",
+      "museum": "클리블랜드 미술관",
+      "title": "Floral-shaped Cup Stand",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.430/1918.430_web.jpg",
+      "url": "https://clevelandart.org/art/1918.430",
+      "type": "작품"
+    },
+    {
+      "id": "cma-126089",
+      "museum": "클리블랜드 미술관",
+      "title": "Feline Incense Burner",
+      "artist": "",
+      "date": "1150–1200",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.308.a/1948.308.a_web.jpg",
+      "url": "https://clevelandart.org/art/1948.308.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-126090",
+      "museum": "클리블랜드 미술관",
+      "title": "Head for a Feline Incense Burner",
+      "artist": "",
+      "date": "1150–1200",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.308.b/1948.308.b_web.jpg",
+      "url": "https://clevelandart.org/art/1948.308.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-439544",
+      "museum": "클리블랜드 미술관",
+      "title": "Tail for a Feline Incense Burner",
+      "artist": "",
+      "date": "1150–1200",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.308.c/1948.308.c_web.jpg",
+      "url": "https://clevelandart.org/art/1948.308.c",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135423",
+      "museum": "클리블랜드 미술관",
+      "title": "Two-Handled Cup and Cover",
+      "artist": "",
+      "date": "1677",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.422/1958.422_web.jpg",
+      "url": "https://clevelandart.org/art/1958.422",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136839",
+      "museum": "클리블랜드 미술관",
+      "title": "Master of Animals Cheekpiece",
+      "artist": "",
+      "date": "c. 700 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.33/1961.33_web.jpg",
+      "url": "https://clevelandart.org/art/1961.33",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137128",
+      "museum": "클리블랜드 미술관",
+      "title": "Dancing Ganesha",
+      "artist": "",
+      "date": "c. 1000",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.93/1961.93_web.jpg",
+      "url": "https://clevelandart.org/art/1961.93",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137218",
+      "museum": "클리블랜드 미술관",
+      "title": "Bodhisattva Guanyin",
+      "artist": "",
+      "date": "late 500s–early 600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.162/1962.162_web.jpg",
+      "url": "https://clevelandart.org/art/1962.162",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141928",
+      "museum": "클리블랜드 미술관",
+      "title": "Phoenix-Headed Ewer",
+      "artist": "",
+      "date": "1000s",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.468/1965.468_web.jpg",
+      "url": "https://clevelandart.org/art/1965.468",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142029",
+      "museum": "클리블랜드 미술관",
+      "title": "Pharmacy Jar (Albarello)",
+      "artist": "",
+      "date": "c. 1510",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.553/1965.553_web.jpg",
+      "url": "https://clevelandart.org/art/1965.553",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147489",
+      "museum": "클리블랜드 미술관",
+      "title": "Hen",
+      "artist": "",
+      "date": "1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.221/1973.221_web.jpg",
+      "url": "https://clevelandart.org/art/1973.221",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150987",
+      "museum": "클리블랜드 미술관",
+      "title": "Red-Figure Cow-Head Rhyton (Drinking Horn): Seated Woman",
+      "artist": "",
+      "date": "c. 340 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.41/1982.41_web.jpg",
+      "url": "https://clevelandart.org/art/1982.41",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155650",
+      "museum": "클리블랜드 미술관",
+      "title": "Carved Stone Vessel",
+      "artist": "",
+      "date": "700–1000",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.9/1990.9_web.jpg",
+      "url": "https://clevelandart.org/art/1990.9",
+      "type": "작품"
+    },
+    {
+      "id": "cma-311742",
+      "museum": "클리블랜드 미술관",
+      "title": "Bow Stand",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.27/2018.27_web.jpg",
+      "url": "https://clevelandart.org/art/2018.27",
+      "type": "작품"
+    },
+    {
+      "id": "cma-452932",
+      "museum": "클리블랜드 미술관",
+      "title": "Knife Sheath",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.38/2022.38_web.jpg",
+      "url": "https://clevelandart.org/art/2022.38",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160300",
+      "museum": "클리블랜드 미술관",
+      "title": "Operating on Guan Yu's Arm",
+      "artist": "Katsushika Ōi (Japanese, c. 1800-after 1857)",
+      "date": "1840s",
+      "image": "https://openaccess-cdn.clevelandart.org/1998.178/1998.178_web.jpg",
+      "url": "https://clevelandart.org/art/1998.178",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157228",
+      "museum": "클리블랜드 미술관",
+      "title": "A Calm Watering Place—Extensive and Boundless Scene with Cattle",
+      "artist": "Alvan Fisher (American, 1792–1863)",
+      "date": "1816",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.106/1994.106_web.jpg",
+      "url": "https://clevelandart.org/art/1994.106",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141200",
+      "museum": "클리블랜드 미술관",
+      "title": "Bodhidharma Crossing the Yangzi on a Reed",
+      "artist": "",
+      "date": "1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.44/1964.44_web.jpg",
+      "url": "https://clevelandart.org/art/1964.44",
+      "type": "작품"
+    },
+    {
+      "id": "cma-145010",
+      "museum": "클리블랜드 미술관",
+      "title": "Shakyamuni Emerging from the Mountains",
+      "artist": "",
+      "date": "1244",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.2/1970.2_web.jpg",
+      "url": "https://clevelandart.org/art/1970.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154305",
+      "museum": "클리블랜드 미술관",
+      "title": "The Meeting of Orestes and Hermione",
+      "artist": "Anne-Louis Girodet de Roucy-Trioson (French, 1767–1824)",
+      "date": "c. 1800",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.101/1989.101_web.jpg",
+      "url": "https://clevelandart.org/art/1989.101",
+      "type": "작품"
+    },
+    {
+      "id": "cma-103997",
+      "museum": "클리블랜드 미술관",
+      "title": "The Venetian Girl",
+      "artist": "Frank Duveneck (American, 1848–1919)",
+      "date": "c. 1880",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.173/1922.173_web.jpg",
+      "url": "https://clevelandart.org/art/1922.173",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130419",
+      "museum": "클리블랜드 미술관",
+      "title": "Nereid (Sea-Nymph) from a Hanging",
+      "artist": "",
+      "date": "late 300s–400s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.18/1953.18_web.jpg",
+      "url": "https://clevelandart.org/art/1953.18",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135432",
+      "museum": "클리블랜드 미술관",
+      "title": "Tiger",
+      "artist": "Fachang Muqi (Chinese, 1220–1280)",
+      "date": "c. 1250–79",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.427.2/1958.427.2_web.jpg",
+      "url": "https://clevelandart.org/art/1958.427.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-110566",
+      "museum": "클리블랜드 미술관",
+      "title": "Allegorical Figure",
+      "artist": "Bernardo Strozzi (Italian, 1581?-1644)",
+      "date": "c. 1636",
+      "image": "https://openaccess-cdn.clevelandart.org/1929.133/1929.133_web.jpg",
+      "url": "https://clevelandart.org/art/1929.133",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136313",
+      "museum": "클리블랜드 미술관",
+      "title": "Arrival of the \"Southern Barbarians\"",
+      "artist": "",
+      "date": "c. 1600",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.193.2/1960.193.2_web.jpg",
+      "url": "https://clevelandart.org/art/1960.193.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141220",
+      "museum": "클리블랜드 미술관",
+      "title": "Calvary with a Carthusian Monk",
+      "artist": "Jean de Beaumetz (French, c. 1335–1396)",
+      "date": "1389–95",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.454/1964.454_web.jpg",
+      "url": "https://clevelandart.org/art/1964.454",
+      "type": "작품"
+    },
+    {
+      "id": "cma-78982",
+      "museum": "클리블랜드 미술관",
+      "title": "The Resurrection of Christ",
+      "artist": "Johann König (German, 1586–1642)",
+      "date": "1622",
+      "image": "https://openaccess-cdn.clevelandart.org/2017.192/2017.192_web.jpg",
+      "url": "https://clevelandart.org/art/2017.192",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142664",
+      "museum": "클리블랜드 미술관",
+      "title": "July",
+      "artist": "Otto H. Bacher (American, 1856–1909)",
+      "date": "1893",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.387/1966.387_web.jpg",
+      "url": "https://clevelandart.org/art/1966.387",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153406",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Youth as Saint Sebastian",
+      "artist": "Marco d'Oggiono (Italian, 1460-1524)",
+      "date": "late 1480s",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.9/1986.9_web.jpg",
+      "url": "https://clevelandart.org/art/1986.9",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136295",
+      "museum": "클리블랜드 미술관",
+      "title": "Three Horses and Four Grooms",
+      "artist": "Ren Renfa (Chinese, 1254–1328)",
+      "date": "c. 1320s",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.181/1960.181_web.jpg",
+      "url": "https://clevelandart.org/art/1960.181",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136823",
+      "museum": "클리블랜드 미술관",
+      "title": "Study of a Nude Woman, Seated Looking to the Right (recto)",
+      "artist": "Pierre-Paul Prud'hon (French, 1758–1823)",
+      "date": "c. 1810",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.318.a/1961.318.a_web.jpg",
+      "url": "https://clevelandart.org/art/1961.318.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96109",
+      "museum": "클리블랜드 미술관",
+      "title": "Close Helmet in Maximilian Style",
+      "artist": "",
+      "date": "c. 1520",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1855/1916.1855_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1855",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664587",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 101 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.101.b/1942.152.101.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.101.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664593",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 104 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.104.a/1942.152.104.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.104.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664597",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 106 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.106.a/1942.152.106.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.106.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664610",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 112 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.112.b/1942.152.112.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.112.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664611",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 113 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.113.a/1942.152.113.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.113.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664615",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 115 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.115.a/1942.152.115.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.115.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664617",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 116 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.116.a/1942.152.116.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.116.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664625",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 120 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.120.a/1942.152.120.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.120.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664631",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 122 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.122.a/1942.152.122.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.122.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664638",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 125 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.125.a/1942.152.125.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.125.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664643",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 127 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.127.b/1942.152.127.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.127.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664644",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 128 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.128.a/1942.152.128.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.128.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664659",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 134 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.134.b/1942.152.134.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.134.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663179",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 14 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.14.a/1942.152.14.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.14.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664688",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 142 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.142.a/1942.152.142.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.142.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663181",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 15 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.15.a/1942.152.15.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.15.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664723",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 159 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.159.a/1942.152.159.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.159.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664725",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 160 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.160.a/1942.152.160.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.160.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664727",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 160 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.160.b/1942.152.160.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.160.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664728",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 161 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.161.a/1942.152.161.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.161.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664735",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 164 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.164.b/1942.152.164.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.164.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663191",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 19 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.19.a/1942.152.19.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.19.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664797",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 194 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.194.b/1942.152.194.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.194.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664824",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 208 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.208.b/1942.152.208.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.208.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664825",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 209 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.209.a/1942.152.209.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.209.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664828",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 209 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.209.b/1942.152.209.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.209.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664886",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 212 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.212.b/1942.152.212.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.212.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664902",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 216 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.216.a/1942.152.216.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.216.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664908",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 219 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.219.a/1942.152.219.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.219.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663204",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 22 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.22.b/1942.152.22.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.22.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664927",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 228 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.228.b/1942.152.228.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.228.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678449",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 232 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.232.b/1942.152.232.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.232.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678467",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 240 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.240.b/1942.152.240.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.240.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678468",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 241 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.241.a/1942.152.241.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.241.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678493",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 252 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.252.b/1942.152.252.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.252.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678497",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 254 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.254.b/1942.152.254.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.254.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678499",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 255 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.255.b/1942.152.255.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.255.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663212",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 26 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.26.a/1942.152.26.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.26.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678521",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 265 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.265.b/1942.152.265.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.265.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678526",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 268 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.268.a/1942.152.268.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.268.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678533",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 271 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.271.a/1942.152.271.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.271.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678538",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 273 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.273.a/1942.152.273.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.273.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663216",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 28 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.28.a/1942.152.28.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.28.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678552",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 280 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.280.a/1942.152.280.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.280.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678581",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 294 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.294.b/1942.152.294.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.294.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678586",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 297 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.297.a/1942.152.297.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.297.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678686",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 301 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.301.a/1942.152.301.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.301.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678704",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 309 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.309.b/1942.152.309.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.309.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678705",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 310 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.310.a/1942.152.310.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.310.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678706",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 310 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.310.b/1942.152.310.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.310.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678711",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 312 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.312.b/1942.152.312.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.312.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678714",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 313 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.313.b/1942.152.313.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.313.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678722",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 317 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.317.b/1942.152.317.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.317.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678725",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 319 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.319.a/1942.152.319.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.319.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678727",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 320 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.320.a/1942.152.320.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.320.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678730",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 321 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.321.b/1942.152.321.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.321.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678737",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 325 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.325.b/1942.152.325.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.325.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678771",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 341 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.341.a/1942.152.341.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.341.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678773",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 341 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.341.b/1942.152.341.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.341.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678776",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 343 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.343.a/1942.152.343.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.343.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678780",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 345 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.345.a/1942.152.345.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.345.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678782",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 346 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.346.a/1942.152.346.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.346.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678784",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 347 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.347.a/1942.152.347.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.347.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678787",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 348 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.348.a/1942.152.348.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.348.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678789",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 349 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.349.a/1942.152.349.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.349.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663235",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 35 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.35.a/1942.152.35.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.35.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678799",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 351 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.351.a/1942.152.351.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.351.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678801",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 352 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.352.a/1942.152.352.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.352.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678809",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 355 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.355.a/1942.152.355.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.355.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678825",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 357 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.357.b/1942.152.357.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.357.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678826",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 358 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.358.a/1942.152.358.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.358.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678829",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 359 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.359.b/1942.152.359.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.359.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678837",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 363 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.363.b/1942.152.363.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.363.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678842",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 366 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.366.a/1942.152.366.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.366.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678867",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 378 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.378.b/1942.152.378.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.378.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678889",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 389 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.389.b/1942.152.389.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.389.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678892",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 391 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.391.a/1942.152.391.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.391.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678897",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 393 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.393.b/1942.152.393.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.393.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678916",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 398 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.398.a/1942.152.398.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.398.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678932",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 406 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.406.a/1942.152.406.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.406.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678946",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 413 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.413.a/1942.152.413.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.413.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678950",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 415 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.415.a/1942.152.415.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.415.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678965",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 422 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.422.b/1942.152.422.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.422.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663162",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 5 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.5.a/1942.152.5.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.5.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663163",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 5 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.5.b/1942.152.5.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.5.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664481",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 60 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.60.a/1942.152.60.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.60.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664514",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 69 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.69.b/1942.152.69.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.69.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664543",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 81 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.81.b/1942.152.81.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.81.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664544",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 82 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.82.a/1942.152.82.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.82.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664546",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 83 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.83.a/1942.152.83.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.83.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664548",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 84 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.84.a/1942.152.84.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.84.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664551",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 85 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.85.b/1942.152.85.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.85.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663170",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 9 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.9.b/1942.152.9.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.9.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664559",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 90 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.90.a/1942.152.90.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.90.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664570",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 93 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.93.b/1942.152.93.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.93.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664574",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 95 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.95.b/1942.152.95.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.95.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664576",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 96 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.96.a/1942.152.96.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.96.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-121206",
+      "museum": "클리블랜드 미술관",
+      "title": "Amitabha",
+      "artist": "",
+      "date": "mid-1000s",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.1082/1942.1082_web.jpg",
+      "url": "https://clevelandart.org/art/1942.1082",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664605",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 110 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.110.a/1942.152.110.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.110.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664630",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 121 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.121.b/1942.152.121.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.121.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664664",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 137 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.137.a/1942.152.137.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.137.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664685",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 141 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.141.a/1942.152.141.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.141.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664687",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 141 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.141.b/1942.152.141.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.141.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664694",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 144 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.144.b/1942.152.144.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.144.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664700",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 147 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.147.b/1942.152.147.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.147.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664701",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 148 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.148.a/1942.152.148.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.148.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664702",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 148 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.148.b/1942.152.148.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.148.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664703",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 149 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.149.a/1942.152.149.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.149.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664711",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 153 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.153.a/1942.152.153.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.153.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664712",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 153 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.153.b/1942.152.153.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.153.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664720",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 157 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.157.b/1942.152.157.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.157.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663183",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 16 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.16.a/1942.152.16.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.16.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664732",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 163 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.163.a/1942.152.163.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.163.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664749",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 171 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.171.b/1942.152.171.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.171.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664753",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 173 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.173.b/1942.152.173.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.173.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664755",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 174 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.174.b/1942.152.174.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.174.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664758",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 176 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.176.a/1942.152.176.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.176.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664760",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 177 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.177.a/1942.152.177.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.177.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664765",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 179 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.179.b/1942.152.179.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.179.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663190",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 18 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.18.b/1942.152.18.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.18.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664771",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 182 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.182.b/1942.152.182.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.182.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664772",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 183 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.183.a/1942.152.183.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.183.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664774",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 184 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.184.a/1942.152.184.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.184.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664783",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 188 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.188.b/1942.152.188.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.188.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664796",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 194 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.194.a/1942.152.194.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.194.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664798",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 195 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.195.a/1942.152.195.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.195.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664803",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 197 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.197.b/1942.152.197.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.197.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664806",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 199 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.199.a/1942.152.199.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.199.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663156",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 2 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.2.b/1942.152.2.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.2.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664816",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 204 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.204.b/1942.152.204.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.204.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663202",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 21 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.21.b/1942.152.21.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.21.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664835",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 211 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.211.b/1942.152.211.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.211.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664890",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 213 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.213.a/1942.152.213.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.213.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664898",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 215 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.215.a/1942.152.215.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.215.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664917",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 223 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.223.b/1942.152.223.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.223.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664923",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 226 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.226.b/1942.152.226.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.226.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664929",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 229 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.229.b/1942.152.229.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.229.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663206",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 23 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.23.b/1942.152.23.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.23.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678451",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 233 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.233.b/1942.152.233.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.233.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663208",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 24 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.24.b/1942.152.24.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.24.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678471",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 242 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.242.b/1942.152.242.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.242.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678487",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 249 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.249.b/1942.152.249.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.249.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678489",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 250 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.250.b/1942.152.250.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.250.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678496",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 254 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.254.a/1942.152.254.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.254.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678503",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 256 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.256.b/1942.152.256.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.256.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678504",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 257 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.257.a/1942.152.257.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.257.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678505",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 257 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.257.b/1942.152.257.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.257.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678509",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 259 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.259.b/1942.152.259.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.259.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678511",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 260 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.260.b/1942.152.260.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.260.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678512",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 261 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.261.a/1942.152.261.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.261.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678524",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 267 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.267.a/1942.152.267.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.267.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678528",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 269 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.269.a/1942.152.269.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.269.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678547",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 277 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.277.b/1942.152.277.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.277.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678553",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 280 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.280.b/1942.152.280.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.280.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678556",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 282 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.282.a/1942.152.282.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.282.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678564",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 286 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.286.a/1942.152.286.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.286.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678567",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 287 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.287.b/1942.152.287.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.287.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678568",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 288 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.288.a/1942.152.288.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.288.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678572",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 290 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.290.a/1942.152.290.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.290.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678575",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 291 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.291.b/1942.152.291.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.291.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678592",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 300 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.300.a/1942.152.300.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.300.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678689",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 302 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.302.b/1942.152.302.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.302.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678690",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 303 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.303.a/1942.152.303.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.303.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678695",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 305 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.305.a/1942.152.305.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.305.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678720",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 316 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.316.b/1942.152.316.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.316.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678723",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 318 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.318.a/1942.152.318.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.318.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678742",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 328 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.328.a/1942.152.328.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.328.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678743",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 328 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.328.b/1942.152.328.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.328.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678750",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 331 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.331.b/1942.152.331.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.331.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678755",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 333 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.333.b/1942.152.333.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.333.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663234",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 34 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.34.b/1942.152.34.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.34.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678788",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 348 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.348.b/1942.152.348.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.348.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678804",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 353 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.353.b/1942.152.353.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.353.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678824",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 357 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.357.a/1942.152.357.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.357.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678832",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 361 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.361.a/1942.152.361.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.361.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678848",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 369 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.369.a/1942.152.369.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.369.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678857",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 373 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.373.b/1942.152.373.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.373.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678868",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 379 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.379.a/1942.152.379.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.379.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678870",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 380 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.380.a/1942.152.380.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.380.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678888",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 389 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.389.a/1942.152.389.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.389.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678915",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 397 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.397.b/1942.152.397.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.397.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663161",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 4 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.4.b/1942.152.4.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.4.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678920",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 400 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.400.a/1942.152.400.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.400.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678923",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 401 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.401.b/1942.152.401.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.401.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678931",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 405 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.405.b/1942.152.405.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.405.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678957",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 418 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.418.b/1942.152.418.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.418.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-678970",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 425 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.425.a/1942.152.425.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.425.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664415",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 51 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.51.b/1942.152.51.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.51.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664467",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 57 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.57.b/1942.152.57.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.57.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664472",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 58 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.58.b/1942.152.58.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.58.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664498",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 64 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.64.b/1942.152.64.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.64.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-663166",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 7 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.7.b/1942.152.7.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.7.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664521",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 72 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.72.a/1942.152.72.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.72.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664522",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 72 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.72.b/1942.152.72.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.72.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664524",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 73 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.73.b/1942.152.73.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.73.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664533",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 77 (verso), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.77.b/1942.152.77.b_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.77.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-664580",
+      "museum": "클리블랜드 미술관",
+      "title": "Text, folio 98 (recto), from a Gospel Book with Commentaries",
+      "artist": "",
+      "date": "c. 1000–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.152.98.a/1942.152.98.a_web.jpg",
+      "url": "https://clevelandart.org/art/1942.152.98.a",
       "type": "작품"
     }
   ]
