@@ -52,5 +52,44 @@ class ImageTests(unittest.TestCase):
             finally:
                 glob['OUT'] = original
 
+class MetTests(unittest.TestCase):
+    def run_met(self, search, snapshot, objects):
+        met = ns['met']
+        glob = met.__globals__
+        saved = {k: glob[k] for k in ('get', 'OUT', 'MET_IDS', 'MET_QUERIES', 'time')}
+        class NoSleep:
+            @staticmethod
+            def sleep(_): pass
+        def fake_get(url, retries=1):
+            if 'search' in url:
+                return json.dumps({'objectIDs': search})
+            return json.dumps(objects[int(url.rsplit('/', 1)[1])])
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                glob.update(get=fake_get, OUT=Path(tmp), MET_IDS=[], MET_QUERIES=[{'q': 'x'}], time=NoSleep)
+                if snapshot is not None:
+                    (Path(tmp) / 'met.json').write_text(json.dumps({'items': [{'id': 'met-' + str(i)} for i in snapshot]}))
+                return met()
+            finally:
+                glob.update(saved)
+
+    def test_nothing_new_is_not_a_failure(self):
+        closed = {2: {'isPublicDomain': False, 'primaryImageSmall': 'x', 'objectURL': 'u'}}
+        with self.assertRaises(ns['NoNewItems']):
+            self.run_met([1, 2], [1], closed)
+
+    def test_empty_search_is_a_failure(self):
+        with self.assertRaises(ValueError):
+            self.run_met([], [1], {})
+
+    def test_new_public_domain_record_is_returned(self):
+        open_ = {2: {'isPublicDomain': True, 'primaryImageSmall': 'img', 'objectURL': 'u', 'title': 't'}}
+        items = self.run_met([1, 2], [1], open_)
+        self.assertEqual([x['id'] for x in items], ['met-2'])
+
+    def test_no_snapshot_and_nothing_eligible_stays_empty(self):
+        closed = {1: {'isPublicDomain': False}}
+        self.assertEqual(self.run_met([1], None, closed), [])
+
 if __name__ == '__main__':
     unittest.main()

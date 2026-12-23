@@ -38,6 +38,8 @@ def output(name, items):
         items = list(merged.values())
     target.write_text(json.dumps({'updatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'items':items}, ensure_ascii=False, indent=2)+'\n')
     print(f'{name}: {len(items)}')
+class NoNewItems(Exception):
+    """Collected successfully but every eligible record is already in the snapshot."""
 def old_count(name):
     path = OUT / (name + '.json')
     return len(json.loads(path.read_text()).get('items', [])) if path.exists() else 0
@@ -173,7 +175,10 @@ def met_ids(params, limit):
     return ids[:limit]
 def met():
     items = []
-    ids = list(dict.fromkeys(MET_IDS + [i for q in MET_QUERIES for i in met_ids(q, 200)]))
+    found = [i for q in MET_QUERIES for i in met_ids(q, 200)]
+    if not found:
+        raise ValueError('MET search returned no objects')
+    ids = list(dict.fromkeys(MET_IDS + found))
     done = {x['id'] for x in json.loads((OUT / 'met.json').read_text()).get('items', [])} if (OUT / 'met.json').exists() else set()
     for id in ids:
         if 'met-' + str(id) in done: continue
@@ -184,6 +189,9 @@ def met():
                 items.append({'id': 'met-' + str(id), 'museum': '메트로폴리탄 미술관', 'title': obj['title'], 'artist': obj.get('artistDisplayName', ''), 'date': obj.get('objectDate', ''), 'image': obj['primaryImageSmall'], 'url': obj['objectURL'], 'type': kind})
         except Exception as e: print('Met', id, str(e)[:100])
         time.sleep(0.3)
+    if not items and done:
+        # Only new records are fetched, so an empty batch with a snapshot means nothing new.
+        raise NoNewItems(f'새 항목 없음, 기존 {len(done)}개 유지')
     return items
 def aic():
     items = []
@@ -232,6 +240,7 @@ if __name__ == '__main__':
     for name, fn in sources.items():
         if len(sys.argv)>1 and name not in sys.argv[1:]: continue
         try: output(name,fn())
+        except NoNewItems as e: print(f'{name}: {e}')
         except Exception as e: print(f'::warning::{name} 수집 실패: 기존 스냅샷 유지 ({str(e)[:180]})')
 
     if len(sys.argv) == 1 or 'nmk-collection' in sys.argv[1:] or 'nmk-images' in sys.argv[1:]:
