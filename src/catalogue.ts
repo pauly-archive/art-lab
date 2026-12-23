@@ -61,3 +61,11 @@ export function filterCatalogue(items: MuseumItem[], museum: string, kind: strin
     && (x.title+' '+x.artist+' '+x.museum+' '+x.date).toLowerCase().includes(text))
     .sort((a,b) => Number(!!artworkImage(b)) - Number(!!artworkImage(a)));
 }
+
+/** 박물관 둘러보기 내 목록의 상세 주소 */
+export const museumPath = (id: string) => '/museum/' + encodeURIComponent(id);
+
+/** 감상을 적은 내 목록 항목만, 담은 순서의 최근 것부터 */
+export function museumNotes(saved: Saved[]): Saved[] {
+  return saved.filter(r => r.note.trim()).reverse();
+}

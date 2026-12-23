@@ -8,6 +8,7 @@ import { startAutoSync } from './sync';
 import { isArrayOf, isNum, isObj, isStr, newId, useStored } from './store';
 import { Field, KV, Note, PageHeader, Planned, Section, Segmented, TextLink } from './ui';
 import { artworkPage, buildQuestion, seeded, detail, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
+import { isSaved, museumNotes, museumPath, type Saved } from './catalogue';
 
 const NAV = [
   { to: '/', label: '박물관 둘러보기' },
@@ -275,12 +276,18 @@ function Detail({
   );
 }
 
+function useMuseumList() {
+  return useStored<Saved[]>('public-museum-records', [], isArrayOf(isSaved));
+}
+
 function Favorites({ favs, remove }: { favs: Fav[]; remove: (id: number) => void }) {
+  const [museum, setMuseum] = useMuseumList();
   return (
     <>
-      <PageHeader title="즐겨찾기" desc="즐겨찾기한 작품입니다. 미술관 서버가 멈춰도 목록은 이 브라우저에 남아 있습니다." />
+      <PageHeader title="즐겨찾기" desc="시카고 작품 검색에서 즐겨찾기한 작품과 박물관 둘러보기에서 내 목록에 담은 자료입니다. 미술관 서버가 멈춰도 목록은 이 브라우저에 남아 있습니다." />
+      <Section title={`시카고 작품 검색 ${favs.length}개`}>
       {favs.length === 0 ? (
-        <p className="muted text-sm">아직 즐겨찾기한 작품이 없습니다. 둘러보기에서 즐겨찾기를 눌러 주세요.</p>
+        <p className="muted text-sm">아직 즐겨찾기한 작품이 없습니다. 시카고 작품 검색에서 즐겨찾기를 눌러 주세요.</p>
       ) : (
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
           {favs.map((f) => (
@@ -305,17 +312,43 @@ function Favorites({ favs, remove }: { favs: Fav[]; remove: (id: number) => void
           ))}
         </ul>
       )}
+      </Section>
+      <Section title={`박물관 둘러보기 내 목록 ${museum.length}개`}>
+        {museum.length === 0 ? (
+          <p className="muted text-sm">아직 담은 자료가 없습니다. 박물관 둘러보기에서 내 목록에 추가를 눌러 주세요.</p>
+        ) : (
+          <ul className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+            {[...museum].reverse().map((r) => (
+              <li key={r.id} className="flex items-start gap-3 py-2.5 text-sm">
+                <div className="min-w-0 flex-1">
+                  <Link to={museumPath(r.id)} className="font-medium hover:underline">
+                    {r.title}
+                  </Link>
+                  <p className="faint text-xs">{[r.item.museum, r.item.type, r.item.artist, r.item.date].filter(Boolean).join(' / ')}</p>
+                  <p className="muted mt-1 line-clamp-2 text-xs">{r.note.trim() ? r.note : '감상 기록 없음'}</p>
+                </div>
+                <button type="button" className="btn btn-sm" onClick={() => setMuseum((l) => l.filter((x) => x.id !== r.id))}>
+                  빼기
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Section>
     </>
   );
 }
 
 function JournalPage({ entries, remove }: { entries: Entry[]; remove: (id: string) => void }) {
   const sorted = [...entries].sort((a, b) => b.date.localeCompare(a.date));
+  const [museum] = useMuseumList();
+  const notes = museumNotes(museum);
   return (
     <>
       <PageHeader title="감상 기록" desc="작품 화면에서 남긴 감상을 모았습니다." />
+      <Section title={`시카고 작품 검색 ${sorted.length}개`}>
       {sorted.length === 0 ? (
-        <p className="muted text-sm">아직 기록이 없습니다. 작품 화면 아래에서 감상을 남겨 주세요.</p>
+        <p className="muted text-sm">아직 기록이 없습니다. 시카고 작품 화면 아래에서 감상을 남겨 주세요.</p>
       ) : (
         <ul className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
           {sorted.map((e) => (
@@ -333,6 +366,23 @@ function JournalPage({ entries, remove }: { entries: Entry[]; remove: (id: strin
           ))}
         </ul>
       )}
+      </Section>
+      <Section title={`박물관 둘러보기 ${notes.length}개`}>
+        {notes.length === 0 ? (
+          <p className="muted text-sm">아직 기록이 없습니다. 박물관 둘러보기에서 자료를 내 목록에 담으면 상세 화면에서 감상을 적을 수 있습니다.</p>
+        ) : (
+          <ul className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
+            {notes.map((r) => (
+              <li key={r.id} className="py-2 text-sm">
+                <p className="faint text-xs">
+                  {r.item.museum} <Link to={museumPath(r.id)} className="link">{r.title}</Link>
+                </p>
+                <p className="leading-6 whitespace-pre-wrap">{r.note}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Section>
     </>
   );
 }
@@ -426,6 +476,7 @@ function About() {
         <ul className="list-disc space-y-1 pl-5 text-sm">
           <li>공개 도메인 작품 검색과 작품 정보 보기</li>
           <li>즐겨찾기와 감상 기록을 저장합니다. 로그인하면 계정에 동기화합니다.</li>
+          <li>박물관 둘러보기에서 담은 내 목록과 감상도 즐겨찾기와 감상 기록 화면에서 함께 봅니다</li>
           <li>작품을 보고 작가 맞히기</li>
           <li>기록 파일로 내보내기와 불러오기</li>
           <li>구글 로그인과 자동 동기화, 회원 탈퇴. 로그인하지 않아도 모든 기능이 동작합니다</li>

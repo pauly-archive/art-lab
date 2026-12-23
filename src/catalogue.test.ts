@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { artworkImage, currentSavedItems, filterCatalogue, isItem, type MuseumItem } from './catalogue';
+import { artworkImage, currentSavedItems, filterCatalogue, isItem, museumNotes, museumPath, type MuseumItem } from './catalogue';
 
 const nmk: MuseumItem = {id:'nmk-329',museum:'국립중앙박물관',title:'흑갈유 병',artist:'',date:'',image:'https://www.museum.go.kr/relic_image/P/700/123.jpg',imageLarge:'https://www.museum.go.kr/relic_image/P/123.jpg',url:'https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=329',type:'소장품',imageLicense:'KOGL-1'};
 const aic: MuseumItem = {id:'aic-1',museum:'시카고 미술관',title:'Painting',artist:'Artist',date:'1900',image:'https://www.artic.edu/iiif/2/abc-123/full/400,/0/default.jpg',url:'https://www.artic.edu/artworks/1',type:'작품'};
@@ -40,5 +40,17 @@ describe('museum gallery',()=>{
     expect(currentSavedItems([nmk],saved)).toEqual([nmk]);
     expect(currentSavedItems([],[{...saved[0]!,item:nmk}])[0]?.image).toBe('');
     expect(saved[0]?.note).toBe('기존 감상');
+  });
+});
+
+describe('my museum list',()=>{
+  it('keeps only records with a note, newest first',()=>{
+    const a={id:'a',title:'A',note:'좋았다',item:nmk}, b={id:'b',title:'B',note:'  ',item:aic}, c={id:'c',title:'C',note:'다시 보기',item:aic};
+    expect(museumNotes([a,b,c]).map(r=>r.id)).toEqual(['c','a']);
+    expect(museumNotes([])).toEqual([]);
+  });
+  it('encodes the detail path',()=>{
+    expect(museumPath('nmk-329')).toBe('/museum/nmk-329');
+    expect(museumPath('met 1/2')).toBe('/museum/met%201%2F2');
   });
 });
