@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/art-lab/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="공개 소장품 자료로 미술 작품과 사조를 보고 감상을 기록하는 개인 미술 학습 실험실" />
+    <title>Art Lab</title>
+    <script>
+      // 첫 화면이 그려지기 전에 테마를 적용해 깜빡임을 막는다.
+      try {
+        var t = localStorage.getItem('art-lab:theme') || 'system';
+        if (t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/art-lab/assets/index-DcYF3wLT.js"></script>
+    <link rel="stylesheet" crossorigin href="/art-lab/assets/index-JKDi4XUB.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
