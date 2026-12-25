@@ -1,5 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { APP, PREFIX, recordPrefix, save, selectOwner, exportAll, importAll } from './store';
+import { APP, PREFIX, recordPrefix, save, selectOwner } from './store';
+import { exportBackup, importBackup, readBackup } from './backup';
+import { backupText } from './common';
 import { connect, disconnect, getCloud, planSync, readClaims, reloadAccount, snapshot, startAutoSync, syncNow, withdraw, writeRemote } from './sync';
 
 const b64 = (o: unknown) => btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
@@ -85,9 +87,14 @@ describe('계정별 동기화', () => {
     expect(s.get('a')).toBeUndefined(); expect(localStorage.getItem(prefix + 'list')).toBeNull(); expect(snapshot()).toEqual({ guest: [1] });
   });
   it('내보내기는 현재 계정의 기록과 올바른 앱 ID만 담습니다', () => {
-    selectOwner('a'); save('list', [1]); selectOwner('b'); save('list', [2]);
-    const text = exportAll(); expect(JSON.parse(text)).toMatchObject({ app: APP, data: { list: [2] } });
-    expect(importAll(text)).toBe(1); expect(localStorage.getItem(PREFIX + 'account:a:list')).toBe('[1]');
+    const fav = (id: number) => ({ id, title: 't', artist: 'a', date: '', image_id: '' });
+    selectOwner('a'); save('favorites', [fav(1)]); selectOwner('b'); save('favorites', [fav(2)]);
+    const file = exportBackup();
+    expect(file).toMatchObject({ format: 'pauly-archive-backup', version: 1, app: APP, kind: 'export', data: { favorites: [fav(2)] } });
+    const read = readBackup(backupText(file));
+    expect(read.ok).toBe(true);
+    if (read.ok) importBackup(read.data);
+    expect(localStorage.getItem(PREFIX + 'account:a:favorites')).toBe(JSON.stringify([fav(1)]));
     expect(planSync({ list: [3] }, { version: 5, data: { list: [4] } }, 3).action).toBe('conflict');
   });
 

@@ -1,8 +1,7 @@
 /**
  * 브라우저 LocalStorage 저장 도구
  *
- * 사용자의 기록은 이 브라우저에만 저장합니다. 서버로 보내지 않습니다.
- * 공통 백엔드(pauly-api)가 준비되면 같은 자료 모양으로 동기화할 수 있게 키마다 버전을 둡니다.
+ * 사용자의 기록은 먼저 이 브라우저에 저장합니다. 로그인했을 때만 sync.ts 가 같은 기록을 공통 백엔드 pauly-api 와 맞춥니다.
  */
 import { useEffect, useState, type SetStateAction } from 'react';
 
@@ -27,7 +26,10 @@ export function owner(): string | null {
   } catch { return null; }
 }
 export const recordPrefix = (id: string | null = owner()) => id ? PREFIX + 'account:' + encodeURIComponent(id) + ':' : PREFIX;
-const reserved = (key: string) => key.includes(':') || ['theme', 'cloud', 'sync-meta', 'conflict-backup', '__proto__', 'constructor', 'prototype'].includes(key);
+// 이 브라우저 전용 값과 객체 원형을 건드리는 이름은 기록으로 읽거나 쓰지 않습니다. 동기화와 백업 파일에도 넣지 않습니다.
+const RESERVED = ['theme', 'cloud', 'sync-meta', 'conflict-backup', 'active-owner', '__proto__', 'constructor', 'prototype'];
+const reserved = (key: string) => key === '' || key.includes(':') || RESERVED.includes(key);
+export const isReserved = reserved;
 export function selectOwner(id: string | null) {
   sessionStorage.removeItem(OWNER_KEY);
   if (id) localStorage.setItem(OWNER_KEY, id);
@@ -59,6 +61,10 @@ export function save<T>(key: string, value: T) {
   const k = recordPrefix() + key;
   if (localStorage.getItem(k) === next) return;
   localStorage.setItem(k, next);
+  window.dispatchEvent(new CustomEvent(CHANGED, { detail: key }));
+}
+/** 저장 도구를 거치지 않고 기록을 바꾼 뒤(가져오기 등) 자동 동기화에 알립니다 */
+export function markChanged(key: string) {
   window.dispatchEvent(new CustomEvent(CHANGED, { detail: key }));
 }
 export function onLocalChange(fn: (key: string) => void): () => void {
@@ -109,17 +115,7 @@ export function useStored<T>(key: string, fallback: T, isValid: (x: unknown) => 
   return [entry.scope === recordPrefix() ? entry.value : load(key, fallback, isValid), setValue] as const;
 }
 export const newId = () => crypto.randomUUID();
-export function exportAll(): string {
-  return JSON.stringify({ app: APP, exportedAt: new Date().toISOString(), data: records() }, null, 2);
-}
-export function importAll(text: string): number {
-  const parsed = JSON.parse(text) as { app?: string; data?: Record<string, unknown> };
-  if (parsed.app !== APP || !isObj(parsed.data)) throw new Error('다른 앱의 파일입니다.');
-  const valid = Object.entries(parsed.data).filter(([k]) => !reserved(k));
-  replaceLocal({ ...records(), ...Object.fromEntries(valid) });
-  window.dispatchEvent(new CustomEvent(CHANGED, { detail: 'import' }));
-  return valid.length;
-}
+// 기록 파일 내보내기와 가져오기는 backup.ts 에 있습니다.
 
 export const isArrayOf =
   <T,>(item: (x: unknown) => x is T) =>

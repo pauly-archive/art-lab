@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { NavLink } from 'react-router-dom';
 import { cn } from './ui';
-import { exportAll, importAll } from './store';
+import { BackupControls } from './BackupControls';
 
 export interface NavItem {
   to: string;
@@ -19,29 +19,10 @@ function applyTheme(t: Theme) {
 export function Layout({ title, nav, children, footer, actions }: { title: string; nav: NavItem[]; children: ReactNode; footer?: ReactNode; actions?: ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => (localStorage.getItem(THEME_KEY) as Theme) || 'system');
   const [open, setOpen] = useState(false);
-  const [msg, setMsg] = useState('');
   useEffect(() => {
     localStorage.setItem(THEME_KEY, theme);
     applyTheme(theme);
   }, [theme]);
-
-  const download = () => {
-    const blob = new Blob([exportAll()], { type: 'application/json' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = `art-lab-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(a.href);
-  };
-  const upload = async (file: File) => {
-    try {
-      const n = importAll(await file.text());
-      setMsg(`${n}개 항목을 불러왔습니다. 화면을 새로 고칩니다.`);
-      setTimeout(() => location.reload(), 800);
-    } catch {
-      setMsg('이 앱에서 내보낸 파일이 아니라서 불러오지 못했습니다.');
-    }
-  };
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -83,16 +64,7 @@ export function Layout({ title, nav, children, footer, actions }: { title: strin
         <div className="container-ml space-y-2 py-4 text-xs text-[var(--fg-faint)]">
           {footer}
           <p>기록은 이 브라우저에 저장됩니다. 로그인하면 서버와 자동으로 맞추고, 로그인하지 않아도 파일로 내보내 백업할 수 있습니다.</p>
-          <div className="flex flex-wrap items-center gap-2">
-            <button type="button" className="btn btn-sm" onClick={download}>
-              기록 내보내기
-            </button>
-            <label className="btn btn-sm cursor-pointer">
-              기록 불러오기
-              <input type="file" accept="application/json" className="hidden" onChange={(e) => e.target.files?.[0] && void upload(e.target.files[0])} />
-            </label>
-            {msg ? <span>{msg}</span> : null}
-          </div>
+          <BackupControls />
           <p>
             개인 학습용 비영리 프로젝트입니다. <a className="link" href="https://github.com/pauly-archive/art-lab">소스 코드</a>
           </p>

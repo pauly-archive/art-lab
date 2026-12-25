@@ -44,7 +44,11 @@ flowchart LR
 | `src/aic.ts` | 시카고 미술관 API 주소와 요청과 퀴즈 문제 만들기 |
 | `src/commons.ts` | 위키미디어 공용 대체 이미지 목록 불러오기와 검사 |
 | `src/AicArtworkImage.tsx` | 시카고 작품 이미지와 대체 이미지 고르기 |
-| `src/store.ts` | 브라우저 저장과 계정별 공간과 내보내기와 불러오기 |
+| `src/store.ts` | 브라우저 저장과 계정별 공간과 예약 키 |
+| `src/common.ts` | pauly-archive 앱 공통 백업 형식과 저장 공간 계산과 최근 문제 기록. 공통 기준본을 옮긴 파일입니다 |
+| `src/records.ts` | 동기화하고 백업하는 기록 키와 모양 검사 |
+| `src/backup.ts` | 기록 내보내기와 가져오기와 충돌 사본 |
+| `src/BackupControls.tsx` | 기록 내보내기와 가져오기와 충돌 사본 내려받기 버튼 |
 | `src/sync.ts` | Google 로그인과 pauly-api 동기화와 충돌 처리와 탈퇴 |
 | `src/LoginPage.tsx` | 로그인과 동기화 상태와 충돌 선택과 탈퇴 화면 |
 | `src/policy.ts` | 이메일 가입 입력 규칙. 서버 연결 전이라 안내에만 씁니다 |
@@ -72,12 +76,14 @@ flowchart LR
 | `art-lab:theme` | 테마 | 올리지 않음 |
 | `art-lab:cloud` | 로그인 연결 정보 | 올리지 않음 |
 | `art-lab:sync-meta` | 마지막으로 맞춘 버전과 지문 | 올리지 않음 |
-| `art-lab:conflict-backup` | 충돌 때 고르지 않은 쪽 기록 | 올리지 않음 |
+| `art-lab:conflict-backup` | 충돌이나 가져오기 때 남긴 기록 사본. 공통 백업 형식이고 저장 공간마다 한 칸 | 올리지 않음 |
 | `art-lab:active-owner` | 지금 로그인한 내부 사용자 ID | 올리지 않음 |
 
 - 로그인하면 기록 키 앞에 `art-lab:account:<내부 ID>:` 가 붙어 계정마다 따로 저장합니다
 - 내 목록 항목은 담을 때의 자료 정보를 함께 저장합니다. 공개 자료를 받지 못해도 제목과 감상은 보이지만 이미지 허용은 다시 확인하기 전까지 쓰지 않습니다
 - 저장한 값은 읽을 때마다 모양을 검사하고 틀린 값은 버리고 기본값을 씁니다
+- 예약 키(`theme`, `cloud`, `sync-meta`, `conflict-backup`, `active-owner` 와 콜론이 든 키)는 기록으로 읽거나 쓰지 않아 동기화와 백업 파일에 섞이지 않습니다
+- 화면이 `useStored` 로 쓰는 계정 기록 키는 `src/records.ts` 의 목록에 있어야 하고 빠지면 `src/backup.test.ts` 가 잡습니다
 
 ## 경로
 

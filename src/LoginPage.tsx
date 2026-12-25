@@ -2,7 +2,8 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { NavLink } from 'react-router-dom';
 import { Note, PageHeader, Section, Segmented } from './ui';
 import { checkEmail, checkPassword, PASSWORD_MIN } from './policy';
-import { API_BASE, connect, disconnect, renderGoogleButton, syncNow, useCloud, withdraw, guestRecords, importGuest, resolveConflict, conflictBackup } from './sync';
+import { API_BASE, connect, disconnect, renderGoogleButton, syncNow, useCloud, withdraw, guestRecords, importGuest, resolveConflict } from './sync';
+import { conflictBackupFile, downloadBackup } from './backup';
 
 /** Music Lab 의 로그인 화면과 같은 구성: 구글 계정, 이메일 계정, 회원 탈퇴 */
 export function LoginPage() {
@@ -74,14 +75,11 @@ function GoogleBox() {
           <button type="button" className="btn btn-sm mt-1" disabled={status === 'syncing' || status === 'reconnect'} onClick={() => { if (window.confirm('이 브라우저의 비로그인 기록을 현재 계정으로 복사할까요?')) void importGuest(); }}>비로그인 기록 가져오기</button>
         </div>
       ) : null}
-      {enabled && conflictBackup() ? (
+      {enabled && conflictBackupFile() ? (
         <button type="button" className="btn btn-sm mt-2" onClick={() => {
-          const data = conflictBackup();
-          if (!data) return;
-          const url = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
-          const a = document.createElement('a');
-          a.href = url; a.download = 'sync-backup.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
-        }}>충돌 백업 내보내기</button>
+          const file = conflictBackupFile();
+          if (file) downloadBackup(file);
+        }}>충돌 사본 내려받기</button>
       ) : null}
       {enabled && status === 'reconnect' ? (
         <div className="mt-4">

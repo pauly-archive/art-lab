@@ -5,7 +5,8 @@ import { LoginPage, ReconnectLink } from './LoginPage';
 import { PublicCatalogue } from './PublicCatalogue';
 import { AicArtworkImage } from './AicArtworkImage';
 import { startAutoSync } from './sync';
-import { isArrayOf, isNum, isObj, isStr, newId, useStored } from './store';
+import { isArrayOf, newId, useStored } from './store';
+import { isEntryList, isFavList, isScore, type Entry, type Fav } from './records';
 import { Field, KV, Note, PageHeader, Planned, Section, Segmented, TextLink } from './ui';
 import { artworkPage, buildQuestion, seeded, detail, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
 import { isSaved, museumNotes, museumPath, type Saved } from './catalogue';
@@ -20,22 +21,6 @@ const NAV = [
   { to: '/about', label: '안내와 출처' },
 ];
 
-interface Fav {
-  id: number;
-  title: string;
-  artist: string;
-  date: string;
-  image_id: string;
-}
-interface Entry {
-  id: string;
-  artId: number;
-  artTitle: string;
-  date: string;
-  text: string;
-}
-const isFav = (x: unknown): x is Fav => isObj(x) && isNum(x.id) && isStr(x.title) && isStr(x.artist) && isStr(x.date) && isStr(x.image_id);
-const isEntry = (x: unknown): x is Entry => isObj(x) && isStr(x.id) && isNum(x.artId) && isStr(x.artTitle) && isStr(x.date) && isStr(x.text);
 const today = () => new Date().toISOString().slice(0, 10);
 
 const SOURCE = (
@@ -47,8 +32,8 @@ const SOURCE = (
 
 export function App() {
   useEffect(() => startAutoSync(), []);
-  const [favs, setFavs] = useStored<Fav[]>('favorites', [], isArrayOf(isFav));
-  const [entries, setEntries] = useStored<Entry[]>('journal', [], isArrayOf(isEntry));
+  const [favs, setFavs] = useStored<Fav[]>('favorites', [], isFavList);
+  const [entries, setEntries] = useStored<Entry[]>('journal', [], isEntryList);
   const toggleFav = (a: ArtSummary) =>
     setFavs((list) =>
       list.some((f) => f.id === a.id)
@@ -398,7 +383,7 @@ function Quiz() {
   const [theme, setTheme] = useState(THEMES[0].value);
   const [round, setRound] = useState(0);
   const [pickedState, setPickedState] = useState<{ key: string; value: string } | null>(null);
-  const [score, setScore] = useStored('quiz-score', { right: 0, total: 0 }, (x): x is { right: number; total: number } => isObj(x) && isNum(x.right) && isNum(x.total));
+  const [score, setScore] = useStored('quiz-score', { right: 0, total: 0 }, isScore);
   // 같은 주제는 1~5쪽 중 하나를 골라 한 번만 받아 두고 문제를 여러 번 만듭니다
   const [page] = useState(() => 1 + Math.floor(Math.random() * 5));
   const pool = useLoad<ArtSummary[]>(`${theme}|${page}`, (s) => quizPool(theme, page, s));
