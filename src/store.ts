@@ -27,7 +27,7 @@ export function owner(): string | null {
 }
 export const recordPrefix = (id: string | null = owner()) => id ? PREFIX + 'account:' + encodeURIComponent(id) + ':' : PREFIX;
 // 이 브라우저 전용 값과 객체 원형을 건드리는 이름은 기록으로 읽거나 쓰지 않습니다. 동기화와 백업 파일에도 넣지 않습니다.
-const RESERVED = ['theme', 'cloud', 'sync-meta', 'conflict-backup', 'active-owner', '__proto__', 'constructor', 'prototype'];
+const RESERVED = ['theme', 'cloud', 'sync-meta', 'conflict-backup', 'active-owner', 'status-log', '__proto__', 'constructor', 'prototype'];
 const reserved = (key: string) => key === '' || key.includes(':') || RESERVED.includes(key);
 export const isReserved = reserved;
 export function selectOwner(id: string | null) {

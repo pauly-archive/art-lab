@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { conflictBackupFile, downloadBackup, exportBackup, importBackup, readBackup } from './backup';
 import { describeRecords } from './records';
+import { isQuotaError, statusLog } from './status';
 
 /** 기록 내보내기, 가져오기, 충돌 사본 내려받기 버튼. 바닥글과 저장 상태 화면에서 같이 씁니다 */
 export function BackupControls() {
@@ -13,6 +14,7 @@ export function BackupControls() {
     const result = readBackup(await file.text());
     if (!result.ok) {
       setMsg(`가져오지 못했습니다. ${result.error}`);
+      statusLog.add('import', `${file.name}: ${result.error}`);
       return;
     }
     const lines = [
@@ -29,8 +31,10 @@ export function BackupControls() {
     }
     try {
       importBackup(result.data);
-    } catch {
-      setMsg('브라우저 저장 공간이 부족해 가져오지 못했습니다. 지금 기록은 바뀌지 않았습니다.');
+    } catch (e) {
+      const message = isQuotaError(e) ? '브라우저 저장 공간이 부족해 가져오지 못했습니다. 지금 기록은 바뀌지 않았습니다.' : '가져오지 못했습니다. 지금 기록은 바뀌지 않았습니다.';
+      setMsg(message);
+      statusLog.add(isQuotaError(e) ? 'storage' : 'import', message);
       return;
     }
     setMsg(

@@ -17,6 +17,7 @@
 import { useSyncExternalStore } from 'react';
 import { APP, OWNER_KEY, onLocalChange, replaceLocal, owner, recordPrefix, records, selectOwner } from './store';
 import { conflictBackupKey, preserve } from './backup';
+import { isQuotaError, statusLog } from './status';
 
 export const API_BASE: string = (import.meta.env.VITE_API_BASE as string | undefined) || 'https://pauly-api.pauly1234.workers.dev';
 /** Music Lab 과 같은 공개 클라이언트 ID. 비밀값이 아닙니다 */
@@ -25,8 +26,8 @@ const GSI_SRC = 'https://accounts.google.com/gsi/client?hl=ko';
 const TOKEN_KEY = `${APP}:id-token`;
 const CLOUD_KEY = 'cloud';
 const RECORD_URL = `${API_BASE}/api/v1/projects/${APP}/records/data`;
-/** 올리지 않는 이 브라우저 전용 키 */
-export const LOCAL_ONLY = new Set(['theme', CLOUD_KEY, 'sync-meta']);
+/** 올리지 않는 이 브라우저 전용 키. status-log 는 앱 전체에 하나인 최근 문제 기록입니다 */
+export const LOCAL_ONLY = new Set(['theme', CLOUD_KEY, 'sync-meta', 'status-log']);
 
 export type Data = Record<string, unknown>;
 export type CloudStatus = 'off' | 'reconnect' | 'syncing' | 'synced' | 'error' | 'conflict' | 'pending';
@@ -217,8 +218,16 @@ export const getCloud = () => state;
 function validToken(): string | null {
   if (stateOwner !== owner()) return null;
   const t = loadToken();
-  if (!t && state.enabled && state.status !== 'reconnect') set({ status: 'reconnect' });
+  if (!t && state.enabled && state.status !== 'reconnect') {
+    set({ status: 'reconnect' });
+    statusLog.add('auth', '로그인 시간이 끝났습니다. 다시 연결해 주세요.');
+  }
   return t;
+}
+/** 지금 토큰의 만료 시각(초). 토큰이 없거나 다른 계정 것이면 null 입니다. 저장 상태 화면의 남은 시간에 씁니다 */
+export function tokenExp(): number | null {
+  const t = stateOwner === owner() ? loadToken() : null;
+  return t ? readClaims(t).exp : null;
 }
 
 let running: Promise<void> | null = null;
@@ -226,6 +235,10 @@ let pending = false;
 let generation = 0;
 let connecting = false;
 const CONFLICT = '두 기기의 기록이 다릅니다. 어느 쪽을 사용할지 로그인 화면에서 선택해 주세요. 기존 기록은 자동으로 덮어쓰지 않습니다.';
+function conflict() {
+  set({ status: 'conflict', error: CONFLICT });
+  statusLog.add('conflict', CONFLICT);
+}
 
 async function syncOnce(fetcher: typeof fetch, choice?: 'local' | 'server') {
   const token = validToken();
@@ -243,7 +256,7 @@ async function syncOnce(fetcher: typeof fetch, choice?: 'local' | 'server') {
       let plan = planSync(local, remote, state.lastRev, unchanged);
       if (choice === 'server') { preserve(local); plan = { action: 'download', data: remote?.data ?? {} }; }
       if (choice === 'local') { if (remote) preserve(remote.data); plan = { action: 'upload', data: local }; }
-      if (plan.action === 'conflict') { set({ status: 'conflict', error: CONFLICT }); return; }
+      if (plan.action === 'conflict') { conflict(); return; }
       const hash = await fingerprint(plan.data);
       if (!active()) return;
       if (!sameData(snapshot(), local)) { pending = true; return; }
@@ -253,20 +266,29 @@ async function syncOnce(fetcher: typeof fetch, choice?: 'local' | 'server') {
         version = await writeRemote(token, plan.data, remote?.version ?? null, fetcher);
         if (!active()) return;
         if (version === null) {
-          if (choice) { set({ status: 'conflict', error: CONFLICT }); return; }
+          if (choice) { conflict(); return; }
           continue;
         }
       }
       set({ lastRev: version, lastFingerprint: hash, lastSyncedAt: Date.now(), status: 'synced' });
       return;
     }
-    set({ status: 'conflict', error: CONFLICT });
+    conflict();
   } catch (e) {
     if (!active()) return;
     if (e instanceof AuthExpired) {
       saveToken(null);
       set({ status: 'reconnect', error: e.message });
-    } else set({ status: 'error', error: e instanceof Error ? e.message : '동기화하지 못했습니다.' });
+      statusLog.add('auth', e.message);
+    } else if (isQuotaError(e)) {
+      const message = '브라우저 저장 공간이 부족해 서버 기록을 받지 못했습니다. 이 브라우저의 기록은 그대로입니다.';
+      set({ status: 'error', error: message });
+      statusLog.add('storage', message);
+    } else {
+      const message = e instanceof Error ? e.message : '동기화하지 못했습니다.';
+      set({ status: 'error', error: message });
+      statusLog.add('sync', message);
+    }
   }
 }
 export function syncNow(fetcher: typeof fetch = fetch, choice?: 'local' | 'server'): Promise<void> {
@@ -318,7 +340,9 @@ export async function connect(credential: string, fetcher: typeof fetch = fetch)
     await syncNow(fetcher);
   } catch (e) {
     if (generation !== epoch) return;
-    set({ status: state.enabled ? 'reconnect' : 'off', error: e instanceof Error ? e.message : '계정을 확인하지 못했습니다.' });
+    const message = e instanceof Error ? e.message : '계정을 확인하지 못했습니다.';
+    set({ status: state.enabled ? 'reconnect' : 'off', error: message });
+    statusLog.add(e instanceof AuthExpired ? 'auth' : 'sync', message);
   } finally { if (generation === epoch) connecting = false; }
 }
 export function disconnect() {
@@ -384,7 +408,11 @@ export function startAutoSync(delayMs = 1000): () => void {
     if (document.visibilityState !== 'visible') return;
     trigger();
   };
-  const onStorageError = () => set({ status: 'error', error: '브라우저 저장 공간이 부족합니다. 기록을 내보내고 공간을 확인해 주세요.' });
+  const onStorageError = () => {
+    const message = '브라우저 저장 공간이 부족합니다. 기록을 내보내고 공간을 확인해 주세요.';
+    statusLog.add('storage', message);
+    set({ status: 'error', error: message });
+  };
   // 탭을 그대로 두어도 토큰이 만료되면 1분 안에 다시 연결 상태로 바꿉니다. 토큰을 새로 받지는 않습니다.
   const expiry = setInterval(() => { if (state.enabled) validToken(); }, 60_000);
   window.addEventListener('storage', onStorage);

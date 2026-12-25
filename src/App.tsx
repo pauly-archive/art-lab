@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, Route, Routes, useParams, useSearchParams } from 'react-router-dom';
 import { Layout } from './Layout';
 import { LoginPage, ReconnectLink } from './LoginPage';
+import { StoragePage } from './StoragePage';
 import { PublicCatalogue } from './PublicCatalogue';
 import { AicArtworkImage } from './AicArtworkImage';
 import { startAutoSync } from './sync';
@@ -53,6 +54,7 @@ export function App() {
         <Route path="/journal" element={<JournalPage entries={entries} remove={(id) => setEntries((l) => l.filter((e) => e.id !== id))} />} />
         <Route path="/quiz" element={<Quiz />} />
         <Route path="/login" element={<LoginPage />} />
+        <Route path="/storage" element={<StoragePage />} />
         <Route path="/sync" element={<Navigate to="/login" replace />} />
         <Route path="/about" element={<About />} />
         <Route path="*" element={<p className="muted">없는 화면입니다. <TextLink to="/">둘러보기로</TextLink></p>} />

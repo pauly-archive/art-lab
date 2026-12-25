@@ -9,7 +9,15 @@ import { conflictBackupFile, downloadBackup } from './backup';
 export function LoginPage() {
   return (
     <div className="max-w-xl">
-      <PageHeader title="로그인" desc="로그인하면 기록을 다른 기기에서도 이어서 볼 수 있습니다. 로그인하지 않아도 모든 기능을 쓸 수 있습니다." />
+      <PageHeader
+        title="로그인"
+        desc="로그인하면 기록을 다른 기기에서도 이어서 볼 수 있습니다. 로그인하지 않아도 모든 기능을 쓸 수 있습니다."
+        actions={
+          <NavLink to="/storage" className="btn">
+            저장 상태
+          </NavLink>
+        }
+      />
       <GoogleBox />
       <EmailBox />
       <WithdrawSection />

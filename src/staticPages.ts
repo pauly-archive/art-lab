@@ -32,6 +32,7 @@ export function routePages(): Record<string, string[]> {
     '/journal': ['journal'],
     '/quiz': ['quiz'],
     '/login': ['login'],
+    '/storage': ['storage'],
     '/sync': ['sync'],
     '/about': ['about'],
   };

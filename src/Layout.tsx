@@ -63,7 +63,13 @@ export function Layout({ title, nav, children, footer, actions }: { title: strin
       <footer className="border-t border-[var(--border)]">
         <div className="container-ml space-y-2 py-4 text-xs text-[var(--fg-faint)]">
           {footer}
-          <p>기록은 이 브라우저에 저장됩니다. 로그인하면 서버와 자동으로 맞추고, 로그인하지 않아도 파일로 내보내 백업할 수 있습니다.</p>
+          <p>
+            기록은 이 브라우저에 저장됩니다. 로그인하면 서버와 자동으로 맞추고, 로그인하지 않아도 파일로 내보내 백업할 수 있습니다.{' '}
+            <NavLink to="/storage" className="link">
+              저장 상태
+            </NavLink>
+            에서 저장 공간과 동기화와 최근 문제를 봅니다.
+          </p>
           <BackupControls />
           <p>
             개인 학습용 비영리 프로젝트입니다. <a className="link" href="https://github.com/pauly-archive/art-lab">소스 코드</a>

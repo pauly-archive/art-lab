@@ -49,6 +49,8 @@ flowchart LR
 | `src/records.ts` | 동기화하고 백업하는 기록 키와 모양 검사 |
 | `src/backup.ts` | 기록 내보내기와 가져오기와 충돌 사본 |
 | `src/BackupControls.tsx` | 기록 내보내기와 가져오기와 충돌 사본 내려받기 버튼 |
+| `src/status.ts` | 최근 문제 기록(`art-lab:status-log`) |
+| `src/StoragePage.tsx` | 저장 상태 화면 |
 | `src/sync.ts` | Google 로그인과 pauly-api 동기화와 충돌 처리와 탈퇴 |
 | `src/LoginPage.tsx` | 로그인과 동기화 상태와 충돌 선택과 탈퇴 화면 |
 | `src/policy.ts` | 이메일 가입 입력 규칙. 서버 연결 전이라 안내에만 씁니다 |
@@ -78,11 +80,12 @@ flowchart LR
 | `art-lab:sync-meta` | 마지막으로 맞춘 버전과 지문 | 올리지 않음 |
 | `art-lab:conflict-backup` | 충돌이나 가져오기 때 남긴 기록 사본. 공통 백업 형식이고 저장 공간마다 한 칸 | 올리지 않음 |
 | `art-lab:active-owner` | 지금 로그인한 내부 사용자 ID | 올리지 않음 |
+| `art-lab:status-log` | 최근 문제 20개. 계정 공간이 아니라 앱 전체에 하나 | 올리지 않음 |
 
 - 로그인하면 기록 키 앞에 `art-lab:account:<내부 ID>:` 가 붙어 계정마다 따로 저장합니다
 - 내 목록 항목은 담을 때의 자료 정보를 함께 저장합니다. 공개 자료를 받지 못해도 제목과 감상은 보이지만 이미지 허용은 다시 확인하기 전까지 쓰지 않습니다
 - 저장한 값은 읽을 때마다 모양을 검사하고 틀린 값은 버리고 기본값을 씁니다
-- 예약 키(`theme`, `cloud`, `sync-meta`, `conflict-backup`, `active-owner` 와 콜론이 든 키)는 기록으로 읽거나 쓰지 않아 동기화와 백업 파일에 섞이지 않습니다
+- 예약 키(`theme`, `cloud`, `sync-meta`, `conflict-backup`, `active-owner`, `status-log` 와 콜론이 든 키)는 기록으로 읽거나 쓰지 않아 동기화와 백업 파일에 섞이지 않습니다
 - 화면이 `useStored` 로 쓰는 계정 기록 키는 `src/records.ts` 의 목록에 있어야 하고 빠지면 `src/backup.test.ts` 가 잡습니다
 
 ## 경로
