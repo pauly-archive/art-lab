@@ -49,6 +49,7 @@ npm run check
 
 - pauly-api 저장소의 Monitor 워크플로가 6시간마다 이 사이트의 첫 HTML 과 화면 스크립트와 메트로폴리탄 자료 파일을 확인합니다
 - 실패하면 pauly-api 저장소에 monitor 라벨 이슈가 열립니다
+- 주간 링크 점검은 https://pauly-archive.github.io/art-lab/routes.json 을 읽습니다. 빌드가 `src/staticPages.ts` 의 주소 목록으로 만들고 첫 화면과 경로별 html 주소를 모두 담습니다. 새 경로를 더하면 `src/staticPages.ts` 만 고치면 목록에도 들어갑니다
 
 ## 문제가 생겼을 때
 

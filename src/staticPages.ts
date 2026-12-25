@@ -4,6 +4,7 @@
  * 시카고 미술관 API 에서 그때그때 찾는 작품과 브라우저에만 있는 기록의 주소는 미리 알 수 없어 지금처럼 404.html 이 받습니다.
  */
 import { isItem } from './catalogue';
+import { APP } from './store';
 import aic from '../public/data/aic.json';
 import cma from '../public/data/cma.json';
 import cmaExhibitions from '../public/data/cma-exhibitions.json';
@@ -46,4 +47,14 @@ export function staticPages(): string[] {
   const bad = pages.filter((p) => !SAFE.test(p));
   if (bad.length) throw new Error(`주소로 쓸 수 없는 이름이 있습니다: ${bad.join(', ')}`);
   return pages;
+}
+
+/**
+ * 빌드할 때 dist/routes.json 으로 씁니다. pauly-api 의 주간 링크 점검이 https://pauly-archive.github.io/art-lab/routes.json 을 읽습니다.
+ * 실제 서버에서 200 이어야 하는 주소만 넣습니다. 첫 화면은 "" 이고 나머지는 경로별 html 이 받는 주소입니다.
+ * GitHub Pages 는 /art-lab/aic 에 aic.html 을 주고 /art-lab/aic/ 는 404 이므로 끝에 빗금을 붙이지 않습니다.
+ * 생성 시각처럼 빌드마다 바뀌는 값은 넣지 않습니다.
+ */
+export function routesManifest(): { app: string; routes: string[] } {
+  return { app: APP, routes: ['', ...staticPages()] };
 }

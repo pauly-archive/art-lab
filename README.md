@@ -59,6 +59,7 @@
 - 테스트는 Vitest로 합니다
 - main 브랜치에 올리면 GitHub Actions가 검사하고 GitHub Pages에 배포합니다
 - 빌드할 때 화면 주소와 둘러보기 작품 상세 주소마다 같은 내용의 HTML 파일을 만들어 그 주소로 바로 들어와도 정상 응답을 받습니다
+- 빌드할 때 그 주소 목록을 `routes.json`(`{ "app": "art-lab", "routes": ["", "aic", ...] }`)으로 함께 배포해 pauly-api 의 주간 링크 점검이 읽습니다
 
 ## 주요 파일
 
