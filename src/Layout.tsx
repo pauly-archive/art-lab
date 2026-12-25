@@ -16,7 +16,7 @@ function applyTheme(t: Theme) {
   document.documentElement.classList.toggle('dark', dark);
 }
 
-export function Layout({ title, nav, children, footer }: { title: string; nav: NavItem[]; children: ReactNode; footer?: ReactNode }) {
+export function Layout({ title, nav, children, footer, actions }: { title: string; nav: NavItem[]; children: ReactNode; footer?: ReactNode; actions?: ReactNode }) {
   const [theme, setTheme] = useState<Theme>(() => (localStorage.getItem(THEME_KEY) as Theme) || 'system');
   const [open, setOpen] = useState(false);
   const [msg, setMsg] = useState('');
@@ -58,6 +58,7 @@ export function Layout({ title, nav, children, footer }: { title: string; nav: N
             ))}
           </nav>
           <span className="flex-1 md:hidden" />
+          {actions}
           <select className="select !w-auto text-xs" aria-label="테마" value={theme} onChange={(e) => setTheme(e.target.value as Theme)}>
             <option value="system">시스템</option>
             <option value="light">라이트</option>

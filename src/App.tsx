@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, Route, Routes, useParams, useSearchParams } from 'react-router-dom';
 import { Layout } from './Layout';
-import { LoginPage } from './LoginPage';
+import { LoginPage, ReconnectLink } from './LoginPage';
 import { PublicCatalogue } from './PublicCatalogue';
 import { AicArtworkImage } from './AicArtworkImage';
 import { startAutoSync } from './sync';
@@ -58,7 +58,7 @@ export function App() {
   const isFaved = (id: number) => favs.some((f) => f.id === id);
 
   return (
-    <Layout title="Art Lab" nav={NAV} footer={SOURCE}>
+    <Layout title="Art Lab" nav={NAV} footer={SOURCE} actions={<ReconnectLink />}>
       <Routes>
         <Route path="/" element={<PublicCatalogue />} />
         <Route path="/museum/:museumItemId" element={<PublicCatalogue />} />

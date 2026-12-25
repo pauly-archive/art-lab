@@ -3,14 +3,16 @@
  *
  * 저장 위치: Music Lab 은 구글 드라이브에 저장하지만, 이 앱은 pauly-archive 공통 서버 pauly-api 에 저장합니다.
  * - 로그인하지 않으면 서버로 아무 요청도 보내지 않습니다.
- * - ID 토큰은 sessionStorage 에만 두고 탭을 닫거나 만료되면 사라집니다. 어느 계정인지는 LocalStorage 에 남겨
- *   다시 방문해도 그 계정의 기록을 보여 주고, Google 자동 로그인으로 토큰을 다시 받습니다.
+ * - ID 토큰은 sessionStorage 에만 두고 탭을 닫거나 발급 뒤 1시간이 지나 만료되면 쓰지 않습니다.
+ *   Google 쿠키로 저절로 다시 로그인하지 않습니다(One Tap 자동 선택과 prompt 를 쓰지 않음). 이 앱 코드는 쿠키를 만들거나 읽지 않습니다.
+ *   로그인 화면에서 Google 로그인 도구가 버튼을 그릴 때 남기는 g_state 쿠키는 로그인 정보가 아니며 이 앱은 쓰지 않습니다.
+ *   어느 계정의 기록을 보여 줄지만 LocalStorage 에 남기고, 토큰이 없으면 사용자가 다시 연결 버튼을 눌러야 서버와 맞춥니다.
  * - 연결 여부, 화면에 보일 이메일과 이름, 마지막으로 맞춘 버전은 이 브라우저의 LocalStorage 에만 둡니다.
  *   서버는 Google 사용자 고유 번호만 저장하고 이메일과 이름은 저장하지 않습니다.
  * 동기화 흐름:
  * 1. 로그인하면 서버로 사용자 ID를 확인하고 기록을 계정별로 분리합니다. 충돌 시 자동 덮어쓰지 않습니다.
  * 2. 그 뒤 기록이 바뀌면 몇 초 기다렸다가 같은 과정을 자동으로 합니다. 탭으로 돌아올 때도 합니다.
- * 3. 토큰이 만료되면 다시 연결 상태로 바뀌고, 버튼 한 번으로 다시 이어집니다.
+ * 3. 토큰이 만료되거나 새 탭을 열면 다시 연결 상태로 바뀌고, 사용자가 버튼을 눌러야 다시 이어집니다.
  */
 import { useSyncExternalStore } from 'react';
 import { APP, OWNER_KEY, onLocalChange, replaceLocal, owner, recordPrefix, records, selectOwner } from './store';
@@ -291,7 +293,7 @@ export async function importGuest() {
 }
 
 /** 계정 ID 는 Google 토큰의 표시용 이메일 대신 인증된 /me 응답으로 확인합니다. */
-export async function connect(credential: string, fetcher: typeof fetch = fetch, expectedOwner?: string) {
+export async function connect(credential: string, fetcher: typeof fetch = fetch) {
   const epoch = ++generation;
   connecting = true;
   const { email, name } = readClaims(credential);
@@ -303,7 +305,6 @@ export async function connect(credential: string, fetcher: typeof fetch = fetch,
     const id = body.data?.userId;
     if (typeof id !== 'string' || !/^[a-zA-Z0-9_-]{1,100}$/.test(id)) throw new Error('계정 정보를 확인하지 못했습니다.');
     if (generation !== epoch) return;
-    if (expectedOwner && (id !== expectedOwner || owner() !== expectedOwner)) throw new Error('기존 계정과 일치하지 않습니다. 로그인 화면에서 계정을 선택해 주세요.');
     const legacy = !owner() && stateOwner === null && state.enabled && state.email === email ? state : null;
     const legacyData = legacy ? guestRecords() : {};
     selectOwner(id);
@@ -328,7 +329,6 @@ export function disconnect() {
   generation++;
   connecting = false;
   saveToken(null);
-  window.google?.accounts?.id?.disableAutoSelect();
   selectOwner(null);
   stateOwner = null;
   state = { ...OFF };
@@ -354,18 +354,6 @@ export async function withdraw(opts: { clearLocal?: boolean } = {}, fetcher: typ
   } finally { if (generation === epoch) connecting = false; }
 }
 
-let resumeTried = 0;
-/** 계정이 연결된 브라우저에서 토큰만 만료되었으면 Google 자동 로그인을 한 번 시도합니다. */
-export function resumeSession(now = Date.now()) {
-  const expectedOwner = owner();
-  if (!expectedOwner || stateOwner !== expectedOwner || !state.enabled || loadToken() || now - resumeTried < 10 * 60_000) return;
-  resumeTried = now;
-  loadGsi().then((id) => {
-    id.initialize({ client_id: GOOGLE_CLIENT_ID, auto_select: true, callback: (r) => { if (r.credential) void connect(r.credential, fetch, expectedOwner); } });
-    id.prompt();
-  }).catch(() => { /* 다시 연결 버튼으로 이어 갈 수 있습니다. */ });
-}
-
 /** 다른 탭에서 로그인하거나 로그아웃하면 이 탭의 계정 상태도 맞춥니다. */
 export function reloadAccount() {
   generation++;
@@ -377,10 +365,9 @@ export function reloadAccount() {
 
 export function startAutoSync(delayMs = 1000): () => void {
   let timer: ReturnType<typeof setTimeout> | undefined;
+  // 토큰이 없으면 아무것도 하지 않습니다. 다시 연결은 사용자가 로그인 화면의 버튼으로 합니다.
   const trigger = () => {
-    if (!state.enabled || connecting) return;
-    if (!validToken()) return;
-    if (!owner()) { const token = loadToken(); if (token) void connect(token); return; }
+    if (!state.enabled || connecting || !validToken()) return;
     void syncNow();
   };
   const off = onLocalChange(() => {
@@ -396,18 +383,20 @@ export function startAutoSync(delayMs = 1000): () => void {
       timer = setTimeout(trigger, delayMs);
     }
   };
+  // 탭으로 돌아오면 토큰이 남아 있을 때만 동기화합니다. Google 로그인 도구는 부르지 않습니다.
   const onFocus = () => {
     if (document.visibilityState !== 'visible') return;
-    if (state.enabled && !loadToken()) resumeSession();
     trigger();
   };
   const onStorageError = () => set({ status: 'error', error: '브라우저 저장 공간이 부족합니다. 기록을 내보내고 공간을 확인해 주세요.' });
+  // 탭을 그대로 두어도 토큰이 만료되면 1분 안에 다시 연결 상태로 바꿉니다. 토큰을 새로 받지는 않습니다.
+  const expiry = setInterval(() => { if (state.enabled) validToken(); }, 60_000);
   window.addEventListener('storage', onStorage);
   window.addEventListener(APP + ':storage-error', onStorageError);
   document.addEventListener('visibilitychange', onFocus);
   onFocus();
   return () => {
-    off(); clearTimeout(timer);
+    off(); clearTimeout(timer); clearInterval(expiry);
     window.removeEventListener('storage', onStorage);
     window.removeEventListener(APP + ':storage-error', onStorageError);
     document.removeEventListener('visibilitychange', onFocus);
@@ -416,11 +405,10 @@ export function startAutoSync(delayMs = 1000): () => void {
 
 /* ---------- Google 로그인 버튼 ---------- */
 
+/** 쓰는 기능은 사용자가 누르는 로그인 버튼(renderButton)뿐입니다. One Tap(prompt)과 자동 선택은 쓰지 않습니다. */
 interface GsiId {
-  initialize: (o: { client_id: string; callback: (r: { credential?: string }) => void; auto_select?: boolean }) => void;
-  prompt: () => void;
+  initialize: (o: { client_id: string; callback: (r: { credential?: string }) => void }) => void;
   renderButton: (el: HTMLElement, o: Record<string, unknown>) => void;
-  disableAutoSelect: () => void;
 }
 declare global {
   interface Window {
@@ -429,7 +417,7 @@ declare global {
 }
 
 let loading: Promise<GsiId> | null = null;
-export function loadGsi(): Promise<GsiId> {
+function loadGsi(): Promise<GsiId> {
   if (window.google?.accounts?.id) return Promise.resolve(window.google.accounts.id);
   loading ??= new Promise((resolve, reject) => {
     const s = document.createElement('script');

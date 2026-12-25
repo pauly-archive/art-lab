@@ -1,6 +1,6 @@
-import { beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { APP, PREFIX, recordPrefix, save, selectOwner, exportAll, importAll } from './store';
-import { connect, disconnect, getCloud, planSync, readClaims, reloadAccount, snapshot, syncNow, withdraw, writeRemote } from './sync';
+import { connect, disconnect, getCloud, planSync, readClaims, reloadAccount, snapshot, startAutoSync, syncNow, withdraw, writeRemote } from './sync';
 
 const b64 = (o: unknown) => btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
 const jwt = (id: string, exp = Math.floor(Date.now() / 1000) + 3600) => `h.${b64({ exp, email: id + '@example.com', name: id, sub: id })}.s`;
@@ -162,12 +162,67 @@ describe('계정별 동기화', () => {
     expect(snapshot()).toEqual({ list: ['b'] });
     expect(server.get('a')?.value.data).toEqual({ list: ['a'] });
   });
-  it('자동 재인증은 이전과 다른 계정을 활성화하지 않습니다', async () => {
-    const server = fakeServer();
-    await connect(jwt('a'), server.f);
-    await connect(jwt('b'), server.f, 'a');
-    expect(recordPrefix()).toBe(PREFIX + 'account:a:');
-    expect(server.get('b')).toBeUndefined();
+});
+
+// 자동 다시 로그인 없음: 토큰이 없으면 사용자가 다시 연결 버튼을 눌러야 합니다.
+describe('다시 연결은 사용자가 합니다', () => {
+  const source = Object.values(import.meta.glob<string>('./sync.ts', { query: '?raw', import: 'default', eager: true }))[0] ?? '';
+  const gsiScripts = () => document.querySelectorAll('script[src*="accounts.google.com"]').length;
+  const wait = () => new Promise((r) => setTimeout(r, 20));
+  let stop = () => {};
+  beforeEach(() => {
+    disconnect(); localStorage.clear(); sessionStorage.clear();
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'visible' });
+  });
+  afterEach(() => {
+    stop(); stop = () => {};
+    delete window.google;
+    vi.useRealTimers(); vi.unstubAllGlobals();
+    Reflect.deleteProperty(document, 'visibilityState');
   });
 
+  it('토큰이 없을 때 탭으로 돌아와도 Google 로그인 도구를 부르지 않습니다', async () => {
+    const s = fakeServer(); vi.stubGlobal('fetch', s.f);
+    await connect(jwt('a'), s.f);
+    sessionStorage.clear(); reloadAccount();
+    expect(getCloud().status).toBe('reconnect');
+    const calls = s.calls.length, before = gsiScripts();
+    stop = startAutoSync(1);
+    document.dispatchEvent(new Event('visibilitychange'));
+    await wait();
+    expect(gsiScripts()).toBe(before);
+    // Google 도구가 이미 페이지에 있어도 부르지 않습니다
+    const gsi = { initialize: vi.fn(), renderButton: vi.fn(), prompt: vi.fn() };
+    window.google = { accounts: { id: gsi } };
+    document.dispatchEvent(new Event('visibilitychange'));
+    save('list', [1]);
+    await wait();
+    expect(gsi.initialize).not.toHaveBeenCalled();
+    expect(gsi.prompt).not.toHaveBeenCalled();
+    expect(gsi.renderButton).not.toHaveBeenCalled();
+    expect(s.calls.length).toBe(calls);
+    expect(getCloud().status).toBe('reconnect');
+    expect(recordPrefix()).toBe(PREFIX + 'account:a:');
+  });
+
+  it('토큰이 있으면 탭으로 돌아올 때 동기화하고 만료되면 1분 안에 다시 연결 상태로 바꿉니다', async () => {
+    const s = fakeServer(); vi.stubGlobal('fetch', s.f);
+    await connect(jwt('a'), s.f);
+    vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval'] });
+    const calls = s.calls.length;
+    stop = startAutoSync(1);
+    await wait();
+    expect(s.calls.length).toBeGreaterThan(calls);
+    expect(getCloud().status).toBe('synced');
+    sessionStorage.setItem(APP + ':id-token', JSON.stringify({ token: jwt('a', Math.floor(Date.now() / 1000) + 10), owner: 'a' }));
+    vi.advanceTimersByTime(60_000);
+    expect(getCloud().status).toBe('reconnect');
+    expect(sessionStorage.getItem(APP + ':id-token')).toBeNull();
+    expect(gsiScripts()).toBe(0);
+  });
+
+  it('One Tap 자동 로그인 코드를 쓰지 않습니다', () => {
+    expect(source).toContain('renderButton');
+    for (const word of ['resumeSession', 'auto_select', '.prompt(', 'disableAutoSelect']) expect(source).not.toContain(word);
+  });
 });

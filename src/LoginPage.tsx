@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { NavLink } from 'react-router-dom';
 import { Note, PageHeader, Section, Segmented } from './ui';
 import { checkEmail, checkPassword, PASSWORD_MIN } from './policy';
 import { API_BASE, connect, disconnect, renderGoogleButton, syncNow, useCloud, withdraw, guestRecords, importGuest, resolveConflict, conflictBackup } from './sync';
@@ -19,7 +20,7 @@ const STATUS: Record<string, string> = {
   syncing: '동기화 중입니다.',
   pending: '이 브라우저에 저장했습니다. 서버 동기화를 기다립니다.',
   synced: '동기화되어 있습니다. 기록이 바뀌면 몇 초 뒤 자동으로 올립니다.',
-  reconnect: '로그인이 만료되었습니다. 아래 버튼으로 다시 연결해 주세요.',
+  reconnect: '로그인이 끝나 서버와 맞추지 않고 있습니다.',
   error: '동기화하지 못했습니다.',
   conflict: '기록 충돌을 확인해 주세요.',
 };
@@ -82,15 +83,37 @@ function GoogleBox() {
           a.href = url; a.download = 'sync-backup.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
         }}>충돌 백업 내보내기</button>
       ) : null}
+      {enabled && status === 'reconnect' ? (
+        <div className="mt-4">
+          <h3 className="h3">다시 연결</h3>
+          <p className="muted mt-1 text-sm">로그인은 이 탭에서만 유지되고 로그인한 뒤 1시간이 지나면 끝납니다. 아래 Google 버튼을 눌러야 다시 연결합니다. 그동안 남긴 기록은 이 브라우저에 있고 다시 연결하면 서버와 맞춥니다.</p>
+        </div>
+      ) : null}
       {needButton ? <div ref={btn} className={enabled ? 'mt-3' : ''} /> : null}
       {!enabled ? (
-        <p className="faint mt-2 text-xs">
-          기록은 pauly-archive 공통 서버에 저장됩니다. 서버는 구글이 주는 사용자 고유 번호만 저장하고 이메일과 이름은 저장하지 않습니다. 이메일과 이름은 이 브라우저 화면에 보여 주는 데에만 씁니다.
-        </p>
+        <>
+          <p className="faint mt-2 text-xs">
+            기록은 pauly-archive 공통 서버에 저장됩니다. 서버는 구글이 주는 사용자 고유 번호만 저장하고 이메일과 이름은 저장하지 않습니다. 이메일과 이름은 이 브라우저 화면에 보여 주는 데에만 씁니다.
+          </p>
+          <p className="faint mt-1 text-xs">
+            로그인은 이 탭에서만 유지되고 로그인한 뒤 1시간이 지나면 끝납니다. 탭을 닫거나 1시간이 지나면 다시 연결 버튼을 눌러야 합니다. 이 앱은 쿠키로 로그인을 이어 가지 않습니다.
+          </p>
+        </>
       ) : null}
       {error ? <p className="mt-2 text-sm text-[var(--bad)]">{error}</p> : null}
       {loadErr ? <p className="mt-2 text-sm text-[var(--bad)]">{loadErr}</p> : null}
     </Section>
+  );
+}
+
+/** 토큰이 없어 서버와 맞추지 못할 때만 머리글에 보이는 다시 연결 버튼. 누르면 로그인 화면으로 갑니다 */
+export function ReconnectLink() {
+  const { enabled, status } = useCloud();
+  if (!enabled || status !== 'reconnect') return null;
+  return (
+    <NavLink to="/login" className="btn btn-sm whitespace-nowrap">
+      다시 연결
+    </NavLink>
   );
 }
 
