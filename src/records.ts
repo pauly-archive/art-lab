@@ -1,10 +1,11 @@
 /**
  * 동기화하고 백업 파일에 담는 기록 키와 모양 검사.
- * 화면이 useStored 로 쓰는 계정 기록 키는 모두 여기에 있어야 합니다. records.test.ts 가 빠진 키를 잡습니다.
+ * 화면이 useStored 로 쓰는 계정 기록 키는 모두 여기에 있어야 합니다. backup.test.ts 가 빠진 키를 잡습니다.
  * 테마와 연결 정보 같은 이 브라우저 전용 값은 store.ts 의 예약 키이고 여기에 넣지 않습니다.
  */
 import { isArrayOf, isNum, isObj, isReserved, isStr } from './store';
 import { isSaved } from './catalogue';
+import { isCollection } from './favorites';
 
 /** 시카고 작품 검색 즐겨찾기. 새 항목이 앞에 옵니다 */
 export interface Fav {
@@ -12,7 +13,10 @@ export interface Fav {
   title: string;
   artist: string;
   date: string;
+  /** 공개 도메인 작품만 채웁니다 */
   image_id: string;
+  /** 담은 시각. 예전에 담은 항목에는 없습니다 */
+  addedAt?: number;
 }
 /** 시카고 작품 감상 기록 */
 export interface Entry {
@@ -41,6 +45,7 @@ export const RECORDS: Record<string, Rule> = {
   journal: { label: '시카고 작품 감상 기록', item: isEntry },
   'quiz-score': { label: '퀴즈 점수', value: isScore },
   'public-museum-records': { label: '박물관 둘러보기 내 목록', item: isSaved },
+  collections: { label: '즐겨찾기 모음', item: isCollection },
 };
 
 export interface CheckedRecords {

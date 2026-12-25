@@ -11,7 +11,8 @@ export const isItem = (v: unknown): v is MuseumItem => isObj(v)
   && ['imageLarge','imageLicense','imageCheckedAt'].every(k => v[k] === undefined || isStr(v[k]))
   && (v.commons === undefined || isCommonsCopy(v.commons));
 
-export type Saved = { id: string; title: string; note: string; item: MuseumItem };
+/** 박물관 둘러보기 내 목록. addedAt 은 담은 시각이며 예전에 담은 항목에는 없습니다 */
+export type Saved = { id: string; title: string; note: string; item: MuseumItem; addedAt?: number };
 export const isSaved = (v: unknown): v is Saved => isObj(v) && isStr(v.id) && isStr(v.title) && isStr(v.note) && isItem(v.item);
 
 const imagePaths: Record<string, { host: string; path: RegExp }> = {

@@ -4,6 +4,7 @@ import { isArrayOf, useStored } from './store';
 import { loadCommonsCopies } from './commons';
 import { Note, PageHeader } from './ui';
 import { artworkImage, currentSavedItems, filterCatalogue, imageCredit, isItem, isSaved, type MuseumItem, type Saved } from './catalogue';
+import { ArtImage } from './ArtImage';
 
 const FILES = ['nmk-collection','nmk-exhibitions','met','aic','cma','cma-exhibitions'];
 const sources = [
@@ -13,21 +14,6 @@ const sources = [
   ['클리블랜드 미술관','https://www.clevelandart.org/open-access-api'],
 ];
 const PAGE_SIZE = 24;
-
-function ArtImage({ item, large = false }: { item: MuseumItem; large?: boolean }) {
-  const thumb = artworkImage(item);
-  const full = artworkImage(item, true);
-  const primary = large ? full : thumb;
-  const alternate = large ? thumb : full;
-  const [failed, setFailed] = useState<string[]>([]);
-  const src = [primary,alternate].find(url => url && !failed.includes(url)) ?? '';
-  return <div className={large ? 'flex min-h-48 items-center justify-center rounded-md bg-[var(--bg-subtle)]' : 'flex aspect-[4/3] items-center justify-center overflow-hidden bg-[var(--bg-subtle)]'}>
-    {src ? <img key={src} src={src} alt={item.title} referrerPolicy="no-referrer" loading={large ? 'eager' : 'lazy'} decoding="async"
-      className={large ? 'mx-auto max-h-[76vh] w-full object-contain' : 'size-full object-contain p-1'}
-      onError={() => setFailed(prev => [...prev, src])} />
-      : <p className="muted p-4 text-center text-xs">{primary ? '이미지를 불러오지 못했습니다.' : '공개 이미지가 확인되지 않았습니다.'}</p>}
-  </div>;
-}
 
 function ItemRecord({ item, record, toggle, onNote }: { item: MuseumItem; record?: Saved; toggle: () => void; onNote: (note: string) => void }) {
   return <>
@@ -96,7 +82,7 @@ export function PublicCatalogue() {
   const previousItem = selectedIndex > 0 ? filtered[selectedIndex-1] : undefined;
   const nextItem = selectedIndex >= 0 ? filtered[selectedIndex+1] : undefined;
   const detailLink = (id: string) => '/museum/' + encodeURIComponent(id) + search;
-  const toggle = (x: MuseumItem) => setSaved(prev=>prev.some(r=>r.id===x.id)?prev.filter(r=>r.id!==x.id):[...prev,{id:x.id,title:x.title,note:'',item:x}]);
+  const toggle = (x: MuseumItem) => setSaved(prev=>prev.some(r=>r.id===x.id)?prev.filter(r=>r.id!==x.id):[...prev,{id:x.id,title:x.title,note:'',item:x,addedAt:Date.now()}]);
   const showPage = (n: number) => { change('page',String(n)); window.scrollTo(0,0); };
 
   if (museumItemId) return <>

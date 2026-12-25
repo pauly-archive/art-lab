@@ -38,7 +38,11 @@ flowchart LR
 | 파일 | 맡는 일 |
 | --- | --- |
 | `src/main.tsx` | 앱 시작과 라우터 연결 |
-| `src/App.tsx` | 경로와 시카고 작품 검색과 상세와 즐겨찾기와 감상 기록과 퀴즈와 안내 화면 |
+| `src/App.tsx` | 경로와 시카고 작품 검색과 상세와 감상 기록과 퀴즈와 안내 화면 |
+| `src/FavoritesPage.tsx` | 즐겨찾기 화면. 거르기와 정렬과 모음 |
+| `src/favorites.ts` | 두 즐겨찾기 합치기, 제작 연도 읽기, 거르기, 정렬, 모음 다루기 |
+| `src/catalogueFiles.ts` | 즐겨찾기 작품의 지금 공개 자료를 필요한 기관 파일만 받아 찾기 |
+| `src/ArtImage.tsx` | 이용 조건이 확인된 박물관 자료 이미지 |
 | `src/PublicCatalogue.tsx` | 박물관 둘러보기와 박물관 자료 상세 화면 |
 | `src/catalogue.ts` | 박물관 자료 모양 검사와 이미지 주소 허용 규칙과 거르기와 내 목록 도구 |
 | `src/aic.ts` | 시카고 미술관 API 주소와 요청과 퀴즈 문제 만들기 |
@@ -75,6 +79,7 @@ flowchart LR
 | `art-lab:journal` | 시카고 작품 감상 기록 | 로그인하면 올림 |
 | `art-lab:quiz-score` | 퀴즈 맞힌 수와 푼 수 | 로그인하면 올림 |
 | `art-lab:public-museum-records` | 박물관 둘러보기 내 목록과 감상 | 로그인하면 올림 |
+| `art-lab:collections` | 즐겨찾기 모음. `{ id, name, items: 작품 키[], createdAt }` 목록이고 작품 키는 `met-1`, `aic-27992` 처럼 둘러보기와 같은 모양 | 로그인하면 올림 |
 | `art-lab:theme` | 테마 | 올리지 않음 |
 | `art-lab:cloud` | 로그인 연결 정보 | 올리지 않음 |
 | `art-lab:sync-meta` | 마지막으로 맞춘 버전과 지문 | 올리지 않음 |
@@ -84,6 +89,7 @@ flowchart LR
 
 - 로그인하면 기록 키 앞에 `art-lab:account:<내부 ID>:` 가 붙어 계정마다 따로 저장합니다
 - 내 목록 항목은 담을 때의 자료 정보를 함께 저장합니다. 공개 자료를 받지 못해도 제목과 감상은 보이지만 이미지 허용은 다시 확인하기 전까지 쓰지 않습니다
+- 즐겨찾기와 내 목록에 새로 담는 항목은 담은 시각 `addedAt` 을 함께 저장합니다. 예전 항목에는 없고 없어도 읽습니다
 - 저장한 값은 읽을 때마다 모양을 검사하고 틀린 값은 버리고 기본값을 씁니다
 - 예약 키(`theme`, `cloud`, `sync-meta`, `conflict-backup`, `active-owner`, `status-log` 와 콜론이 든 키)는 기록으로 읽거나 쓰지 않아 동기화와 백업 파일에 섞이지 않습니다
 - 화면이 `useStored` 로 쓰는 계정 기록 키는 `src/records.ts` 의 목록에 있어야 하고 빠지면 `src/backup.test.ts` 가 잡습니다

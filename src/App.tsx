@@ -3,14 +3,15 @@ import { Link, Navigate, Route, Routes, useParams, useSearchParams } from 'react
 import { Layout } from './Layout';
 import { LoginPage, ReconnectLink } from './LoginPage';
 import { StoragePage } from './StoragePage';
+import { FavoritesPage, useMuseumList } from './FavoritesPage';
 import { PublicCatalogue } from './PublicCatalogue';
 import { AicArtworkImage } from './AicArtworkImage';
 import { startAutoSync } from './sync';
-import { isArrayOf, newId, useStored } from './store';
+import { newId, useStored } from './store';
 import { isEntryList, isFavList, isScore, type Entry, type Fav } from './records';
 import { Field, KV, Note, PageHeader, Planned, Section, Segmented, TextLink } from './ui';
 import { artworkPage, buildQuestion, seeded, detail, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
-import { isSaved, museumNotes, museumPath, type Saved } from './catalogue';
+import { museumNotes, museumPath } from './catalogue';
 
 const NAV = [
   { to: '/', label: '박물관 둘러보기' },
@@ -39,7 +40,8 @@ export function App() {
     setFavs((list) =>
       list.some((f) => f.id === a.id)
         ? list.filter((f) => f.id !== a.id)
-        : [{ id: a.id, title: a.title, artist: a.artist_title ?? '작가 미상', date: a.date_display ?? '', image_id: a.image_id ?? '' }, ...list],
+        : // 공개 도메인이 아닌 작품의 이미지는 즐겨찾기에도 남기지 않습니다
+          [{ id: a.id, title: a.title, artist: a.artist_title ?? '작가 미상', date: a.date_display ?? '', image_id: a.is_public_domain ? (a.image_id ?? '') : '', addedAt: Date.now() }, ...list],
     );
   const isFaved = (id: number) => favs.some((f) => f.id === id);
 
@@ -50,7 +52,7 @@ export function App() {
         <Route path="/museum/:museumItemId" element={<PublicCatalogue />} />
         <Route path="/aic" element={<Browse isFaved={isFaved} toggleFav={toggleFav} />} />
         <Route path="/a/:id" element={<Detail isFaved={isFaved} toggleFav={toggleFav} entries={entries} addEntry={(e) => setEntries((l) => [e, ...l])} />} />
-        <Route path="/favorites" element={<Favorites favs={favs} remove={(id) => setFavs((l) => l.filter((f) => f.id !== id))} />} />
+        <Route path="/favorites" element={<FavoritesPage favs={favs} setFavs={setFavs} />} />
         <Route path="/journal" element={<JournalPage entries={entries} remove={(id) => setEntries((l) => l.filter((e) => e.id !== id))} />} />
         <Route path="/quiz" element={<Quiz />} />
         <Route path="/login" element={<LoginPage />} />
@@ -259,69 +261,6 @@ function Detail({
           </Section>
         </>
       ) : null}
-    </>
-  );
-}
-
-function useMuseumList() {
-  return useStored<Saved[]>('public-museum-records', [], isArrayOf(isSaved));
-}
-
-function Favorites({ favs, remove }: { favs: Fav[]; remove: (id: number) => void }) {
-  const [museum, setMuseum] = useMuseumList();
-  return (
-    <>
-      <PageHeader title="즐겨찾기" desc="시카고 작품 검색에서 즐겨찾기한 작품과 박물관 둘러보기에서 내 목록에 담은 자료입니다. 미술관 서버가 멈춰도 목록은 이 브라우저에 남아 있습니다." />
-      <Section title={`시카고 작품 검색 ${favs.length}개`}>
-      {favs.length === 0 ? (
-        <p className="muted text-sm">아직 즐겨찾기한 작품이 없습니다. 시카고 작품 검색에서 즐겨찾기를 눌러 주세요.</p>
-      ) : (
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-          {favs.map((f) => (
-            <li key={f.id} className="panel flex flex-col overflow-hidden">
-              <Link to={`/a/${f.id}`} className="block bg-[var(--bg-subtle)]">
-                {f.image_id ? <AicArtworkImage id={f.id} imageId={f.image_id} alt={f.title} sourceLink={false} className="aspect-[4/3] w-full object-contain" /> : null}
-              </Link>
-              <div className="flex flex-1 flex-col gap-1 p-3">
-                <Link to={`/a/${f.id}`} className="line-clamp-2 text-sm font-medium hover:underline">
-                  {f.title}
-                </Link>
-                <p className="faint truncate text-xs">
-                  {f.artist}
-                  {f.date ? `, ${f.date}` : ''}
-                </p>
-                <span className="flex-1" />
-                <button type="button" className="btn btn-sm self-start" onClick={() => remove(f.id)}>
-                  즐겨찾기 해제
-                </button>
-              </div>
-            </li>
-          ))}
-        </ul>
-      )}
-      </Section>
-      <Section title={`박물관 둘러보기 내 목록 ${museum.length}개`}>
-        {museum.length === 0 ? (
-          <p className="muted text-sm">아직 담은 자료가 없습니다. 박물관 둘러보기에서 내 목록에 추가를 눌러 주세요.</p>
-        ) : (
-          <ul className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
-            {[...museum].reverse().map((r) => (
-              <li key={r.id} className="flex items-start gap-3 py-2.5 text-sm">
-                <div className="min-w-0 flex-1">
-                  <Link to={museumPath(r.id)} className="font-medium hover:underline">
-                    {r.title}
-                  </Link>
-                  <p className="faint text-xs">{[r.item.museum, r.item.type, r.item.artist, r.item.date].filter(Boolean).join(' / ')}</p>
-                  <p className="muted mt-1 line-clamp-2 text-xs">{r.note.trim() ? r.note : '감상 기록 없음'}</p>
-                </div>
-                <button type="button" className="btn btn-sm" onClick={() => setMuseum((l) => l.filter((x) => x.id !== r.id))}>
-                  빼기
-                </button>
-              </li>
-            ))}
-          </ul>
-        )}
-      </Section>
     </>
   );
 }
