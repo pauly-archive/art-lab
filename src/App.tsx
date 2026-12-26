@@ -4,6 +4,7 @@ import { Layout } from './Layout';
 import { LoginPage, ReconnectLink } from './LoginPage';
 import { StoragePage } from './StoragePage';
 import { FavoritesPage, useMuseumList } from './FavoritesPage';
+import { ComparePage } from './ComparePage';
 import { PublicCatalogue } from './PublicCatalogue';
 import { AicArtworkImage } from './AicArtworkImage';
 import { startAutoSync } from './sync';
@@ -54,6 +55,7 @@ export function App() {
         <Route path="/a" element={<Detail isFaved={isFaved} toggleFav={toggleFav} entries={entries} addEntry={(e) => setEntries((l) => [e, ...l])} />} />
         <Route path="/a/:id" element={<OldDetailLink />} />
         <Route path="/favorites" element={<FavoritesPage favs={favs} setFavs={setFavs} />} />
+        <Route path="/compare" element={<ComparePage favs={favs} />} />
         <Route path="/journal" element={<JournalPage entries={entries} remove={(id) => setEntries((l) => l.filter((e) => e.id !== id))} />} />
         <Route path="/quiz" element={<Quiz />} />
         <Route path="/login" element={<LoginPage />} />

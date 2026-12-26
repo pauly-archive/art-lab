@@ -129,9 +129,9 @@ describe('즐겨찾기 화면', () => {
     const picker = card().querySelector<HTMLButtonElement>('button[aria-expanded]')!;
     await click(picker);
     expect(picker.getAttribute('aria-expanded')).toBe('true');
-    await click(card().querySelector('input[type=checkbox]')!);
+    await click(card().querySelector('fieldset input[type=checkbox]')!);
     expect(stored()[0]?.items).toEqual(['met-1']);
-    await act(async () => card().querySelector('input[type=checkbox]')!.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })));
+    await act(async () => card().querySelector('fieldset input[type=checkbox]')!.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })));
     expect(picker.getAttribute('aria-expanded')).toBe('false');
     expect(document.activeElement).toBe(picker);
     expect(picker.textContent).toBe('모음 1곳');
@@ -162,5 +162,23 @@ describe('즐겨찾기 화면', () => {
     expect(titles()).not.toContain('Wheat Field');
     expect(JSON.parse(localStorage.getItem('art-lab:public-museum-records')!).map((r: Saved) => r.id)).toEqual(['nmk-2', 'met-9']);
     expect(JSON.parse(localStorage.getItem('art-lab:collections')!)[0].items).toEqual(['nmk-2']);
+  });
+
+  it('비교할 작품을 2개에서 4개까지 골라 비교 화면으로 갑니다', async () => {
+    await show();
+    const box = (title: string) => [...host.querySelectorAll('li.panel')].find((li) => li.querySelector('h3')?.textContent === title)!.querySelector<HTMLInputElement>('label input[type=checkbox]')!;
+    expect(host.textContent).toContain('비교할 작품 0개를 골랐습니다.');
+    expect(host.querySelector('a[href^="/compare"]')).toBeNull();
+    await click(box('Wheat Field'));
+    await click(box('백자 항아리'));
+    expect(seen.search).toContain('pick=');
+    const link = [...host.querySelectorAll('a')].find((a) => a.textContent === '비교 보기')!;
+    expect(link.getAttribute('href')).toBe('/compare?ids=met-1,nmk-2');
+    await click(box('Water Lilies'));
+    await click(box('지금 자료에 없는 작품'));
+    // 4개를 고르면 나머지는 고를 수 없습니다(여기서는 모두 골라 남은 것이 없습니다)
+    expect([...host.querySelectorAll<HTMLInputElement>('li.panel label input')].every((i) => i.checked)).toBe(true);
+    await click(button('고르기 풀기'));
+    expect(host.textContent).toContain('비교할 작품 0개를 골랐습니다.');
   });
 });

@@ -17,6 +17,14 @@ displayed from their official open-access image services.
 https://www.metmuseum.org/hubs/open-access
 https://www.clevelandart.org/open-access
 
+The comparison view requests medium and dimensions for the compared artworks
+from the official APIs of The Metropolitan Museum of Art, the Cleveland Museum
+of Art and the Art Institute of Chicago. The Met and the Cleveland Museum of Art
+state that they have waived all copyright and related or neighboring rights to
+their datasets using Creative Commons Zero (CC0).
+https://metmuseum.github.io/
+https://openaccess-api.clevelandart.org/
+
 National Museum of Korea collection images are displayed only when the
 individual collection page confirms Korea Open Government License Type 1.
 Artwork attribution and the original collection record are shown in the gallery.

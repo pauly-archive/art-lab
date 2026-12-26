@@ -39,6 +39,8 @@ export interface CurrentItems {
   items: Map<string, MuseumItem>;
   /** 받지 못한 파일 */
   failed: string[];
+  /** 시카고 작품의 위키미디어 공용 대체 이미지. 시카고 작품이 있을 때만 받습니다 */
+  copies: Record<string, CommonsCopy>;
 }
 
 /** 작품 ID 목록에 필요한 자료 파일 이름 */
@@ -55,7 +57,7 @@ export async function loadFiles(names: string[]): Promise<CurrentItems> {
     if (r.status === 'rejected') failed.push(names[i]!);
     else for (const x of r.value) items.set(x.id, { ...x, commons: copies[x.id] });
   });
-  return { items, failed };
+  return { items, failed, copies };
 }
 
 /** 받는 동안 loading 이 참입니다. 파일 하나를 받지 못하면 그 기관 작품만 이미지 없이 보여 줍니다 */
@@ -70,9 +72,9 @@ export function useCurrentItems(ids: string[]): CurrentItems & { loading: boolea
     });
     return () => { active = false; };
   }, [key]);
-  if (!key) return { items: EMPTY, failed: [], loading: false };
-  if (!state || state.key !== key) return { items: EMPTY, failed: [], loading: true };
-  return { items: state.items, failed: state.failed, loading: false };
+  if (!key) return { items: EMPTY, failed: [], copies: {}, loading: false };
+  if (!state || state.key !== key) return { items: EMPTY, failed: [], copies: {}, loading: true };
+  return { ...state, loading: false };
 }
 
 const EMPTY = new Map<string, MuseumItem>();

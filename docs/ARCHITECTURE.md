@@ -39,7 +39,9 @@ flowchart LR
 | --- | --- |
 | `src/main.tsx` | 앱 시작과 라우터 연결 |
 | `src/App.tsx` | 경로와 시카고 작품 검색과 상세와 감상 기록과 퀴즈와 안내 화면 |
-| `src/FavoritesPage.tsx` | 즐겨찾기 화면. 거르기와 정렬과 모음 |
+| `src/FavoritesPage.tsx` | 즐겨찾기 화면. 거르기와 정렬과 모음과 비교할 작품 고르기 |
+| `src/compare.ts` | 비교할 작품 ID 읽기와 기관 공개 API 에서 재료와 크기 받기 |
+| `src/ComparePage.tsx` | 비교 보기 화면 |
 | `src/favorites.ts` | 두 즐겨찾기 합치기, 제작 연도 읽기, 거르기, 정렬, 모음 다루기 |
 | `src/catalogueFiles.ts` | 즐겨찾기 작품의 지금 공개 자료를 필요한 기관 파일만 받아 찾기 |
 | `src/ArtImage.tsx` | 이용 조건이 확인된 박물관 자료 이미지 |

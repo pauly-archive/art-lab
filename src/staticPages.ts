@@ -32,6 +32,7 @@ export function routePages(): Record<string, string[]> {
     // 예전 주소. 앱이 /a?id=<번호> 로 옮기며 미리 만들 수 없습니다
     '/a/:id': [],
     '/favorites': ['favorites'],
+    '/compare': ['compare'],
     '/journal': ['journal'],
     '/quiz': ['quiz'],
     '/login': ['login'],

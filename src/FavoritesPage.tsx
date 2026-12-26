@@ -9,6 +9,7 @@ import {
   toggleInCollection, buildWorks, NAME_MAX, SORTS, type Collection, type Work, type WorkSort,
 } from './favorites';
 import type { Fav } from './records';
+import { canCompare, compareLink, MAX_COMPARE, MIN_COMPARE } from './compare';
 import { isArrayOf, newId, useStored } from './store';
 import { Field, Note, PageHeader, Section } from './ui';
 
@@ -194,6 +195,12 @@ export function FavoritesPage({ favs, setFavs }: { favs: Fav[]; setFavs: Dispatc
   const options = filterOptions(base);
   const shown = sortWorks(filterWorks(base, filter), sort, active?.items);
   const filtered = !!(filter.museum || filter.artist || filter.era);
+  // 비교할 작품은 주소(?pick=)에 남겨 비교 화면에서 돌아와도 그대로 둡니다
+  const keys = new Set(works.map((w) => w.key));
+  const picked = [...new Set((params.get('pick') ?? '').split(','))].filter((k) => canCompare(k) && keys.has(k)).slice(0, MAX_COMPARE);
+  const togglePick = (key: string) => change('pick', (picked.includes(key) ? picked.filter((k) => k !== key) : [...picked, key]).join(','));
+  const comparable = works.filter((w) => canCompare(w.key));
+  const inCollection = active ? base.filter((w) => canCompare(w.key)) : [];
 
   const change = (key: string, value: string) => {
     const next = new URLSearchParams(params);
@@ -257,6 +264,18 @@ export function FavoritesPage({ favs, setFavs }: { favs: Fav[]; setFavs: Dispatc
               </p>
               {filtered ? <button type="button" className="btn btn-sm" onClick={clearFilters}>거르기 풀기</button> : null}
             </div>
+            {comparable.length >= MIN_COMPARE ? (
+              <div className="mt-2 flex flex-wrap items-center gap-2 rounded-md border border-[var(--border)] px-3 py-2 text-sm">
+                <p className="mr-auto" aria-live="polite">
+                  비교할 작품 {picked.length}개를 골랐습니다. 작품 카드의 비교에 넣기로 {MIN_COMPARE}개에서 {MAX_COMPARE}개까지 고릅니다.
+                </p>
+                {active && inCollection.length >= MIN_COMPARE && inCollection.length <= MAX_COMPARE ? (
+                  <Link className="btn btn-sm" to={compareLink(inCollection.map((w) => w.key))}>이 모음 비교</Link>
+                ) : null}
+                {picked.length ? <button type="button" className="btn btn-sm" onClick={() => change('pick', '')}>고르기 풀기</button> : null}
+                {picked.length >= MIN_COMPARE ? <Link className="btn btn-primary btn-sm" to={compareLink(picked)}>비교 보기</Link> : null}
+              </div>
+            ) : null}
           </>
         ) : null}
         {current.failed.length ? <Note>일부 기관 자료를 불러오지 못해 그 기관 작품은 이미지 없이 보여 줍니다.</Note> : null}
@@ -283,6 +302,15 @@ export function FavoritesPage({ favs, setFavs }: { favs: Fav[]; setFavs: Dispatc
                     {item && artworkImage(item) ? <p className="faint text-xs">{imageCredit(item)}</p> : null}
                     {w.note.trim() ? <p className="muted line-clamp-2 text-xs">{w.note}</p> : null}
                     <span className="flex-1" />
+                    {canCompare(w.key) ? (
+                      <label className="mt-1 flex cursor-pointer items-center gap-1.5 text-xs">
+                        <input
+                          type="checkbox" checked={picked.includes(w.key)} disabled={!picked.includes(w.key) && picked.length >= MAX_COMPARE}
+                          onChange={() => togglePick(w.key)}
+                        />
+                        비교에 넣기<span className="sr-only">: {w.title}</span>
+                      </label>
+                    ) : null}
                     <div className="mt-1 flex flex-wrap gap-2">
                       <CollectionPicker work={w} collections={collections} onToggle={(id) => setCollections((list) => toggleInCollection(list, id, w.key))} />
                       {active ? (
