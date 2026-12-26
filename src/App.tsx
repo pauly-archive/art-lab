@@ -10,7 +10,7 @@ import { startAutoSync } from './sync';
 import { newId, useStored } from './store';
 import { isEntryList, isFavList, isScore, type Entry, type Fav } from './records';
 import { Field, KV, Note, PageHeader, Planned, Section, Segmented, TextLink } from './ui';
-import { artworkPage, buildQuestion, seeded, detail, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
+import { aicPath, artworkPage, buildQuestion, seeded, detail, parseAicId, quizPool, search, type ArtDetail, type ArtSummary, type Question, type SearchResult } from './aic';
 import { museumNotes, museumPath } from './catalogue';
 
 const NAV = [
@@ -51,7 +51,8 @@ export function App() {
         <Route path="/" element={<PublicCatalogue />} />
         <Route path="/museum/:museumItemId" element={<PublicCatalogue />} />
         <Route path="/aic" element={<Browse isFaved={isFaved} toggleFav={toggleFav} />} />
-        <Route path="/a/:id" element={<Detail isFaved={isFaved} toggleFav={toggleFav} entries={entries} addEntry={(e) => setEntries((l) => [e, ...l])} />} />
+        <Route path="/a" element={<Detail isFaved={isFaved} toggleFav={toggleFav} entries={entries} addEntry={(e) => setEntries((l) => [e, ...l])} />} />
+        <Route path="/a/:id" element={<OldDetailLink />} />
         <Route path="/favorites" element={<FavoritesPage favs={favs} setFavs={setFavs} />} />
         <Route path="/journal" element={<JournalPage entries={entries} remove={(id) => setEntries((l) => l.filter((e) => e.id !== id))} />} />
         <Route path="/quiz" element={<Quiz />} />
@@ -100,11 +101,11 @@ function LoadError({ msg }: { msg: string }) {
 function Card({ a, faved, toggle }: { a: ArtSummary; faved: boolean; toggle: () => void }) {
   return (
     <li className="panel flex flex-col overflow-hidden">
-      <Link to={`/a/${a.id}`} className="block bg-[var(--bg-subtle)]">
+      <Link to={aicPath(a.id)} className="block bg-[var(--bg-subtle)]">
         {a.image_id ? <AicArtworkImage id={a.id} imageId={a.image_id} alt={a.thumbnail?.alt_text ?? a.title} sourceLink={false} className="aspect-[4/3] w-full object-contain" /> : null}
       </Link>
       <div className="flex flex-1 flex-col gap-1 p-3">
-        <Link to={`/a/${a.id}`} className="line-clamp-2 text-sm font-medium hover:underline">
+        <Link to={aicPath(a.id)} className="line-clamp-2 text-sm font-medium hover:underline">
           {a.title}
         </Link>
         <p className="faint truncate text-xs">
@@ -182,6 +183,12 @@ function Browse({ isFaved, toggleFav }: { isFaved: (id: number) => boolean; togg
   );
 }
 
+/** 예전 상세 주소 /a/<번호> 를 /a?id=<번호> 로 옮깁니다 */
+function OldDetailLink() {
+  const id = parseAicId(useParams().id);
+  return <Navigate to={id ? aicPath(id) : '/aic'} replace />;
+}
+
 function Detail({
   isFaved,
   toggleFav,
@@ -193,12 +200,14 @@ function Detail({
   entries: Entry[];
   addEntry: (e: Entry) => void;
 }) {
-  const id = Number(useParams().id);
-  const res = useLoad<ArtDetail>(Number.isFinite(id) ? String(id) : null, (s) => detail(id, s));
+  const [params] = useSearchParams();
+  const id = parseAicId(params.get('id')) ?? 0;
+  const res = useLoad<ArtDetail>(id ? String(id) : null, (s) => detail(id, s));
   const [text, setText] = useState('');
   const mine = entries.filter((e) => e.artId === id);
   const a = res.data;
 
+  if (!id) return <p className="muted">작품 번호가 맞지 않습니다. <TextLink to="/aic">시카고 작품 검색으로</TextLink></p>;
   return (
     <>
       {res.loading ? <p className="muted text-sm">불러오는 중입니다.</p> : null}
@@ -281,7 +290,7 @@ function JournalPage({ entries, remove }: { entries: Entry[]; remove: (id: strin
             <li key={e.id} className="flex items-start gap-3 py-2 text-sm">
               <div className="min-w-0 flex-1">
                 <p className="faint text-xs">
-                  {e.date} <Link to={`/a/${e.artId}`} className="link">{e.artTitle}</Link>
+                  {e.date} <Link to={aicPath(e.artId)} className="link">{e.artTitle}</Link>
                 </p>
                 <p className="leading-6 whitespace-pre-wrap">{e.text}</p>
               </div>
@@ -379,7 +388,7 @@ function Quiz() {
               <div className="mt-3 text-sm">
                 <p>{picked === q.answer ? '맞았습니다.' : `아닙니다. 정답은 ${q.answer} 입니다.`}</p>
                 <p className="muted mt-1">
-                  작품: <Link className="link" to={`/a/${q.art.id}`}>{q.art.title}</Link>
+                  작품: <Link className="link" to={aicPath(q.art.id)}>{q.art.title}</Link>
                   {q.art.date_display ? `, ${q.art.date_display}` : ''}
                 </p>
                 <button type="button" className="btn mt-2" onClick={() => setRound((r) => r + 1)}>

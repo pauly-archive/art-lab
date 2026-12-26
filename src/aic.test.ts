@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildQuestion, imageUrl, searchUrl, showable, type ArtSummary } from './aic';
+import { aicPath, buildQuestion, imageUrl, parseAicId, searchUrl, showable, type ArtSummary } from './aic';
 
 const a = (id: number, artist: string | null, pd = true, img: string | null = 'img'): ArtSummary => ({
   id,
@@ -53,5 +53,18 @@ describe('씨앗 난수', () => {
     const xs = [a(), a(), a()];
     expect([b(), b(), b()]).toEqual(xs);
     expect(xs.every((x) => x >= 0 && x < 1)).toBe(true);
+  });
+});
+
+describe('앱 안의 시카고 작품 주소', () => {
+  it('미리 만든 a.html 이 받는 /a?id=<번호> 를 씁니다', () => {
+    expect(aicPath(27992)).toBe('/a?id=27992');
+    expect(parseAicId('27992')).toBe(27992);
+    for (const bad of [null, undefined, '', '0', '-1', '1.5', 'abc', '1e3', '12345678901']) expect(parseAicId(bad)).toBeNull();
+  });
+  it('앱 코드는 미리 만들지 않는 /a/<번호> 주소로 링크하지 않습니다', () => {
+    const sources = import.meta.glob(['./*.ts', './*.tsx', '!./*.test.ts', '!./*.test.tsx'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+    const found = Object.entries(sources).filter(([, src]) => /[`'"]\/a\/\$\{|to=["']\/a\//.test(src)).map(([file]) => file);
+    expect(found).toEqual([]);
   });
 });

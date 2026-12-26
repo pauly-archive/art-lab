@@ -49,6 +49,19 @@ export const imageUrl = (imageId: string, width: 843 | 400 = 843) => `${IIIF}/${
 
 export const artworkPage = (id: number) => `https://www.artic.edu/artworks/${id}`;
 
+/**
+ * 앱 안의 시카고 작품 상세 주소. 번호는 검색할 때마다 달라 미리 html 을 만들 수 없으므로 /a/<번호> 가 아니라 a.html 이 받는 /a?id=<번호> 를 씁니다.
+ * GitHub Pages 는 미리 만들지 않은 /a/<번호> 에 404 상태로 404.html 을 주어 링크 점검이 실패로 봅니다. 예전 주소는 앱이 새 주소로 옮깁니다.
+ */
+export const aicPath = (id: number) => `/a?id=${id}`;
+
+/** 주소의 작품 번호를 읽습니다. 양의 정수가 아니면 null 입니다 */
+export function parseAicId(raw: string | null | undefined): number | null {
+  if (!raw || !/^\d{1,9}$/.test(raw)) return null;
+  const n = Number(raw);
+  return n > 0 ? n : null;
+}
+
 /** 보여 줄 수 있는 작품만 남깁니다: 공개 도메인이고 이미지가 있는 것 */
 export function showable<T extends ArtSummary>(list: T[]): T[] {
   return list.filter((a) => a.is_public_domain && !!a.image_id);

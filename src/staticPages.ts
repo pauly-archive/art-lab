@@ -27,7 +27,9 @@ export function routePages(): Record<string, string[]> {
   return {
     '/museum/:museumItemId': Object.values(MUSEUM_FILES).flatMap((f) => f.items.filter(isItem).map((x) => `museum/${x.id}`)),
     '/aic': ['aic'],
-    // 시카고 미술관 API 에서 그때그때 찾는 작품입니다
+    // 시카고 미술관 API 에서 그때그때 찾는 작품은 a.html 이 받는 /a?id=<번호> 로 엽니다
+    '/a': ['a'],
+    // 예전 주소. 앱이 /a?id=<번호> 로 옮기며 미리 만들 수 없습니다
     '/a/:id': [],
     '/favorites': ['favorites'],
     '/journal': ['journal'],

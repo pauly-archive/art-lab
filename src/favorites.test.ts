@@ -44,7 +44,7 @@ describe('즐겨찾기 목록', () => {
     expect(same.favId).toBe(7);
     expect(same.saved?.id).toBe('aic-7');
     expect(same.link).toBe('/museum/aic-7');
-    expect(works.find((w) => w.key === 'aic-9')?.link).toBe('/a/9');
+    expect(works.find((w) => w.key === 'aic-9')?.link).toBe('/a?id=9');
     expect(works.find((w) => w.key === 'aic-9')?.museum).toBe('시카고 미술관');
   });
 

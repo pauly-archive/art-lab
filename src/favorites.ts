@@ -5,6 +5,7 @@
  */
 import { isArrayOf, isNum, isObj, isStr } from './store';
 import { museumPath, type Saved } from './catalogue';
+import { aicPath } from './aic';
 import type { Fav } from './records';
 
 /** 즐겨찾기 목록의 한 작품. 시카고 작품 검색 즐겨찾기는 둘러보기와 같은 키 aic-<번호> 를 씁니다 */
@@ -52,7 +53,7 @@ export function buildWorks(favs: Fav[], saved: Saved[]): Work[] {
     }
     works.set(key, {
       key, title: f.title, artist: f.artist, date: f.date, museum: AIC_MUSEUM, type: '작품',
-      link: `/a/${f.id}`, note: '', favId: f.id, saved: null, addedAt: addedAtOf(f), age: i, year: parseYear(f.date),
+      link: aicPath(f.id), note: '', favId: f.id, saved: null, addedAt: addedAtOf(f), age: i, year: parseYear(f.date),
     });
   });
   return [...works.values()];
