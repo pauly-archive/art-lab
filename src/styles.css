@@ -31,7 +31,7 @@
   --role-added: #ca8a04;
   --playing: #fde047;
   --ok: #15803d;
-  --bad: #dc2626;
+  --bad: #b91c1c;
   --playing-dark-key: #a16207;
 
   /* 태그 색: 채도를 낮춘 자연색. 배경과 글자 한 쌍씩 쓴다. */
@@ -207,6 +207,7 @@ body {
   }
 
   .chip[aria-pressed='true'],
+  .chip[aria-checked='true'],
   .chip[aria-selected='true'] {
     @apply border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-fg)];
   }
@@ -224,8 +225,9 @@ body {
     @apply mb-1 block text-xs font-medium text-[var(--fg-muted)];
   }
 
+  /* 글 안의 링크는 색만으로 구분하지 않도록 늘 밑줄을 긋습니다 */
   .link {
-    @apply text-[var(--accent)] underline-offset-2 hover:underline;
+    @apply text-[var(--accent)] underline underline-offset-2 hover:decoration-2;
   }
 
   .table-ml {

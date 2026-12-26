@@ -62,7 +62,7 @@ export function App() {
         <Route path="/storage" element={<StoragePage />} />
         <Route path="/sync" element={<Navigate to="/login" replace />} />
         <Route path="/about" element={<About />} />
-        <Route path="*" element={<p className="muted">없는 화면입니다. <TextLink to="/">둘러보기로</TextLink></p>} />
+        <Route path="*" element={<PageHeader title="없는 화면입니다" desc={<>주소를 다시 확인해 주세요. <TextLink to="/">둘러보기로</TextLink></>} />} />
       </Routes>
     </Layout>
   );

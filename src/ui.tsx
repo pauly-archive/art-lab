@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { KeyboardEvent, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 
 export function cn(...parts: (string | false | null | undefined)[]): string {
@@ -44,15 +44,28 @@ export function Segmented<T extends string | number>({
   label?: string;
   size?: 'sm' | 'md';
 }) {
+  // 라디오 묶음이라 Tab 으로는 고른 항목 하나에만 닿고 화살표 키로 옮겨 고릅니다
+  const enabled = options.filter((o) => !o.disabled);
+  const focusable = enabled.some((o) => o.value === value) ? value : enabled[0]?.value;
+  const onKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
+    const step = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+    if (!step || !enabled.length) return;
+    e.preventDefault();
+    const at = enabled.findIndex((o) => o.value === value);
+    const next = enabled[(at + step + enabled.length) % enabled.length]!;
+    onChange(next.value);
+    const buttons = [...e.currentTarget.querySelectorAll<HTMLButtonElement>('button:not([disabled])')];
+    buttons[enabled.indexOf(next)]?.focus();
+  };
   return (
-    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap gap-1">
+    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap gap-1" onKeyDown={onKeyDown}>
       {options.map((o) => (
         <button
           key={String(o.value)}
           type="button"
           role="radio"
           aria-checked={o.value === value}
-          aria-pressed={o.value === value}
+          tabIndex={o.value === focusable ? 0 : -1}
           title={o.title}
           disabled={o.disabled}
           className={cn('chip', size === 'sm' && 'min-h-7 px-1.5 text-xs', o.disabled && 'opacity-40')}
