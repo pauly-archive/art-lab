@@ -2,6 +2,7 @@
   "app": "art-lab",
   "routes": [
     "",
+    "a",
     "about",
     "aic",
     "favorites",
