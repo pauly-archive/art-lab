@@ -145,7 +145,7 @@ function SyncSection() {
         )}
       </div>
       {error ? <p className="mt-2 text-sm text-[var(--bad)]">{error}</p> : null}
-      <p className="faint mt-2 text-xs">로그인은 이 탭에서만 유지되고 로그인한 뒤 1시간이 지나면 끝납니다. 남은 시간은 Google 이 준 토큰의 만료 시각으로 셉니다.</p>
+      <p className="faint mt-2 text-xs">이 브라우저에서 최대 30일간 로그인을 유지합니다. 로그아웃하면 연결된 앱에서 함께 로그아웃합니다.</p>
     </Section>
   );
 }
