@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:58:53.948422+00:00",
+  "updatedAt": "2026-12-29T03:00:37.895673+00:00",
   "items": [
     {
       "id": "cma-94979",
@@ -46389,6 +46389,4996 @@
       "date": "c. 1760–70",
       "image": "https://openaccess-cdn.clevelandart.org/2013.350/2013.350_web.jpg",
       "url": "https://clevelandart.org/art/2013.350",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95503",
+      "museum": "클리블랜드 미술관",
+      "title": "Kerchief (tensifa)",
+      "artist": "",
+      "date": "1700–1899",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1238/1916.1238_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1238",
+      "type": "작품"
+    },
+    {
+      "id": "cma-99630",
+      "museum": "클리블랜드 미술관",
+      "title": "Ornament from a Garment",
+      "artist": "",
+      "date": "400s–600s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1919.21/1919.21_web.jpg",
+      "url": "https://clevelandart.org/art/1919.21",
+      "type": "작품"
+    },
+    {
+      "id": "cma-103820",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of Mademoiselle Marie-Anne Adelaide Le Normand",
+      "artist": "François Dumont (French, 1751–1831)",
+      "date": "c. 1793",
+      "image": "https://openaccess-cdn.clevelandart.org/1921.911/1921.911_web.jpg",
+      "url": "https://clevelandart.org/art/1921.911",
+      "type": "작품"
+    },
+    {
+      "id": "cma-103961",
+      "museum": "클리블랜드 미술관",
+      "title": "Triumph of Bacchus",
+      "artist": "Georg Pencz (German, c. 1500–1550)",
+      "date": "c. 1539",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.151/1922.151_web.jpg",
+      "url": "https://clevelandart.org/art/1922.151",
+      "type": "작품"
+    },
+    {
+      "id": "cma-105105",
+      "museum": "클리블랜드 미술관",
+      "title": "The Garden",
+      "artist": "James McNeill Whistler (American, 1834–1903)",
+      "date": "1879–80",
+      "image": "https://openaccess-cdn.clevelandart.org/1923.31/1923.31_web.jpg",
+      "url": "https://clevelandart.org/art/1923.31",
+      "type": "작품"
+    },
+    {
+      "id": "cma-107873",
+      "museum": "클리블랜드 미술관",
+      "title": "Border of a Shawl",
+      "artist": "",
+      "date": "c. 1825–30",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.500/1925.500_web.jpg",
+      "url": "https://clevelandart.org/art/1925.500",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108386",
+      "museum": "클리블랜드 미술관",
+      "title": "The Large Passion:  The Crucifixion",
+      "artist": "Albrecht Dürer (German, 1471–1528)",
+      "date": "c. 1497–1500",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.118/1926.118_web.jpg",
+      "url": "https://clevelandart.org/art/1926.118",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108556",
+      "museum": "클리블랜드 미술관",
+      "title": "Bacchanal with a Wine Vat",
+      "artist": "Andrea Mantegna (Italian, about 1431–1506)",
+      "date": "1470–80",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.260/1926.260_web.jpg",
+      "url": "https://clevelandart.org/art/1926.260",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109003",
+      "museum": "클리블랜드 미술관",
+      "title": "Ox Team, Oporto",
+      "artist": "Orville Houghton Peets (American, 1884–1968)",
+      "date": "c. 1926",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.175/1927.175_web.jpg",
+      "url": "https://clevelandart.org/art/1927.175",
+      "type": "작품"
+    },
+    {
+      "id": "cma-110905",
+      "museum": "클리블랜드 미술관",
+      "title": "History of a Picture No. 1: Before the Jury",
+      "artist": "Frank Wilcox (American, 1887–1964)",
+      "date": "c. 1929",
+      "image": "https://openaccess-cdn.clevelandart.org/1929.422/1929.422_web.jpg",
+      "url": "https://clevelandart.org/art/1929.422",
+      "type": "작품"
+    },
+    {
+      "id": "cma-114729",
+      "museum": "클리블랜드 미술관",
+      "title": "Fragment of a Shawl Border",
+      "artist": "",
+      "date": "c. 1815–25",
+      "image": "https://openaccess-cdn.clevelandart.org/1934.330/1934.330_web.jpg",
+      "url": "https://clevelandart.org/art/1934.330",
+      "type": "작품"
+    },
+    {
+      "id": "cma-118411",
+      "museum": "클리블랜드 미술관",
+      "title": "The Nativity",
+      "artist": "Martin Schongauer (German, c. 1450–1491)",
+      "date": "1470–75",
+      "image": "https://openaccess-cdn.clevelandart.org/1939.448/1939.448_web.jpg",
+      "url": "https://clevelandart.org/art/1939.448",
+      "type": "작품"
+    },
+    {
+      "id": "cma-118914",
+      "museum": "클리블랜드 미술관",
+      "title": "Evening Thou Bringest All",
+      "artist": "Henry Fuseli (Swiss, 1741–1825), Philipp H. André (German, active London 1800–1805)",
+      "date": "1803",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.1113/1940.1113_web.jpg",
+      "url": "https://clevelandart.org/art/1940.1113",
+      "type": "작품"
+    },
+    {
+      "id": "cma-120879",
+      "museum": "클리블랜드 미술관",
+      "title": "Decanter Stand",
+      "artist": "Paul Storr (British, 1771–1844), Rundell, Bridge and Rundell (British, 1797–1834)",
+      "date": "1814",
+      "image": "https://openaccess-cdn.clevelandart.org/1941.599/1941.599_web.jpg",
+      "url": "https://clevelandart.org/art/1941.599",
+      "type": "작품"
+    },
+    {
+      "id": "cma-121901",
+      "museum": "클리블랜드 미술관",
+      "title": "Ink Cake with Architectural Design",
+      "artist": "",
+      "date": "1736–95",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.212/1942.212_web.jpg",
+      "url": "https://clevelandart.org/art/1942.212",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124012",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of Emperor Alamgir (Aurangzeb)",
+      "artist": "",
+      "date": "c. 1700",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.498/1944.498_web.jpg",
+      "url": "https://clevelandart.org/art/1944.498",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125553",
+      "museum": "클리블랜드 미술관",
+      "title": "The Crucifixion with Four Angels",
+      "artist": "Martin Schongauer (German, c. 1450–1491)",
+      "date": "c. 1475",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.483/1947.483_web.jpg",
+      "url": "https://clevelandart.org/art/1947.483",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125562",
+      "museum": "클리블랜드 미술관",
+      "title": "Vajrasattva",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.494/1947.494_web.jpg",
+      "url": "https://clevelandart.org/art/1947.494",
+      "type": "작품"
+    },
+    {
+      "id": "cma-129164",
+      "museum": "클리블랜드 미술관",
+      "title": "The Pastry Shop",
+      "artist": "Édouard Vuillard (French, 1868–1940), Auguste Clot (French, 1858–1936), Ambroise Vollard (French, 1867–1939)",
+      "date": "1899",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.65.11/1951.65.11_web.jpg",
+      "url": "https://clevelandart.org/art/1951.65.11",
+      "type": "작품"
+    },
+    {
+      "id": "cma-129167",
+      "museum": "클리블랜드 미술관",
+      "title": "The Game of Checkers",
+      "artist": "Édouard Vuillard (French, 1868–1940), Auguste Clot (French, 1858–1936), Ambroise Vollard (French, 1867–1939)",
+      "date": "1899",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.65.2/1951.65.2_web.jpg",
+      "url": "https://clevelandart.org/art/1951.65.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-129168",
+      "museum": "클리블랜드 미술관",
+      "title": "The Avenue",
+      "artist": "Édouard Vuillard (French, 1868–1940), Auguste Clot (French, 1858–1936), Ambroise Vollard (French, 1867–1939)",
+      "date": "1899",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.65.3/1951.65.3_web.jpg",
+      "url": "https://clevelandart.org/art/1951.65.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-129173",
+      "museum": "클리블랜드 미술관",
+      "title": "Interior with Pink Wallpaper III",
+      "artist": "Édouard Vuillard (French, 1868–1940), Auguste Clot (French, 1858–1936), Ambroise Vollard (French, 1867–1939)",
+      "date": "1899",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.65.8/1951.65.8_web.jpg",
+      "url": "https://clevelandart.org/art/1951.65.8",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130334",
+      "museum": "클리블랜드 미술관",
+      "title": "The Archangel Michael Piercing the Dragon",
+      "artist": "Martin Schongauer (German, c. 1450–1491)",
+      "date": "c. 1475",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.99/1952.99_web.jpg",
+      "url": "https://clevelandart.org/art/1952.99",
+      "type": "작품"
+    },
+    {
+      "id": "cma-132090",
+      "museum": "클리블랜드 미술관",
+      "title": "The Green Dragon",
+      "artist": "Arthur Rackham (British, 1867–1939)",
+      "date": "1910",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.652/1954.652_web.jpg",
+      "url": "https://clevelandart.org/art/1954.652",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136929",
+      "museum": "클리블랜드 미술관",
+      "title": "Gorget (Rei Miro)",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.406/1961.406_web.jpg",
+      "url": "https://clevelandart.org/art/1961.406",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137316",
+      "museum": "클리블랜드 미술관",
+      "title": "Gold Weight (abrammuo): Geometric Form",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.244/1962.244_web.jpg",
+      "url": "https://clevelandart.org/art/1962.244",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137561",
+      "museum": "클리블랜드 미술관",
+      "title": "The lion returns to his territory and sees the monkey conversing with the lynx, from a Tuti-nama (Tales of a Parrot): Twenty-ninth Night",
+      "artist": "",
+      "date": "c. 1560",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.279.194.b/1962.279.194.b_web.jpg",
+      "url": "https://clevelandart.org/art/1962.279.194.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140197",
+      "museum": "클리블랜드 미술관",
+      "title": "Lohan (Arhat) Holding a Peach; Lohan (Arhat) Holding a Fu Dog",
+      "artist": "",
+      "date": "1662–1722",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.191/1964.191_web.jpg",
+      "url": "https://clevelandart.org/art/1964.191",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140198",
+      "museum": "클리블랜드 미술관",
+      "title": "Lohan (Arhat) Holding a Peach",
+      "artist": "",
+      "date": "1662–1722",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.191.1/1964.191.1_web.jpg",
+      "url": "https://clevelandart.org/art/1964.191.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140199",
+      "museum": "클리블랜드 미술관",
+      "title": "Lohan (Arhat) Holding a Fu Dog",
+      "artist": "",
+      "date": "1662–1722",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.191.2/1964.191.2_web.jpg",
+      "url": "https://clevelandart.org/art/1964.191.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140321",
+      "museum": "클리블랜드 미술관",
+      "title": "Shōtoku Taishi at Sixteen",
+      "artist": "",
+      "date": "1400s-1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.278/1964.278_web.jpg",
+      "url": "https://clevelandart.org/art/1964.278",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141613",
+      "museum": "클리블랜드 미술관",
+      "title": "Wild Man",
+      "artist": "",
+      "date": "late 1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/1965.21/1965.21_web.jpg",
+      "url": "https://clevelandart.org/art/1965.21",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143770",
+      "museum": "클리블랜드 미술관",
+      "title": "Study for \"The Apotheosis of Ferdinand IV and Maria Carolina, King and Queen of Naples\" (for the Palazzo dei Regi Studi, Naples)",
+      "artist": "Pietro Bardellino (Italian, 1728–1810)",
+      "date": "c. 1781",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.208/1968.208_web.jpg",
+      "url": "https://clevelandart.org/art/1968.208",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144385",
+      "museum": "클리블랜드 미술관",
+      "title": "Noble: Henry VI in Ship with Shield of Arms (obverse); Ornamental Cross with Lis Terminals (reverse)",
+      "artist": "",
+      "date": "1422–61",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.165/1969.165_web.jpg",
+      "url": "https://clevelandart.org/art/1969.165",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144450",
+      "museum": "클리블랜드 미술관",
+      "title": "Half Pound: Elizabeth I (obverse); Crowned Shield of Arms (reverse)",
+      "artist": "",
+      "date": "1601",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.186/1969.186_web.jpg",
+      "url": "https://clevelandart.org/art/1969.186",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144480",
+      "museum": "클리블랜드 미술관",
+      "title": "Triple Unite or Three Pound Piece: Charles I (obverse); Declaration on Scroll (reverse)",
+      "artist": "",
+      "date": "1643",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.195/1969.195_web.jpg",
+      "url": "https://clevelandart.org/art/1969.195",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146023",
+      "museum": "클리블랜드 미술관",
+      "title": "Field with Young Trees in the Foreground",
+      "artist": "Piet Mondrian (Dutch, 1872–1944)",
+      "date": "c. 1907",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.220/1971.220_web.jpg",
+      "url": "https://clevelandart.org/art/1971.220",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146940",
+      "museum": "클리블랜드 미술관",
+      "title": "Shrine Figure for Sàngó",
+      "artist": "",
+      "date": "c. 1910",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.339/1972.339_web.jpg",
+      "url": "https://clevelandart.org/art/1972.339",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147904",
+      "museum": "클리블랜드 미술관",
+      "title": "At the Sea Side",
+      "artist": "James Tissot (French, 1836–1902)",
+      "date": "1880",
+      "image": "https://openaccess-cdn.clevelandart.org/1974.258/1974.258_web.jpg",
+      "url": "https://clevelandart.org/art/1974.258",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148158",
+      "museum": "클리블랜드 미술관",
+      "title": "Head",
+      "artist": "",
+      "date": "1650–1700",
+      "image": "https://openaccess-cdn.clevelandart.org/1975.157/1975.157_web.jpg",
+      "url": "https://clevelandart.org/art/1975.157",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148770",
+      "museum": "클리블랜드 미술관",
+      "title": "Birth of Mahavira, folio 40 (verso) from a Kalpa-sutra",
+      "artist": "",
+      "date": "c. 1400",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.27.b/1976.27.b_web.jpg",
+      "url": "https://clevelandart.org/art/1976.27.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150129",
+      "museum": "클리블랜드 미술관",
+      "title": "Capri",
+      "artist": "Jean Achille Benouville (French, 1815–1891)",
+      "date": "c. 1845",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.5/1980.5_web.jpg",
+      "url": "https://clevelandart.org/art/1980.5",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150677",
+      "museum": "클리블랜드 미술관",
+      "title": "Fragment of a Band or Border",
+      "artist": "",
+      "date": "late 600s–800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.110/1982.110_web.jpg",
+      "url": "https://clevelandart.org/art/1982.110",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151496",
+      "museum": "클리블랜드 미술관",
+      "title": "Snuff Box (Tabatière)",
+      "artist": "Chantilly Porcelain Factory (French)",
+      "date": "c. 1745–50",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.59/1983.59_web.jpg",
+      "url": "https://clevelandart.org/art/1983.59",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152333",
+      "museum": "클리블랜드 미술관",
+      "title": "Monkeys by a Stream",
+      "artist": "Nagasawa Rosetsu (Japanese, 1754–1799)",
+      "date": "c. 1796",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.192/1985.192_web.jpg",
+      "url": "https://clevelandart.org/art/1985.192",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152490",
+      "museum": "클리블랜드 미술관",
+      "title": "Night Rain at Karasaki, from Eight Views of Ōmi",
+      "artist": "Utagawa Hiroshige (Japanese, 1797–1858)",
+      "date": "c. 1835",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.312/1985.312_web.jpg",
+      "url": "https://clevelandart.org/art/1985.312",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152506",
+      "museum": "클리블랜드 미술관",
+      "title": "Poem by Minamoto no Muneyuki from the series One Hundred Poems by One Hundred Poets Explained by the Nurse",
+      "artist": "Katsushika Hokusai (Japanese, 1760–1849)",
+      "date": "1835–36",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.327/1985.327_web.jpg",
+      "url": "https://clevelandart.org/art/1985.327",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153786",
+      "museum": "클리블랜드 미술관",
+      "title": "Rue Saint-Lazare, Paris",
+      "artist": "Camille Pissarro (French, 1830–1903)",
+      "date": "1897",
+      "image": "https://openaccess-cdn.clevelandart.org/1987.80/1987.80_web.jpg",
+      "url": "https://clevelandart.org/art/1987.80",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154752",
+      "museum": "클리블랜드 미술관",
+      "title": "Rama, Sita, and Lakshmana in the forest",
+      "artist": "",
+      "date": "c. 1830",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.332/1989.332_web.jpg",
+      "url": "https://clevelandart.org/art/1989.332",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155550",
+      "museum": "클리블랜드 미술관",
+      "title": "Architectural Scene",
+      "artist": "",
+      "date": "200 BCE–300 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.258/1990.258_web.jpg",
+      "url": "https://clevelandart.org/art/1990.258",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155857",
+      "museum": "클리블랜드 미술관",
+      "title": "Pavilion Richelieu, Louvre, Paris",
+      "artist": "Édouard Baldus (French, 1813–1889)",
+      "date": "1856–57",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.160/1991.160_web.jpg",
+      "url": "https://clevelandart.org/art/1991.160",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156172",
+      "museum": "클리블랜드 미술관",
+      "title": "Miracle of the Dragon",
+      "artist": "",
+      "date": "1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.9/1991.9_web.jpg",
+      "url": "https://clevelandart.org/art/1991.9",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156976",
+      "museum": "클리블랜드 미술관",
+      "title": "Sketch Copy of Natural Disasters, from the Seven Fortunes and Misfortunes",
+      "artist": "",
+      "date": "after 1773",
+      "image": "https://openaccess-cdn.clevelandart.org/1993.132/1993.132_web.jpg",
+      "url": "https://clevelandart.org/art/1993.132",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157033",
+      "museum": "클리블랜드 미술관",
+      "title": "Lower Section of a Tunic",
+      "artist": "",
+      "date": "400s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1993.177/1993.177_web.jpg",
+      "url": "https://clevelandart.org/art/1993.177",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159467",
+      "museum": "클리블랜드 미술관",
+      "title": "Pont-de-Buis, on the Doufine, France",
+      "artist": "Jules DuClos (French, 1824–1879)",
+      "date": "c. 1865",
+      "image": "https://openaccess-cdn.clevelandart.org/1996.242/1996.242_web.jpg",
+      "url": "https://clevelandart.org/art/1996.242",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161862",
+      "museum": "클리블랜드 미술관",
+      "title": "The Optical Viewer",
+      "artist": "Frédéric Cazenave (French, active 1793–1843), Louis Léopold Boilly (French, 1761–1845)",
+      "date": "c. 1793",
+      "image": "https://openaccess-cdn.clevelandart.org/2001.15/2001.15_web.jpg",
+      "url": "https://clevelandart.org/art/2001.15",
+      "type": "작품"
+    },
+    {
+      "id": "cma-162328",
+      "museum": "클리블랜드 미술관",
+      "title": "Rishyashringa addresses the courtesans, from the \"Shangri\" Ramayana",
+      "artist": "",
+      "date": "c. 1700–1725",
+      "image": "https://openaccess-cdn.clevelandart.org/2002.6/2002.6_web.jpg",
+      "url": "https://clevelandart.org/art/2002.6",
+      "type": "작품"
+    },
+    {
+      "id": "cma-162901",
+      "museum": "클리블랜드 미술관",
+      "title": "The game of wolf-running in Tabriz, from an Akbar-nama (Book of Akbar)",
+      "artist": "Banavari 1 (Indian, active 1550s-1590s)",
+      "date": "c. 1595–1600",
+      "image": "https://openaccess-cdn.clevelandart.org/2003.38/2003.38_web.jpg",
+      "url": "https://clevelandart.org/art/2003.38",
+      "type": "작품"
+    },
+    {
+      "id": "cma-164420",
+      "museum": "클리블랜드 미술관",
+      "title": "Mantle or Hanging",
+      "artist": "",
+      "date": "1480–1635 (radiocarbon date, 95.4% probability)",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.5.1/2005.5.1_web.jpg",
+      "url": "https://clevelandart.org/art/2005.5.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-164423",
+      "museum": "클리블랜드 미술관",
+      "title": "Padded Hat",
+      "artist": "",
+      "date": "1460–1625 (radiocarbon date, 95.4% probability)",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.5.4/2005.5.4_web.jpg",
+      "url": "https://clevelandart.org/art/2005.5.4",
+      "type": "작품"
+    },
+    {
+      "id": "cma-164613",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Book of Hours: Ape Hunting Wild Boars (recto)",
+      "artist": "",
+      "date": "c. 1500–1510",
+      "image": "https://openaccess-cdn.clevelandart.org/2006.13.a/2006.13.a_web.jpg",
+      "url": "https://clevelandart.org/art/2006.13.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169740",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Book of Hours:  Initial D: Flight into Egypt (2 of 2 Excised Leaves)",
+      "artist": "",
+      "date": "early 1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/2011.56/2011.56_web.jpg",
+      "url": "https://clevelandart.org/art/2011.56",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170084",
+      "museum": "클리블랜드 미술관",
+      "title": "Timur distributes gifts from his grandson, the Prince of Multan, from a Zafar-nama (Book of Victories)",
+      "artist": "Shravana (Indian, active 1550s–c.1600)",
+      "date": "1598–1600",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.301/2012.301_web.jpg",
+      "url": "https://clevelandart.org/art/2012.301",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170803",
+      "museum": "클리블랜드 미술관",
+      "title": "Hulagu Khan giving a feast and dispensing favor upon the amirs and princes, from a Chingiz-nama (Book of Chingiz Khan) of the Jami al-tavarikh (Compendium of Chronicles)",
+      "artist": "Lal (Indian, active c. 1555–1600), Dharam Das (Indian, active c. 1580–1605), Padarath (Indian, active late 1500s)",
+      "date": "c. 1596–1600",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.304/2013.304_web.jpg",
+      "url": "https://clevelandart.org/art/2013.304",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170807",
+      "museum": "클리블랜드 미술관",
+      "title": "Babur receives booty and Humayun’s salute after the victory over Sultan Ibrahim in 1526, from an Akbar-nama (Book of Akbar) of Abu’l Fazl (Indian, 1551–1602)",
+      "artist": "",
+      "date": "c. 1596–1597 or 1604",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.308/2013.308_web.jpg",
+      "url": "https://clevelandart.org/art/2013.308",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170868",
+      "museum": "클리블랜드 미술관",
+      "title": "A prince celebrating Holi with palace women on a terrace at night (recto); calligraphy of a quatrain (verso)",
+      "artist": "",
+      "date": "c. 1760",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.342/2013.342_web.jpg",
+      "url": "https://clevelandart.org/art/2013.342",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170869",
+      "museum": "클리블랜드 미술관",
+      "title": "A prince celebrating Holi with palace women on a terrace at night (recto)",
+      "artist": "",
+      "date": "c. 1760",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.342.a/2013.342.a_web.jpg",
+      "url": "https://clevelandart.org/art/2013.342.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170888",
+      "museum": "클리블랜드 미술관",
+      "title": "A Night Scene of Shiva Puja (recto)",
+      "artist": "Muhammad Rizavi Hindi (Indian, active mid-1700s)",
+      "date": "c. 1760–70",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.350.a/2013.350.a_web.jpg",
+      "url": "https://clevelandart.org/art/2013.350.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171397",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Book of Hours: Sts. Geneviève, Catherine of Alexandria, and Margaret (recto) and Text (verso)",
+      "artist": "Boucicaut Master (French, Paris, active about 1410–25)",
+      "date": "c. 1415",
+      "image": "https://openaccess-cdn.clevelandart.org/2014.21/2014.21_web.jpg",
+      "url": "https://clevelandart.org/art/2014.21",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171436",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Book of Hours: The Annunciation",
+      "artist": "",
+      "date": "1470s",
+      "image": "https://openaccess-cdn.clevelandart.org/2014.24/2014.24_web.jpg",
+      "url": "https://clevelandart.org/art/2014.24",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135483",
+      "museum": "클리블랜드 미술관",
+      "title": "Ruins in a Rocky Landscape",
+      "artist": "Salvator Rosa (Italian, 1615–1673)",
+      "date": "c. 1640",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.472/1958.472_web.jpg",
+      "url": "https://clevelandart.org/art/1958.472",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97687",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Dual Heads",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.330/1917.330_web.jpg",
+      "url": "https://clevelandart.org/art/1917.330",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97689",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Dual Heads",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.332/1917.332_web.jpg",
+      "url": "https://clevelandart.org/art/1917.332",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97690",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Dual Heads",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.333/1917.333_web.jpg",
+      "url": "https://clevelandart.org/art/1917.333",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97692",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Dual Heads",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.335/1917.335_web.jpg",
+      "url": "https://clevelandart.org/art/1917.335",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98829",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Fish-Tail Design",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.508/1918.508_web.jpg",
+      "url": "https://clevelandart.org/art/1918.508",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98830",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Fish-Tail Design",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.509/1918.509_web.jpg",
+      "url": "https://clevelandart.org/art/1918.509",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98836",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Fish-Tail Design",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.514/1918.514_web.jpg",
+      "url": "https://clevelandart.org/art/1918.514",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124421",
+      "museum": "클리블랜드 미술관",
+      "title": "Peacock-shaped Hand Washing Device: Illustration from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Ibn al-Razza al-Jazari (recto)",
+      "artist": "",
+      "date": "1315",
+      "image": "https://openaccess-cdn.clevelandart.org/1945.383.a/1945.383.a_web.jpg",
+      "url": "https://clevelandart.org/art/1945.383.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136555",
+      "museum": "클리블랜드 미술관",
+      "title": "Figure of a Bird Charmer",
+      "artist": "Sèvres Porcelain Factory (French, est. 1756), Etienne-Maurice Falconet (French, 1716–1791)",
+      "date": "1764–66",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.12/1961.12_web.jpg",
+      "url": "https://clevelandart.org/art/1961.12",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136566",
+      "museum": "클리블랜드 미술관",
+      "title": "Figure of a Mischief Maker",
+      "artist": "Etienne-Maurice Falconet (French, 1716–1791), Sèvres Porcelain Factory (French, est. 1756)",
+      "date": "1766",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.13/1961.13_web.jpg",
+      "url": "https://clevelandart.org/art/1961.13",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159000",
+      "museum": "클리블랜드 미술관",
+      "title": "Head",
+      "artist": "",
+      "date": "thermoluminescence date 20–620 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.21/1995.21_web.jpg",
+      "url": "https://clevelandart.org/art/1995.21",
+      "type": "작품"
+    },
+    {
+      "id": "cma-350746",
+      "museum": "클리블랜드 미술관",
+      "title": "Study for “In the Woods, Evening”",
+      "artist": "Alexandre Séon (French, 1855–1917)",
+      "date": "1892–94",
+      "image": "https://openaccess-cdn.clevelandart.org/2019.77/2019.77_web.jpg",
+      "url": "https://clevelandart.org/art/2019.77",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97148",
+      "museum": "클리블랜드 미술관",
+      "title": "St. Francis of Assisi Receiving the Stigmata",
+      "artist": "Bicci di Lorenzo (Italian, 1373–1452)",
+      "date": "c. 1430",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.787/1916.787_web.jpg",
+      "url": "https://clevelandart.org/art/1916.787",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142478",
+      "museum": "클리블랜드 미술관",
+      "title": "Dish with Autumn Grasses and Rocks",
+      "artist": "",
+      "date": "late 1500s–early 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.24/1966.24_web.jpg",
+      "url": "https://clevelandart.org/art/1966.24",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95902",
+      "museum": "클리블랜드 미술관",
+      "title": "Pricked Spur",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1604/1916.1604_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1604",
+      "type": "작품"
+    },
+    {
+      "id": "cma-107869",
+      "museum": "클리블랜드 미술관",
+      "title": "Fragment of Striped Panel",
+      "artist": "",
+      "date": "1900",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.498/1925.498_web.jpg",
+      "url": "https://clevelandart.org/art/1925.498",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112181",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait Head Vessel",
+      "artist": "",
+      "date": "200–550 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.627/1930.627_web.jpg",
+      "url": "https://clevelandart.org/art/1930.627",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128959",
+      "museum": "클리블랜드 미술관",
+      "title": "Ear Rod",
+      "artist": "",
+      "date": "c. 700–900",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.547/1951.547_web.jpg",
+      "url": "https://clevelandart.org/art/1951.547",
+      "type": "작품"
+    },
+    {
+      "id": "cma-134946",
+      "museum": "클리블랜드 미술관",
+      "title": "Feline Mortar",
+      "artist": "",
+      "date": "700–1 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1957.494.a/1957.494.a_web.jpg",
+      "url": "https://clevelandart.org/art/1957.494.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135151",
+      "museum": "클리블랜드 미술관",
+      "title": "Nose Ornament",
+      "artist": "",
+      "date": "c. 500–200 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.182/1958.182_web.jpg",
+      "url": "https://clevelandart.org/art/1958.182",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143265",
+      "museum": "클리블랜드 미술관",
+      "title": "Cylindrical Vessel with Palace Scene",
+      "artist": "",
+      "date": "600–900",
+      "image": "https://openaccess-cdn.clevelandart.org/1967.203/1967.203_web.jpg",
+      "url": "https://clevelandart.org/art/1967.203",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144913",
+      "museum": "클리블랜드 미술관",
+      "title": "Pyx ",
+      "artist": "",
+      "date": "c.1300",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.125/1970.125_web.jpg",
+      "url": "https://clevelandart.org/art/1970.125",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148698",
+      "museum": "클리블랜드 미술관",
+      "title": "Lonely Temple in Autumn Mountains",
+      "artist": "Hoashi Kyōu (Japanese, 1810–1884)",
+      "date": "1869",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.151/1976.151_web.jpg",
+      "url": "https://clevelandart.org/art/1976.151",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156073",
+      "museum": "클리블랜드 미술관",
+      "title": "Creamer",
+      "artist": "Louis Rorimer (American, 1872–1939), Rokesley Shop (American)",
+      "date": "c. 1910",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.314.3/1991.314.3_web.jpg",
+      "url": "https://clevelandart.org/art/1991.314.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159529",
+      "museum": "클리블랜드 미술관",
+      "title": "Skull Vessel",
+      "artist": "",
+      "date": "500–900",
+      "image": "https://openaccess-cdn.clevelandart.org/1996.292/1996.292_web.jpg",
+      "url": "https://clevelandart.org/art/1996.292",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160830",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Psalter and Prayerbook: Ornamental Border with Pea Vines and a Girl Kneading Bread (recto)",
+      "artist": "",
+      "date": "c. 1524",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.136.a/1999.136.a_web.jpg",
+      "url": "https://clevelandart.org/art/1999.136.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161718",
+      "museum": "클리블랜드 미술관",
+      "title": "Silver Sculptural Project for a Large Centerpiece and Two Tureens Which Have Been Executed for His Lordship the Duke of Kingston, plate 115 from Works of Juste-Aurèle Meissonier (Oeuvre de Juste-Aurèle Meissonier)",
+      "artist": "Gabriel Huquier (French, 1695–1772), Juste-Aurèle Meissonnier (French, 1695–1750)",
+      "date": "c. 1735–37",
+      "image": "https://openaccess-cdn.clevelandart.org/2000.76/2000.76_web.jpg",
+      "url": "https://clevelandart.org/art/2000.76",
+      "type": "작품"
+    },
+    {
+      "id": "cma-164997",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Psalter: Initial D: David at the Altar on the Threshing Floor of Ornan",
+      "artist": "",
+      "date": "c. 1270–80",
+      "image": "https://openaccess-cdn.clevelandart.org/2006.8/2006.8_web.jpg",
+      "url": "https://clevelandart.org/art/2006.8",
+      "type": "작품"
+    },
+    {
+      "id": "cma-94011",
+      "museum": "클리블랜드 미술관",
+      "title": "Shawabty of Pinudjem I, High Priest of Amen and King",
+      "artist": "",
+      "date": "c. 990–969 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1914.582/1914.582_web.jpg",
+      "url": "https://clevelandart.org/art/1914.582",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128357",
+      "museum": "클리블랜드 미술관",
+      "title": "Ornament from Sitio Conte: Animal Pendant(?)",
+      "artist": "",
+      "date": "c. 400–900",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.318/1951.318_web.jpg",
+      "url": "https://clevelandart.org/art/1951.318",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135152",
+      "museum": "클리블랜드 미술관",
+      "title": "Nose Ornament",
+      "artist": "",
+      "date": "c. 500–200 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.183/1958.183_web.jpg",
+      "url": "https://clevelandart.org/art/1958.183",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154508",
+      "museum": "클리블랜드 미술관",
+      "title": "Wine Vessel (Jia)",
+      "artist": "",
+      "date": "c. 1700–1500 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.150/1989.150_web.jpg",
+      "url": "https://clevelandart.org/art/1989.150",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156076",
+      "museum": "클리블랜드 미술관",
+      "title": "Tongs",
+      "artist": "Louis Rorimer (American, 1872–1939), Rokesley Shop (American)",
+      "date": "c. 1910",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.314.6/1991.314.6_web.jpg",
+      "url": "https://clevelandart.org/art/1991.314.6",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95502",
+      "museum": "클리블랜드 미술관",
+      "title": "Headkerchief (tensifa)",
+      "artist": "",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1237/1916.1237_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1237",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95886",
+      "museum": "클리블랜드 미술관",
+      "title": "Rowel Spur",
+      "artist": "",
+      "date": "c. 1700",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1568/1916.1568_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1568",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97900",
+      "museum": "클리블랜드 미술관",
+      "title": "Presentation Bowl",
+      "artist": "",
+      "date": "1900–1905",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.499/1917.499_web.jpg",
+      "url": "https://clevelandart.org/art/1917.499",
+      "type": "작품"
+    },
+    {
+      "id": "cma-99663",
+      "museum": "클리블랜드 미술관",
+      "title": "Apple Tree",
+      "artist": "Frank Wilcox (American, 1887–1964)",
+      "date": "c. 1918",
+      "image": "https://openaccess-cdn.clevelandart.org/1919.241/1919.241_web.jpg",
+      "url": "https://clevelandart.org/art/1919.241",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109531",
+      "museum": "클리블랜드 미술관",
+      "title": "Melon-shaped Wine Ewer",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.173/1928.173_web.jpg",
+      "url": "https://clevelandart.org/art/1928.173",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109532",
+      "museum": "클리블랜드 미술관",
+      "title": "Melon-shaped Wine Ewer",
+      "artist": "",
+      "date": "1100s-1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.173.a/1928.173.a_web.jpg",
+      "url": "https://clevelandart.org/art/1928.173.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109533",
+      "museum": "클리블랜드 미술관",
+      "title": "Melon-shaped Wine Ewer (lid)",
+      "artist": "",
+      "date": "1100s-1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.173.b/1928.173.b_web.jpg",
+      "url": "https://clevelandart.org/art/1928.173.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-117658",
+      "museum": "클리블랜드 미술관",
+      "title": "Bottom cover, from a Manuscript of the Perfection of Wisdom in Eight Thousand Lines (Ashtasahasrika Prajnaparamita-sutra)",
+      "artist": "",
+      "date": "Sunday, September 14, 1119 (year 239 of the Newar Samvat in the month of Ashvina)",
+      "image": "https://openaccess-cdn.clevelandart.org/1938.301.189.b/1938.301.189.b_web.jpg",
+      "url": "https://clevelandart.org/art/1938.301.189.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-120846",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Woman",
+      "artist": "John I Smart (British, 1741–1811)",
+      "date": "c. 1772",
+      "image": "https://openaccess-cdn.clevelandart.org/1941.569/1941.569_web.jpg",
+      "url": "https://clevelandart.org/art/1941.569",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123968",
+      "museum": "클리블랜드 미술관",
+      "title": "Luster Bowl with Ibex",
+      "artist": "",
+      "date": "1000s",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.477/1944.477_web.jpg",
+      "url": "https://clevelandart.org/art/1944.477",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124774",
+      "museum": "클리블랜드 미술관",
+      "title": "Fragmentary roundel with eagle in gold ground",
+      "artist": "",
+      "date": "1000s",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.258/1946.258_web.jpg",
+      "url": "https://clevelandart.org/art/1946.258",
+      "type": "작품"
+    },
+    {
+      "id": "cma-126365",
+      "museum": "클리블랜드 미술관",
+      "title": "Figure of Pantalone",
+      "artist": "Mennecy Factory (French), Mennecy- Villeroy Factory (French)",
+      "date": "c. 1755",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.54/1948.54_web.jpg",
+      "url": "https://clevelandart.org/art/1948.54",
+      "type": "작품"
+    },
+    {
+      "id": "cma-127732",
+      "museum": "클리블랜드 미술관",
+      "title": "Bifolio from a Gradual:  Initial (G) with Christ, the Virgin, and Apostles and Initial (O) (recto); Music and Text (verso)",
+      "artist": "",
+      "date": "c. 1300",
+      "image": "https://openaccess-cdn.clevelandart.org/1950.391/1950.391_web.jpg",
+      "url": "https://clevelandart.org/art/1950.391",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130365",
+      "museum": "클리블랜드 미술관",
+      "title": "The birth of Rama and his brothers, from Chapter 17 of the Bala Kanda (Book of Childhood) of the Adhyatma Ramayana (Rama's Journey of the Supreme Spirit) from the Brahmanda Purana (Ancient Scripture of the Cosmic Egg)",
+      "artist": "",
+      "date": "c. 1820–30",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.13/1953.13_web.jpg",
+      "url": "https://clevelandart.org/art/1953.13",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138445",
+      "museum": "클리블랜드 미술관",
+      "title": "Pair of Potpourri Vases with Covers",
+      "artist": "Saint Cloud Porcelain Factory (French)",
+      "date": "c. 1740–60",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.360/1962.360_web.jpg",
+      "url": "https://clevelandart.org/art/1962.360",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140230",
+      "museum": "클리블랜드 미술관",
+      "title": "Dish with Bird on Fruit Tree Branch",
+      "artist": "",
+      "date": "1662–1722",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.213.2/1964.213.2_web.jpg",
+      "url": "https://clevelandart.org/art/1964.213.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141284",
+      "museum": "클리블랜드 미술관",
+      "title": "Bowl",
+      "artist": "Mennecy Factory (French), Mennecy- Villeroy Factory (French)",
+      "date": "c. 1765",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.509/1964.509_web.jpg",
+      "url": "https://clevelandart.org/art/1964.509",
+      "type": "작품"
+    },
+    {
+      "id": "cma-141286",
+      "museum": "클리블랜드 미술관",
+      "title": "Cane Handle (Poignée de canne)",
+      "artist": "Saint Cloud Porcelain Factory (French)",
+      "date": "c.1700–1720",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.510/1964.510_web.jpg",
+      "url": "https://clevelandart.org/art/1964.510",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143826",
+      "museum": "클리블랜드 미술관",
+      "title": "Fragment with falconer riding a bull in a rondel",
+      "artist": "",
+      "date": "1000s–1100s (radiocarbon date, 95% probability)",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.246/1968.246_web.jpg",
+      "url": "https://clevelandart.org/art/1968.246",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144287",
+      "museum": "클리블랜드 미술관",
+      "title": "Writing Box (Suzuribako) with Pine, Camellia, and Bamboo",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.124/1969.124_web.jpg",
+      "url": "https://clevelandart.org/art/1969.124",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144288",
+      "museum": "클리블랜드 미술관",
+      "title": "Writing Box (Suzuribako) with Design of Pine, Camellia, and Bamboo (base)",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.124.a/1969.124.a_web.jpg",
+      "url": "https://clevelandart.org/art/1969.124.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144289",
+      "museum": "클리블랜드 미술관",
+      "title": "Writing Box (Suzuribako) with Design of Pine, Camellia, and Bamboo (lid)",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.124.b/1969.124.b_web.jpg",
+      "url": "https://clevelandart.org/art/1969.124.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144345",
+      "museum": "클리블랜드 미술관",
+      "title": "Cunobeline Stater: Tablet on Wreath (reverse); Two Horses and Wheel (reverse)",
+      "artist": "",
+      "date": "c. 10–40 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.152/1969.152_web.jpg",
+      "url": "https://clevelandart.org/art/1969.152",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144453",
+      "museum": "클리블랜드 미술관",
+      "title": "Half Pound: Elizabeth I (obverse); Crowned Shield of Arms (reverse)",
+      "artist": "",
+      "date": "1558–1560",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.187/1969.187_web.jpg",
+      "url": "https://clevelandart.org/art/1969.187",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144839",
+      "museum": "클리블랜드 미술관",
+      "title": "Male Atlantean figure",
+      "artist": "",
+      "date": "c. 300 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.64/1969.64_web.jpg",
+      "url": "https://clevelandart.org/art/1969.64",
+      "type": "작품"
+    },
+    {
+      "id": "cma-145831",
+      "museum": "클리블랜드 미술관",
+      "title": "Genealogical text, folio 167 (verso) from a Kalpa-sutra and Story of Kalakacharya",
+      "artist": "",
+      "date": "1278",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.126.b/1971.126.b_web.jpg",
+      "url": "https://clevelandart.org/art/1971.126.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147018",
+      "museum": "클리블랜드 미술관",
+      "title": "Bust of a Chinese",
+      "artist": "Jean-Baptiste Carpeaux (French, 1827–1875)",
+      "date": "1867–68",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.49/1972.49_web.jpg",
+      "url": "https://clevelandart.org/art/1972.49",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147506",
+      "museum": "클리블랜드 미술관",
+      "title": "Tiered Court Scene",
+      "artist": "Chitarman II (Indian, c. 1680–с. 1750)",
+      "date": "c. 1735",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.237/1973.237_web.jpg",
+      "url": "https://clevelandart.org/art/1973.237",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148384",
+      "museum": "클리블랜드 미술관",
+      "title": "Scholar Watching the Waterfall",
+      "artist": "Luo Ping (Chinese, 1733–1799)",
+      "date": "1764",
+      "image": "https://openaccess-cdn.clevelandart.org/1975.95/1975.95_web.jpg",
+      "url": "https://clevelandart.org/art/1975.95",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149419",
+      "museum": "클리블랜드 미술관",
+      "title": "Maharao Kishor Singh II of Kota (r. 1819–28) Worshiping Krishna as Brij Rajji",
+      "artist": "",
+      "date": "c. 1825",
+      "image": "https://openaccess-cdn.clevelandart.org/1978.71/1978.71_web.jpg",
+      "url": "https://clevelandart.org/art/1978.71",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150722",
+      "museum": "클리블랜드 미술관",
+      "title": "Heraldic Lion",
+      "artist": "",
+      "date": "900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.146/1982.146_web.jpg",
+      "url": "https://clevelandart.org/art/1982.146",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151341",
+      "museum": "클리블랜드 미술관",
+      "title": "Beaker",
+      "artist": "",
+      "date": "c. 800–1370",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.189/1983.189_web.jpg",
+      "url": "https://clevelandart.org/art/1983.189",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151533",
+      "museum": "클리블랜드 미술관",
+      "title": "Crouching Dwarf Musician",
+      "artist": "",
+      "date": "200–100 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.79/1983.79_web.jpg",
+      "url": "https://clevelandart.org/art/1983.79",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152549",
+      "museum": "클리블랜드 미술관",
+      "title": "Willows",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.365/1985.365_web.jpg",
+      "url": "https://clevelandart.org/art/1985.365",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155098",
+      "museum": "클리블랜드 미술관",
+      "title": "Short-necked Storage Jar",
+      "artist": "",
+      "date": "300s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.88/1989.88_web.jpg",
+      "url": "https://clevelandart.org/art/1989.88",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155396",
+      "museum": "클리블랜드 미술관",
+      "title": "Burial Urn with Cover",
+      "artist": "",
+      "date": "300s–500s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.131/1990.131_web.jpg",
+      "url": "https://clevelandart.org/art/1990.131",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155397",
+      "museum": "클리블랜드 미술관",
+      "title": "Burial Urn with Cover",
+      "artist": "",
+      "date": "300s–500s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.131.a/1990.131.a_web.jpg",
+      "url": "https://clevelandart.org/art/1990.131.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155398",
+      "museum": "클리블랜드 미술관",
+      "title": "Burial Urn with Cover (lid)",
+      "artist": "",
+      "date": "300s–500s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.131.b/1990.131.b_web.jpg",
+      "url": "https://clevelandart.org/art/1990.131.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155803",
+      "museum": "클리블랜드 미술관",
+      "title": "Snuff Bottle with European Figures",
+      "artist": "",
+      "date": "1736–95",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.126/1991.126_web.jpg",
+      "url": "https://clevelandart.org/art/1991.126",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157123",
+      "museum": "클리블랜드 미술관",
+      "title": "Textile with Palmettes",
+      "artist": "",
+      "date": "1200s–1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1993.253/1993.253_web.jpg",
+      "url": "https://clevelandart.org/art/1993.253",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159182",
+      "museum": "클리블랜드 미술관",
+      "title": "Lobed Mirror with a Tortoise Knob, Musician, and Phoenix",
+      "artist": "",
+      "date": "late 700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.369/1995.369_web.jpg",
+      "url": "https://clevelandart.org/art/1995.369",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160120",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Man",
+      "artist": "John I Smart (British, 1741–1811)",
+      "date": "c. 1775",
+      "image": "https://openaccess-cdn.clevelandart.org/1997.81/1997.81_web.jpg",
+      "url": "https://clevelandart.org/art/1997.81",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160121",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Woman",
+      "artist": "John I Smart (British, 1741–1811)",
+      "date": "c. 1775",
+      "image": "https://openaccess-cdn.clevelandart.org/1997.82/1997.82_web.jpg",
+      "url": "https://clevelandart.org/art/1997.82",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160460",
+      "museum": "클리블랜드 미술관",
+      "title": "Calligraphy (reverse)",
+      "artist": "",
+      "date": "late 1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1998.286.b/1998.286.b_web.jpg",
+      "url": "https://clevelandart.org/art/1998.286.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-162538",
+      "museum": "클리블랜드 미술관",
+      "title": "Adjoining Leaves from a Book of Hours: Penitential Psalms and King David in Prayer (2 of 3 Excised Leaves)",
+      "artist": "Noël Bellemare (French, d. 1546), The 1520s Hours Workshop (French)",
+      "date": "c. 1530–35",
+      "image": "https://openaccess-cdn.clevelandart.org/2003.174/2003.174_web.jpg",
+      "url": "https://clevelandart.org/art/2003.174",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163143",
+      "museum": "클리블랜드 미술관",
+      "title": "Album of Daoist and Buddhist Themes: Search the Mountain: Leaf 43",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/2004.1.43/2004.1.43_web.jpg",
+      "url": "https://clevelandart.org/art/2004.1.43",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163670",
+      "museum": "클리블랜드 미술관",
+      "title": "Simeon Kneels in Front of Mary and Jesus after Recognizing Them (folio 40 recto), from a Mirror of Holiness (Mir’at al-quds) of Father Jerome Xavier",
+      "artist": "",
+      "date": "1602–4",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.145.40.a/2005.145.40.a_web.jpg",
+      "url": "https://clevelandart.org/art/2005.145.40.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-166198",
+      "museum": "클리블랜드 미술관",
+      "title": "Virgin and Child",
+      "artist": "Anna Maria Carew (British), Anthony van Dyck (Flemish, 1599–1641)",
+      "date": "c. 1662",
+      "image": "https://openaccess-cdn.clevelandart.org/2008.148/2008.148_web.jpg",
+      "url": "https://clevelandart.org/art/2008.148",
+      "type": "작품"
+    },
+    {
+      "id": "cma-166637",
+      "museum": "클리블랜드 미술관",
+      "title": "Joan of Arc",
+      "artist": "Ernest Meissonier (French, 1815–1891)",
+      "date": "c. 1889",
+      "image": "https://openaccess-cdn.clevelandart.org/2008.358/2008.358_web.jpg",
+      "url": "https://clevelandart.org/art/2008.358",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169748",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Book of Hours: St. Barbara (2 of 2 Excised Leaves)",
+      "artist": "Master of Jacques de Luxembourg (French)",
+      "date": "c. 1465",
+      "image": "https://openaccess-cdn.clevelandart.org/2011.63/2011.63_web.jpg",
+      "url": "https://clevelandart.org/art/2011.63",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170796",
+      "museum": "클리블랜드 미술관",
+      "title": "Layla and Majnun in the wilderness with animals, from a Khamsa (Quintet) of Amir Khusrau Dihlavi",
+      "artist": "Sanwalah (Indian, active c. 1580–1600)",
+      "date": "c. 1590–1600",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.301/2013.301_web.jpg",
+      "url": "https://clevelandart.org/art/2013.301",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170880",
+      "museum": "클리블랜드 미술관",
+      "title": "Court Lady Pouring Wine (recto); Calligraphy of Lyrical Quatrains (verso)",
+      "artist": "",
+      "date": "c. 1760; borders mid-1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.348/2013.348_web.jpg",
+      "url": "https://clevelandart.org/art/2013.348",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170881",
+      "museum": "클리블랜드 미술관",
+      "title": "Court Lady Pouring Wine (recto)",
+      "artist": "Muhammad Rizavi Hindi (Indian, active mid-1700s)",
+      "date": "c. 1760",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.348.a/2013.348.a_web.jpg",
+      "url": "https://clevelandart.org/art/2013.348.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170883",
+      "museum": "클리블랜드 미술관",
+      "title": "Court lady singing and playing the vina",
+      "artist": "Muhammad Rizavi Hindi (Indian, active mid-1700s)",
+      "date": "c. 1760",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.349/2013.349_web.jpg",
+      "url": "https://clevelandart.org/art/2013.349",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170884",
+      "museum": "클리블랜드 미술관",
+      "title": "Court lady singing and playing the vina (recto)",
+      "artist": "Muhammad Rizavi Hindi (Indian, active mid-1700s)",
+      "date": "c. 1760",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.349.a/2013.349.a_web.jpg",
+      "url": "https://clevelandart.org/art/2013.349.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171076",
+      "museum": "클리블랜드 미술관",
+      "title": "Woman's Skirt",
+      "artist": "",
+      "date": "late 1800s–about 1906–12",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.5/2013.5_web.jpg",
+      "url": "https://clevelandart.org/art/2013.5",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314368",
+      "museum": "클리블랜드 미술관",
+      "title": "Enthroned Rama and Sita receive homage from their monkey and bear Allies, from the Yuddha Kanda (Book of the War) of a Ramayana (Rama’s Journey)",
+      "artist": "",
+      "date": "c. 1765",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.117/2018.117_web.jpg",
+      "url": "https://clevelandart.org/art/2018.117",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314369",
+      "museum": "클리블랜드 미술관",
+      "title": "Krishna Playing with the Gopis in the Yamuna",
+      "artist": "",
+      "date": "c. 1770",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.118/2018.118_web.jpg",
+      "url": "https://clevelandart.org/art/2018.118",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314476",
+      "museum": "클리블랜드 미술관",
+      "title": "Shvetambara Jain Teacher Giving Instruction",
+      "artist": "Sahib Ram (Indian, active 1745–1803)",
+      "date": "c. 1750–60",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.171/2018.171_web.jpg",
+      "url": "https://clevelandart.org/art/2018.171",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314507",
+      "museum": "클리블랜드 미술관",
+      "title": "Diagrams of the Universe: The Two-and-a-Half Continents, the Universe in the Shape of a Person, and the Seven Levels of Hell",
+      "artist": "",
+      "date": "1613",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.201/2018.201_web.jpg",
+      "url": "https://clevelandart.org/art/2018.201",
+      "type": "작품"
+    },
+    {
+      "id": "cma-296866",
+      "museum": "클리블랜드 미술관",
+      "title": "Dance staff for Èṣù (Ògò Èlẹ́gba)",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.34/2018.34_web.jpg",
+      "url": "https://clevelandart.org/art/2018.34",
+      "type": "작품"
+    },
+    {
+      "id": "cma-311692",
+      "museum": "클리블랜드 미술관",
+      "title": "Meiping Vase with carved Dragon Motif",
+      "artist": "",
+      "date": "1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.189/2020.189_web.jpg",
+      "url": "https://clevelandart.org/art/2020.189",
+      "type": "작품"
+    },
+    {
+      "id": "cma-387679",
+      "museum": "클리블랜드 미술관",
+      "title": "Bidri Hookah Bowl with Roses",
+      "artist": "",
+      "date": "c. 1650s",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.207/2020.207_web.jpg",
+      "url": "https://clevelandart.org/art/2020.207",
+      "type": "작품"
+    },
+    {
+      "id": "cma-394516",
+      "museum": "클리블랜드 미술관",
+      "title": "Poems and Pictures of the Eight Views of Xiao-Xiang",
+      "artist": "Unkoku Tōgan (Japanese, 1547–1618), Inkei Gentetsu (Japanese, 1562–1612)",
+      "date": "1605–12",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.258/2020.258_web.jpg",
+      "url": "https://clevelandart.org/art/2020.258",
+      "type": "작품"
+    },
+    {
+      "id": "cma-299437",
+      "museum": "클리블랜드 미술관",
+      "title": "Vase with Peonies",
+      "artist": "Seifū Yohei III (Japanese, 1851–1914)",
+      "date": "1900–1914",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.198/2022.198_web.jpg",
+      "url": "https://clevelandart.org/art/2022.198",
+      "type": "작품"
+    },
+    {
+      "id": "cma-703436",
+      "museum": "클리블랜드 미술관",
+      "title": "Sewing near the Window",
+      "artist": "Berthe Morisot (French, 1841–1895)",
+      "date": "about 1885",
+      "image": "https://openaccess-cdn.clevelandart.org/2025.209/2025.209_web.jpg",
+      "url": "https://clevelandart.org/art/2025.209",
+      "type": "작품"
+    },
+    {
+      "id": "cma-104149",
+      "museum": "클리블랜드 미술관",
+      "title": "Plaque from a Portable Altar: Christ and the Apostles",
+      "artist": "",
+      "date": "1050–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.307.a/1922.307.a_web.jpg",
+      "url": "https://clevelandart.org/art/1922.307.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-104150",
+      "museum": "클리블랜드 미술관",
+      "title": "Plaque from a Portable Altar Showing Christ and the Apostles",
+      "artist": "",
+      "date": "1050–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.307.b/1922.307.b_web.jpg",
+      "url": "https://clevelandart.org/art/1922.307.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-104151",
+      "museum": "클리블랜드 미술관",
+      "title": "Plaque from a Portable Altar Showing Christ and the Apostles",
+      "artist": "",
+      "date": "1050–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.307.c/1922.307.c_web.jpg",
+      "url": "https://clevelandart.org/art/1922.307.c",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112318",
+      "museum": "클리블랜드 미술관",
+      "title": "The So-called Horn of Saint Blaise",
+      "artist": "",
+      "date": "1100–1200",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.740/1930.740_web.jpg",
+      "url": "https://clevelandart.org/art/1930.740",
+      "type": "작품"
+    },
+    {
+      "id": "cma-119461",
+      "museum": "클리블랜드 미술관",
+      "title": "Chasse",
+      "artist": "",
+      "date": "c. 1225–50",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.347/1940.347_web.jpg",
+      "url": "https://clevelandart.org/art/1940.347",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122378",
+      "museum": "클리블랜드 미술관",
+      "title": "Pair of Lotus Petal Vases",
+      "artist": "",
+      "date": "1662–1722",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.668/1942.668_web.jpg",
+      "url": "https://clevelandart.org/art/1942.668",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135012",
+      "museum": "클리블랜드 미술관",
+      "title": "Incense Burner",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1957.63/1957.63_web.jpg",
+      "url": "https://clevelandart.org/art/1957.63",
+      "type": "작품"
+    },
+    {
+      "id": "cma-139493",
+      "museum": "클리블랜드 미술관",
+      "title": "The Immaculate Conception",
+      "artist": "Ignaz Günther (German, 1725–1775)",
+      "date": "c. 1770",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.294/1963.294_web.jpg",
+      "url": "https://clevelandart.org/art/1963.294",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147424",
+      "museum": "클리블랜드 미술관",
+      "title": "Hercules and the Hydra",
+      "artist": "",
+      "date": "late 1500s-early 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.167/1973.167_web.jpg",
+      "url": "https://clevelandart.org/art/1973.167",
+      "type": "작품"
+    },
+    {
+      "id": "cma-126142",
+      "museum": "클리블랜드 미술관",
+      "title": "Reclining Figure",
+      "artist": "",
+      "date": "300–600 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.355/1948.355_web.jpg",
+      "url": "https://clevelandart.org/art/1948.355",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137153",
+      "museum": "클리블랜드 미술관",
+      "title": "The Meeting of Christ with Martha and Mary after the Death of Lazarus",
+      "artist": "Rembrandt van Rijn (Dutch, 1606–1669)",
+      "date": "c. 1662–65",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.116/1962.116_web.jpg",
+      "url": "https://clevelandart.org/art/1962.116",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97711",
+      "museum": "클리블랜드 미술관",
+      "title": "Pitcher with Inlaid Figure and Willow Design",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.356/1917.356_web.jpg",
+      "url": "https://clevelandart.org/art/1917.356",
+      "type": "작품"
+    },
+    {
+      "id": "cma-102584",
+      "museum": "클리블랜드 미술관",
+      "title": "Body Guard (Brigandine)",
+      "artist": "",
+      "date": "c. 1500–1525",
+      "image": "https://openaccess-cdn.clevelandart.org/1921.1250/1921.1250_web.jpg",
+      "url": "https://clevelandart.org/art/1921.1250",
+      "type": "작품"
+    },
+    {
+      "id": "cma-106012",
+      "museum": "클리블랜드 미술관",
+      "title": "Spoon with Fish-Tail Design",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.134/1924.134_web.jpg",
+      "url": "https://clevelandart.org/art/1924.134",
+      "type": "작품"
+    },
+    {
+      "id": "cma-106350",
+      "museum": "클리블랜드 미술관",
+      "title": "Tarocchi",
+      "artist": "Master of the E-Series Tarocchi (Italian, active 1460s)",
+      "date": "before 1467",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.432/1924.432_web.jpg",
+      "url": "https://clevelandart.org/art/1924.432",
+      "type": "작품"
+    },
+    {
+      "id": "cma-106855",
+      "museum": "클리블랜드 미술관",
+      "title": "Black-Figure Neck-Amphora (Storage Vessel): Animal Friezes",
+      "artist": "St. Louis Painter (Etruscan, active at Vulci, c. 600–580 BCE)",
+      "date": "c. 600–580 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.872/1924.872_web.jpg",
+      "url": "https://clevelandart.org/art/1924.872",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148394",
+      "museum": "클리블랜드 미술관",
+      "title": "Flask with Inlaid Lotus Design",
+      "artist": "",
+      "date": "1200s–1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1975.99/1975.99_web.jpg",
+      "url": "https://clevelandart.org/art/1975.99",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153411",
+      "museum": "클리블랜드 미술관",
+      "title": "Alms Bowl with Celestial Design",
+      "artist": "",
+      "date": "early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.94/1986.94_web.jpg",
+      "url": "https://clevelandart.org/art/1986.94",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161328",
+      "museum": "클리블랜드 미술관",
+      "title": "Bottle with a Flattened Side",
+      "artist": "",
+      "date": "700s–800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.92/1999.92_web.jpg",
+      "url": "https://clevelandart.org/art/1999.92",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95873",
+      "museum": "클리블랜드 미술관",
+      "title": "Armet à Rondelle",
+      "artist": "",
+      "date": "c. 1460–75",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1551/1916.1551_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1551",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95931",
+      "museum": "클리블랜드 미술관",
+      "title": "Close Helmet in Maximilian Style",
+      "artist": "",
+      "date": "c. 1510–30",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1651/1916.1651_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1651",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95991",
+      "museum": "클리블랜드 미술관",
+      "title": "Cranequin",
+      "artist": "",
+      "date": "c. 1580",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1728/1916.1728_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1728",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97027",
+      "museum": "클리블랜드 미술관",
+      "title": "Powder Flask",
+      "artist": "",
+      "date": "c. 1550–1580",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.676/1916.676_web.jpg",
+      "url": "https://clevelandart.org/art/1916.676",
+      "type": "작품"
+    },
+    {
+      "id": "cma-97040",
+      "museum": "클리블랜드 미술관",
+      "title": "Rapier",
+      "artist": "Federico Picinino (Italian)",
+      "date": "c.1625–50",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.695/1916.695_web.jpg",
+      "url": "https://clevelandart.org/art/1916.695",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125332",
+      "museum": "클리블랜드 미술관",
+      "title": "Vase",
+      "artist": "Meissen Porcelain Factory (German, est. c. 1710)",
+      "date": "c. 1710–1715",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.285/1947.285_web.jpg",
+      "url": "https://clevelandart.org/art/1947.285",
+      "type": "작품"
+    },
+    {
+      "id": "cma-145396",
+      "museum": "클리블랜드 미술관",
+      "title": "Bull Calf Polemount",
+      "artist": "",
+      "date": "c. 2700 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.61/1970.61_web.jpg",
+      "url": "https://clevelandart.org/art/1970.61",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155055",
+      "museum": "클리블랜드 미술관",
+      "title": "Watchtower",
+      "artist": "",
+      "date": "25–220 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.71/1989.71_web.jpg",
+      "url": "https://clevelandart.org/art/1989.71",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157245",
+      "museum": "클리블랜드 미술관",
+      "title": "Two Artisans",
+      "artist": "",
+      "date": "250–600 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.12/1994.12_web.jpg",
+      "url": "https://clevelandart.org/art/1994.12",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157570",
+      "museum": "클리블랜드 미술관",
+      "title": "Spacer in the Form of a Corinthian Column",
+      "artist": "",
+      "date": "324–26 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.98.3/1994.98.3_web.jpg",
+      "url": "https://clevelandart.org/art/1994.98.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-94068",
+      "museum": "클리블랜드 미술관",
+      "title": "Vessel in the Form of an Ostrich Egg",
+      "artist": "",
+      "date": "c. 1540–1296 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1914.620/1914.620_web.jpg",
+      "url": "https://clevelandart.org/art/1914.620",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95934",
+      "museum": "클리블랜드 미술관",
+      "title": "Parrying Dagger",
+      "artist": "",
+      "date": "c. 1580–1610",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1657/1916.1657_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1657",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95956",
+      "museum": "클리블랜드 미술관",
+      "title": "Dagger",
+      "artist": "",
+      "date": "early 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1696/1916.1696_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1696",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96026",
+      "museum": "클리블랜드 미술관",
+      "title": "Crossbow Bolt",
+      "artist": "",
+      "date": "1500s–1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1760/1916.1760_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1760",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96027",
+      "museum": "클리블랜드 미술관",
+      "title": "Crossbow Bolt",
+      "artist": "",
+      "date": "1500s–1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1761/1916.1761_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1761",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96726",
+      "museum": "클리블랜드 미술관",
+      "title": "Powder Flask",
+      "artist": "",
+      "date": "c. 1570",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.452/1916.452_web.jpg",
+      "url": "https://clevelandart.org/art/1916.452",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96868",
+      "museum": "클리블랜드 미술관",
+      "title": "Powder Flask",
+      "artist": "",
+      "date": "c. 1620–1650",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.57/1916.57_web.jpg",
+      "url": "https://clevelandart.org/art/1916.57",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96892",
+      "museum": "클리블랜드 미술관",
+      "title": "Powder Flask",
+      "artist": "",
+      "date": "1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.59/1916.59_web.jpg",
+      "url": "https://clevelandart.org/art/1916.59",
+      "type": "작품"
+    },
+    {
+      "id": "cma-119154",
+      "museum": "클리블랜드 미술관",
+      "title": "Plate: Diana and Acteon",
+      "artist": "Maestro Giorgio Andreoli (Italian, 1465?–1553)",
+      "date": "1522",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.13/1940.13_web.jpg",
+      "url": "https://clevelandart.org/art/1940.13",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122512",
+      "museum": "클리블랜드 미술관",
+      "title": "Cat",
+      "artist": "",
+      "date": "664–30 BCE OR 664–330 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_web.jpg",
+      "url": "https://clevelandart.org/art/1942.776",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137222",
+      "museum": "클리블랜드 미술관",
+      "title": "Walking Buddha",
+      "artist": "",
+      "date": "700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.167/1962.167_web.jpg",
+      "url": "https://clevelandart.org/art/1962.167",
+      "type": "작품"
+    },
+    {
+      "id": "cma-139700",
+      "museum": "클리블랜드 미술관",
+      "title": "Engaged Capital with a Supporting (Caryatidal) Figure Flanked by Lions",
+      "artist": "",
+      "date": "c. 1125–1150",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.477/1963.477_web.jpg",
+      "url": "https://clevelandart.org/art/1963.477",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140456",
+      "museum": "클리블랜드 미술관",
+      "title": "Leopard d'Or of Edward III of England ",
+      "artist": "",
+      "date": "1327–1377",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.373/1964.373_web.jpg",
+      "url": "https://clevelandart.org/art/1964.373",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143169",
+      "museum": "클리블랜드 미술관",
+      "title": "Shiva Saint: Manikkavachakar",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1967.148/1967.148_web.jpg",
+      "url": "https://clevelandart.org/art/1967.148",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146717",
+      "museum": "클리블랜드 미술관",
+      "title": "Lid with Combat between a Man and a Lion",
+      "artist": "",
+      "date": "c. 200s–300s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.164/1972.164_web.jpg",
+      "url": "https://clevelandart.org/art/1972.164",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147014",
+      "museum": "클리블랜드 미술관",
+      "title": "Temple Relief of a Deity",
+      "artist": "",
+      "date": "360–246 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.45/1972.45_web.jpg",
+      "url": "https://clevelandart.org/art/1972.45",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147544",
+      "museum": "클리블랜드 미술관",
+      "title": "The \"Apostles\" Pyx (Box)",
+      "artist": "Triptych Group",
+      "date": "c. 980–1010",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.4/1973.4_web.jpg",
+      "url": "https://clevelandart.org/art/1973.4",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148829",
+      "museum": "클리블랜드 미술관",
+      "title": "Reliquary Box",
+      "artist": "",
+      "date": "200–400 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.71.a/1976.71.a_web.jpg",
+      "url": "https://clevelandart.org/art/1976.71.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148830",
+      "museum": "클리블랜드 미술관",
+      "title": "Reliquary Box (lid)",
+      "artist": "",
+      "date": "200–400 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.71.b/1976.71.b_web.jpg",
+      "url": "https://clevelandart.org/art/1976.71.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149642",
+      "museum": "클리블랜드 미술관",
+      "title": "Bacchante",
+      "artist": "Jean-Baptiste Clésinger (French, 1814–1883)",
+      "date": "1863",
+      "image": "https://openaccess-cdn.clevelandart.org/1979.38/1979.38_web.jpg",
+      "url": "https://clevelandart.org/art/1979.38",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150821",
+      "museum": "클리블랜드 미술관",
+      "title": "Elk Fawn Finial",
+      "artist": "",
+      "date": "400–200 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.2/1982.2_web.jpg",
+      "url": "https://clevelandart.org/art/1982.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153417",
+      "museum": "클리블랜드 미술관",
+      "title": "Pendant",
+      "artist": "",
+      "date": "c. 700 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1987.1/1987.1_web.jpg",
+      "url": "https://clevelandart.org/art/1987.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154706",
+      "museum": "클리블랜드 미술관",
+      "title": "Bowl with Lotus Scrolls",
+      "artist": "",
+      "date": "1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.297/1989.297_web.jpg",
+      "url": "https://clevelandart.org/art/1989.297",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154926",
+      "museum": "클리블랜드 미술관",
+      "title": "Enthroned Buddha Preaching",
+      "artist": "",
+      "date": "700s–800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.49/1989.49_web.jpg",
+      "url": "https://clevelandart.org/art/1989.49",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157569",
+      "museum": "클리블랜드 미술관",
+      "title": "Spacer in the Form of a Corinthian Column",
+      "artist": "",
+      "date": "324–26 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.98.2/1994.98.2_web.jpg",
+      "url": "https://clevelandart.org/art/1994.98.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161430",
+      "museum": "클리블랜드 미술관",
+      "title": "Fibulae",
+      "artist": "",
+      "date": "500s-600s",
+      "image": "https://openaccess-cdn.clevelandart.org/2000.119.1/2000.119.1_web.jpg",
+      "url": "https://clevelandart.org/art/2000.119.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161431",
+      "museum": "클리블랜드 미술관",
+      "title": "Fibulae",
+      "artist": "",
+      "date": "500s-600s",
+      "image": "https://openaccess-cdn.clevelandart.org/2000.119.2/2000.119.2_web.jpg",
+      "url": "https://clevelandart.org/art/2000.119.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-132919",
+      "museum": "클리블랜드 미술관",
+      "title": "Album of Seasonal Landscapes",
+      "artist": "Zha Shibiao (Chinese, 1615–1698)",
+      "date": "1684",
+      "image": "https://openaccess-cdn.clevelandart.org/1955.37/1955.37_web.jpg",
+      "url": "https://clevelandart.org/art/1955.37",
+      "type": "작품"
+    },
+    {
+      "id": "cma-139831",
+      "museum": "클리블랜드 미술관",
+      "title": "Travelers in Autumn Mountains",
+      "artist": "Sheng Mou (Chinese, active c. 1310–1350)",
+      "date": "1300–50",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.589/1963.589_web.jpg",
+      "url": "https://clevelandart.org/art/1963.589",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153122",
+      "museum": "클리블랜드 미술관",
+      "title": "Grapes",
+      "artist": "",
+      "date": "1615–1868",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.13/1986.13_web.jpg",
+      "url": "https://clevelandart.org/art/1986.13",
+      "type": "작품"
+    },
+    {
+      "id": "cma-118674",
+      "museum": "클리블랜드 미술관",
+      "title": "Single Leaf Excised from an Antiphonary: Inital A[spiciens a longe] with Christ in Majesty",
+      "artist": "",
+      "date": "c. 1330–1350",
+      "image": "https://openaccess-cdn.clevelandart.org/1939.677/1939.677_web.jpg",
+      "url": "https://clevelandart.org/art/1939.677",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125226",
+      "museum": "클리블랜드 미술관",
+      "title": "Tunjos (Votive Offering Figurine)",
+      "artist": "",
+      "date": "c. 900–1550",
+      "image": "https://openaccess-cdn.clevelandart.org/1947.19/1947.19_web.jpg",
+      "url": "https://clevelandart.org/art/1947.19",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143773",
+      "museum": "클리블랜드 미술관",
+      "title": "Engaged Capital with Lions",
+      "artist": "",
+      "date": "1145–64",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.210/1968.210_web.jpg",
+      "url": "https://clevelandart.org/art/1968.210",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123238",
+      "museum": "클리블랜드 미술관",
+      "title": "Dancing Children",
+      "artist": "Gaston Lachaise (American, born France, 1882–1935)",
+      "date": "1923",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.49/1943.49_web.jpg",
+      "url": "https://clevelandart.org/art/1943.49",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140248",
+      "museum": "클리블랜드 미술관",
+      "title": "The Massacre of the Innocents (Without the Fir Tree)",
+      "artist": "Marcantonio Raimondi (Italian, 1470/82–1527/34), Raphael (Italian, 1483–1520)",
+      "date": "c. 1511–12",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.23/1964.23_web.jpg",
+      "url": "https://clevelandart.org/art/1964.23",
+      "type": "작품"
+    },
+    {
+      "id": "cma-102388",
+      "museum": "클리블랜드 미술관",
+      "title": "Book of the Dead of Hori",
+      "artist": "",
+      "date": "c. 1069–945 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1921.1032/1921.1032_web.jpg",
+      "url": "https://clevelandart.org/art/1921.1032",
+      "type": "작품"
+    },
+    {
+      "id": "cma-119698",
+      "museum": "클리블랜드 미술관",
+      "title": "The Crucifixion",
+      "artist": "Matteo di Giovanni (Italian, c. 1435–1495)",
+      "date": "1470s",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.535/1940.535_web.jpg",
+      "url": "https://clevelandart.org/art/1940.535",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122380",
+      "museum": "클리블랜드 미술관",
+      "title": "Lotus Petal Vase",
+      "artist": "",
+      "date": "1662–1722",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.668.2/1942.668.2_web.jpg",
+      "url": "https://clevelandart.org/art/1942.668.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123295",
+      "museum": "클리블랜드 미술관",
+      "title": "Two-Handled \"Oak Leaf\" Drug Jar with Male and Female Portraits ",
+      "artist": "Giunta di Tugio (Italian, c. 1382–1450)",
+      "date": "1431",
+      "image": "https://openaccess-cdn.clevelandart.org/1943.54/1943.54_web.jpg",
+      "url": "https://clevelandart.org/art/1943.54",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128291",
+      "museum": "클리블랜드 미술관",
+      "title": "Mentuemhat in Ecclesiastical Dress",
+      "artist": "",
+      "date": "c. 667–647 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.280/1951.280_web.jpg",
+      "url": "https://clevelandart.org/art/1951.280",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128295",
+      "museum": "클리블랜드 미술관",
+      "title": "Men Bearing Tomb Equipment",
+      "artist": "",
+      "date": "c. 667–647 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.284/1951.284_web.jpg",
+      "url": "https://clevelandart.org/art/1951.284",
+      "type": "작품"
+    },
+    {
+      "id": "cma-131794",
+      "museum": "클리블랜드 미술관",
+      "title": "Jar (Hu)",
+      "artist": "",
+      "date": "100 BCE–100 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.370/1954.370_web.jpg",
+      "url": "https://clevelandart.org/art/1954.370",
+      "type": "작품"
+    },
+    {
+      "id": "cma-132035",
+      "museum": "클리블랜드 미술관",
+      "title": "Lamp and Stand",
+      "artist": "",
+      "date": "late 300s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.597/1954.597_web.jpg",
+      "url": "https://clevelandart.org/art/1954.597",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136938",
+      "museum": "클리블랜드 미술관",
+      "title": "Kneeling Saint",
+      "artist": "",
+      "date": "1750–1800",
+      "image": "https://openaccess-cdn.clevelandart.org/1961.414/1961.414_web.jpg",
+      "url": "https://clevelandart.org/art/1961.414",
+      "type": "작품"
+    },
+    {
+      "id": "cma-115988",
+      "museum": "클리블랜드 미술관",
+      "title": "Krishna Awaiting Radha",
+      "artist": "",
+      "date": "c. 1750–60",
+      "image": "https://openaccess-cdn.clevelandart.org/1936.685/1936.685_web.jpg",
+      "url": "https://clevelandart.org/art/1936.685",
+      "type": "작품"
+    },
+    {
+      "id": "cma-128458",
+      "museum": "클리블랜드 미술관",
+      "title": "Taira no Kanemori of the Thirty-Six Poetic Immortals",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.397/1951.397_web.jpg",
+      "url": "https://clevelandart.org/art/1951.397",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140267",
+      "museum": "클리블랜드 미술관",
+      "title": "A Pair of Peafowl",
+      "artist": "Lin Liang (Chinese, 1416–1480)",
+      "date": "late 1400s-early 1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.242/1964.242_web.jpg",
+      "url": "https://clevelandart.org/art/1964.242",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130162",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of a Woman",
+      "artist": "Giovanni Domenico Tiepolo (Italian, 1727–1804)",
+      "date": "1762–70",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.541/1952.541_web.jpg",
+      "url": "https://clevelandart.org/art/1952.541",
+      "type": "작품"
+    },
+    {
+      "id": "cma-94894",
+      "museum": "클리블랜드 미술관",
+      "title": "Comb (cisakulo)",
+      "artist": "",
+      "date": "mid- to late 1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1915.453/1915.453_web.jpg",
+      "url": "https://clevelandart.org/art/1915.453",
+      "type": "작품"
+    },
+    {
+      "id": "cma-94963",
+      "museum": "클리블랜드 미술관",
+      "title": "Luster Wall Tile with a Couple",
+      "artist": "",
+      "date": "1266",
+      "image": "https://openaccess-cdn.clevelandart.org/1915.524/1915.524_web.jpg",
+      "url": "https://clevelandart.org/art/1915.524",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95291",
+      "museum": "클리블랜드 미술관",
+      "title": "Black-Figure Lekythos (Oil Vessel): Komos (Revel)",
+      "artist": "The Group of Cleveland 16.1061 (name vase)",
+      "date": "c. 500 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1061/1916.1061_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1061",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98052",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower-Shaped Mirror",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.678/1917.678_web.jpg",
+      "url": "https://clevelandart.org/art/1917.678",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98053",
+      "museum": "클리블랜드 미술관",
+      "title": "Bell-shaped Mirror",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1917.679/1917.679_web.jpg",
+      "url": "https://clevelandart.org/art/1917.679",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98774",
+      "museum": "클리블랜드 미술관",
+      "title": "Bowl and Saucer with Incised Lotus and Peony Design",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.455/1918.455_web.jpg",
+      "url": "https://clevelandart.org/art/1918.455",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98806",
+      "museum": "클리블랜드 미술관",
+      "title": "Bowl with Incised Parrot Design",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.482/1918.482_web.jpg",
+      "url": "https://clevelandart.org/art/1918.482",
+      "type": "작품"
+    },
+    {
+      "id": "cma-103747",
+      "museum": "클리블랜드 미술관",
+      "title": "Bowl with Inlaid Chrysanthemum and Peony Design",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1921.685/1921.685_web.jpg",
+      "url": "https://clevelandart.org/art/1921.685",
+      "type": "작품"
+    },
+    {
+      "id": "cma-106020",
+      "museum": "클리블랜드 미술관",
+      "title": "Pair of Chopsticks",
+      "artist": "",
+      "date": "918–1392",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.141/1924.141_web.jpg",
+      "url": "https://clevelandart.org/art/1924.141",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149110",
+      "museum": "클리블랜드 미술관",
+      "title": "Rider",
+      "artist": "",
+      "date": "c. 400–375 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.41/1977.41_web.jpg",
+      "url": "https://clevelandart.org/art/1977.41",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149148",
+      "museum": "클리블랜드 미술관",
+      "title": "Effigy of an Abbot",
+      "artist": "",
+      "date": "c. 1225",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.71/1977.71_web.jpg",
+      "url": "https://clevelandart.org/art/1977.71",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153399",
+      "museum": "클리블랜드 미술관",
+      "title": "Bowl with White-slip Decorations",
+      "artist": "",
+      "date": "1500s–1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.83/1986.83_web.jpg",
+      "url": "https://clevelandart.org/art/1986.83",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160116",
+      "museum": "클리블랜드 미술관",
+      "title": "Lidded Jar with Four Horn Lugs",
+      "artist": "",
+      "date": "200s–400s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1997.8/1997.8_web.jpg",
+      "url": "https://clevelandart.org/art/1997.8",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160528",
+      "museum": "클리블랜드 미술관",
+      "title": "Bird Sleeping on a Plum Tree",
+      "artist": "Yang Ki-hun (Seuk-Eun) (Korean, 1843–1919?)",
+      "date": "early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1998.31/1998.31_web.jpg",
+      "url": "https://clevelandart.org/art/1998.31",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161267",
+      "museum": "클리블랜드 미술관",
+      "title": "Wine Flask with Plum and Bamboo Design",
+      "artist": "",
+      "date": "1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.44/1999.44_web.jpg",
+      "url": "https://clevelandart.org/art/1999.44",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163106",
+      "museum": "클리블랜드 미술관",
+      "title": "Album of Daoist and Buddhist Themes: Procession of Daoist Deities: Leaf 1",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/2004.1.1/2004.1.1_web.jpg",
+      "url": "https://clevelandart.org/art/2004.1.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171079",
+      "museum": "클리블랜드 미술관",
+      "title": "Ceremonial Ladle (Wunkirmian or Wakemia)",
+      "artist": "",
+      "date": "possibly late 1800s or early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.52/2013.52_web.jpg",
+      "url": "https://clevelandart.org/art/2013.52",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171607",
+      "museum": "클리블랜드 미술관",
+      "title": "Royal Round Tent made for Muhammad Shah (Roof)",
+      "artist": "",
+      "date": "1834–48",
+      "image": "https://openaccess-cdn.clevelandart.org/2014.388.1/2014.388.1_web.jpg",
+      "url": "https://clevelandart.org/art/2014.388.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171608",
+      "museum": "클리블랜드 미술관",
+      "title": "Royal Round Tent made for Muhammad Shah (wall panel with three design units)",
+      "artist": "",
+      "date": "1834–48",
+      "image": "https://openaccess-cdn.clevelandart.org/2014.388.2/2014.388.2_web.jpg",
+      "url": "https://clevelandart.org/art/2014.388.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171609",
+      "museum": "클리블랜드 미술관",
+      "title": "Royal Round Tent made for Muhammad Shah (wall panel with one design unit)",
+      "artist": "",
+      "date": "1834–48",
+      "image": "https://openaccess-cdn.clevelandart.org/2014.388.3/2014.388.3_web.jpg",
+      "url": "https://clevelandart.org/art/2014.388.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-171610",
+      "museum": "클리블랜드 미술관",
+      "title": "Royal Round Tent made for Muhammad Shah (wall panel with three design units)",
+      "artist": "",
+      "date": "1834–48",
+      "image": "https://openaccess-cdn.clevelandart.org/2014.388.4/2014.388.4_web.jpg",
+      "url": "https://clevelandart.org/art/2014.388.4",
+      "type": "작품"
+    },
+    {
+      "id": "cma-370563",
+      "museum": "클리블랜드 미술관",
+      "title": "Youth Playing a Lyre to a Maiden by a Fountain",
+      "artist": "Carl Wilhelm I Kolbe (German, 1757–1835)",
+      "date": "1803",
+      "image": "https://openaccess-cdn.clevelandart.org/2019.243/2019.243_web.jpg",
+      "url": "https://clevelandart.org/art/2019.243",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137331",
+      "museum": "클리블랜드 미술관",
+      "title": "Landscape with a Church by a Torrent\r\n",
+      "artist": "Jacob van Ruisdael (Dutch, 1628/29–1682)",
+      "date": "c. 1670",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.256/1962.256_web.jpg",
+      "url": "https://clevelandart.org/art/1962.256",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95651",
+      "museum": "클리블랜드 미술관",
+      "title": "Curtain",
+      "artist": "",
+      "date": "1600s–1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1361/1916.1361_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1361",
+      "type": "작품"
+    },
+    {
+      "id": "cma-106856",
+      "museum": "클리블랜드 미술관",
+      "title": "Black-Figure Kotyle (Drinking Cup): Animal Friezes",
+      "artist": "Shoe Lane Painter (Greek, early-mid 1900s)",
+      "date": "600s–500s BCE, with modern painting and incision",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.873/1924.873_web.jpg",
+      "url": "https://clevelandart.org/art/1924.873",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108870",
+      "museum": "클리블랜드 미술관",
+      "title": "Corinthian Helmet",
+      "artist": "",
+      "date": "500–475 BCE or modern (before 1926)",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.54/1926.54_web.jpg",
+      "url": "https://clevelandart.org/art/1926.54",
+      "type": "작품"
+    },
+    {
+      "id": "cma-111603",
+      "museum": "클리블랜드 미술관",
+      "title": "Clio",
+      "artist": "Kálmán Kubinyi (American, 1906–1973)",
+      "date": "c. 1930",
+      "image": "https://openaccess-cdn.clevelandart.org/1930.169/1930.169_web.jpg",
+      "url": "https://clevelandart.org/art/1930.169",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125929",
+      "museum": "클리블랜드 미술관",
+      "title": "The Costermonger",
+      "artist": "Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot",
+      "date": "1899",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.156.8/1948.156.8_web.jpg",
+      "url": "https://clevelandart.org/art/1948.156.8",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135082",
+      "museum": "클리블랜드 미술관",
+      "title": "Snuff Box (Tabatière)",
+      "artist": "Francois Guillaume Tiron (French)",
+      "date": "1756–57",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.125/1958.125_web.jpg",
+      "url": "https://clevelandart.org/art/1958.125",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137458",
+      "museum": "클리블랜드 미술관",
+      "title": "The suitors take the devotee’s daughter out of her tomb after breaking it open, when the physician discovers she is still alive, from a Tuti-nama (Tales of a Parrot): Twentieth Night",
+      "artist": "",
+      "date": "c. 1560",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.279.146.a/1962.279.146.a_web.jpg",
+      "url": "https://clevelandart.org/art/1962.279.146.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137753",
+      "museum": "클리블랜드 미술관",
+      "title": "The emir slays the snake after giving it shelter, from a Tuti-nama (Tales of a Parrot): Forty-fifth Night",
+      "artist": "",
+      "date": "c. 1560",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.279.287.b/1962.279.287.b_web.jpg",
+      "url": "https://clevelandart.org/art/1962.279.287.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144323",
+      "museum": "클리블랜드 미술관",
+      "title": "Stater: Plain (obverse); Horse (reverse)",
+      "artist": "",
+      "date": "c. 57–45 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.145/1969.145_web.jpg",
+      "url": "https://clevelandart.org/art/1969.145",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144335",
+      "museum": "클리블랜드 미술관",
+      "title": "Stater: Wreath, Cloak, and Crescents (obverse); Horse and Wing Motif (reverse)",
+      "artist": "",
+      "date": "c. 60–20 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.149/1969.149_web.jpg",
+      "url": "https://clevelandart.org/art/1969.149",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144354",
+      "museum": "클리블랜드 미술관",
+      "title": "Stater: BODVOC on plain field (obverse); Horse, Wheel, and Crescent (reverse)",
+      "artist": "",
+      "date": "10 BCE–20 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.155/1969.155_web.jpg",
+      "url": "https://clevelandart.org/art/1969.155",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144506",
+      "museum": "클리블랜드 미술관",
+      "title": "Five Guineas: Anne (obverse); Shields and rose (reverse)",
+      "artist": "",
+      "date": "1703",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.203/1969.203_web.jpg",
+      "url": "https://clevelandart.org/art/1969.203",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144935",
+      "museum": "클리블랜드 미술관",
+      "title": "Box in Form of Lotus Leaf",
+      "artist": "",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.137.2.a/1970.137.2.a_web.jpg",
+      "url": "https://clevelandart.org/art/1970.137.2.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147073",
+      "museum": "클리블랜드 미술관",
+      "title": "Water Container (Mizusashi) with Riverscape (lid)",
+      "artist": "",
+      "date": "late 1500s–early 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.9.b/1972.9.b_web.jpg",
+      "url": "https://clevelandart.org/art/1972.9.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147392",
+      "museum": "클리블랜드 미술관",
+      "title": "Potter Seated with Double Gourd Vase",
+      "artist": "",
+      "date": "1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.14/1973.14_web.jpg",
+      "url": "https://clevelandart.org/art/1973.14",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149662",
+      "museum": "클리블랜드 미술관",
+      "title": "Rain-coming Pavilion by the Stone Bridge at Mt. Tiantai",
+      "artist": "Dai Xi (Chinese, 1801–1860)",
+      "date": "1848",
+      "image": "https://openaccess-cdn.clevelandart.org/1979.54/1979.54_web.jpg",
+      "url": "https://clevelandart.org/art/1979.54",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150687",
+      "museum": "클리블랜드 미술관",
+      "title": "Juggler",
+      "artist": "",
+      "date": "c. 1840",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.119/1982.119_web.jpg",
+      "url": "https://clevelandart.org/art/1982.119",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152281",
+      "museum": "클리블랜드 미술관",
+      "title": "Votive Hanging with Image of Kannon (Kannon Kakebotoke)",
+      "artist": "",
+      "date": "mid- to late 1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.16/1985.16_web.jpg",
+      "url": "https://clevelandart.org/art/1985.16",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153826",
+      "museum": "클리블랜드 미술관",
+      "title": "Aulad Tied to a Plane Tree, from a Shahnama by Firdausi",
+      "artist": "Sadiqi Bek (Iranian, 1533–1609)",
+      "date": "1575–1600",
+      "image": "https://openaccess-cdn.clevelandart.org/1988.101/1988.101_web.jpg",
+      "url": "https://clevelandart.org/art/1988.101",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154293",
+      "museum": "클리블랜드 미술관",
+      "title": "Jar",
+      "artist": "",
+      "date": "25–220 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.1/1989.1_web.jpg",
+      "url": "https://clevelandart.org/art/1989.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155446",
+      "museum": "클리블랜드 미술관",
+      "title": "Carved Vessel",
+      "artist": "",
+      "date": "c. 600–1000",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.173/1990.173_web.jpg",
+      "url": "https://clevelandart.org/art/1990.173",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159204",
+      "museum": "클리블랜드 미술관",
+      "title": "Mirror with a Pair of Phoenixes",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.389/1995.389_web.jpg",
+      "url": "https://clevelandart.org/art/1995.389",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159723",
+      "museum": "클리블랜드 미술관",
+      "title": "Pedestaled Vessel with Incised Band Design",
+      "artist": "",
+      "date": "300s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1997.10/1997.10_web.jpg",
+      "url": "https://clevelandart.org/art/1997.10",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160091",
+      "museum": "클리블랜드 미술관",
+      "title": "On the Harlem River",
+      "artist": "William Rickarby Miller (American, 1818–1893)",
+      "date": "1855",
+      "image": "https://openaccess-cdn.clevelandart.org/1997.6/1997.6_web.jpg",
+      "url": "https://clevelandart.org/art/1997.6",
+      "type": "작품"
+    },
+    {
+      "id": "cma-168428",
+      "museum": "클리블랜드 미술관",
+      "title": "Neckpiece with panel (umphapheni)",
+      "artist": "",
+      "date": "1800s–1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.207/2010.207_web.jpg",
+      "url": "https://clevelandart.org/art/2010.207",
+      "type": "작품"
+    },
+    {
+      "id": "cma-299308",
+      "museum": "클리블랜드 미술관",
+      "title": "Yang Guifei Leaving the Bath",
+      "artist": "",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/2017.65/2017.65_web.jpg",
+      "url": "https://clevelandart.org/art/2017.65",
+      "type": "작품"
+    },
+    {
+      "id": "cma-89176",
+      "museum": "클리블랜드 미술관",
+      "title": "Interior with a Screen",
+      "artist": "Édouard Vuillard (French, 1868–1940), Edward Ancourt (French, 1841–1898?), Ambroise Vollard (French, 1867–1939)",
+      "date": "c. 1893",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.159/2020.159_web.jpg",
+      "url": "https://clevelandart.org/art/2020.159",
+      "type": "작품"
+    },
+    {
+      "id": "cma-438932",
+      "museum": "클리블랜드 미술관",
+      "title": "Clock for a Garniture Set",
+      "artist": "",
+      "date": "1736–1770",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.421.1/2020.421.1_web.jpg",
+      "url": "https://clevelandart.org/art/2020.421.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-299431",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower Vase with Phoenix in Paulownia",
+      "artist": "Seifū Yohei III (Japanese, 1851–1914)",
+      "date": "1897–1914",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.199/2022.199_web.jpg",
+      "url": "https://clevelandart.org/art/2022.199",
+      "type": "작품"
+    },
+    {
+      "id": "cma-96302",
+      "museum": "클리블랜드 미술관",
+      "title": "Fragment of a Mold for Arretine Bowl",
+      "artist": "",
+      "date": "27 BCE–14 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.2010/1916.2010_web.jpg",
+      "url": "https://clevelandart.org/art/1916.2010",
+      "type": "작품"
+    },
+    {
+      "id": "cma-98685",
+      "museum": "클리블랜드 미술관",
+      "title": "Vielle à roue",
+      "artist": "Pajot of Jánzat (French)",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.378/1918.378_web.jpg",
+      "url": "https://clevelandart.org/art/1918.378",
+      "type": "작품"
+    },
+    {
+      "id": "cma-106565",
+      "museum": "클리블랜드 미술관",
+      "title": "Flats",
+      "artist": "Frank Wilcox (American, 1887–1964)",
+      "date": "c. 1923",
+      "image": "https://openaccess-cdn.clevelandart.org/1924.616/1924.616_web.jpg",
+      "url": "https://clevelandart.org/art/1924.616",
+      "type": "작품"
+    },
+    {
+      "id": "cma-107360",
+      "museum": "클리블랜드 미술관",
+      "title": "Painting from a Kalpa-sutra: Indra Praises the Embryo of Mahavira in the Womb of the Brahman Woman Devananda",
+      "artist": "",
+      "date": "c. 1450–75",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.1339/1925.1339_web.jpg",
+      "url": "https://clevelandart.org/art/1925.1339",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108538",
+      "museum": "클리블랜드 미술관",
+      "title": "Bifolio from a Book of Hours: The Crucifixion (recto), Text (verso)",
+      "artist": "",
+      "date": "c. 1435",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.244/1926.244_web.jpg",
+      "url": "https://clevelandart.org/art/1926.244",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109009",
+      "museum": "클리블랜드 미술관",
+      "title": "The Creation",
+      "artist": "Kálmán Kubinyi (American, 1906–1973)",
+      "date": "before 1927",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.180/1927.180_web.jpg",
+      "url": "https://clevelandart.org/art/1927.180",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109246",
+      "museum": "클리블랜드 미술관",
+      "title": "Dr. James Stuart; Mary Campbell Stuart",
+      "artist": "Gilbert Stuart (American, born the thirteen colonies, 1755–1828)",
+      "date": "c. 1815",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.394/1927.394_web.jpg",
+      "url": "https://clevelandart.org/art/1927.394",
+      "type": "작품"
+    },
+    {
+      "id": "cma-110369",
+      "museum": "클리블랜드 미술관",
+      "title": "Ferry Slip",
+      "artist": "Edwin Kaufman (American, 1906–1939)",
+      "date": "1927",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.91/1928.91_web.jpg",
+      "url": "https://clevelandart.org/art/1928.91",
+      "type": "작품"
+    },
+    {
+      "id": "cma-118041",
+      "museum": "클리블랜드 미술관",
+      "title": "Yusuf and Zulaykha meeting",
+      "artist": "",
+      "date": "c. 1764",
+      "image": "https://openaccess-cdn.clevelandart.org/1939.164/1939.164_web.jpg",
+      "url": "https://clevelandart.org/art/1939.164",
+      "type": "작품"
+    },
+    {
+      "id": "cma-119725",
+      "museum": "클리블랜드 미술관",
+      "title": "Interior of a Cathedral",
+      "artist": "Samuel Prout (British, 1783–1852)",
+      "date": "c. 1820s",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.560/1940.560_web.jpg",
+      "url": "https://clevelandart.org/art/1940.560",
+      "type": "작품"
+    },
+    {
+      "id": "cma-123569",
+      "museum": "클리블랜드 미술관",
+      "title": "Bottle-Shaped Vase",
+      "artist": "",
+      "date": "1796–1820",
+      "image": "https://openaccess-cdn.clevelandart.org/1944.151/1944.151_web.jpg",
+      "url": "https://clevelandart.org/art/1944.151",
+      "type": "작품"
+    },
+    {
+      "id": "cma-129214",
+      "museum": "클리블랜드 미술관",
+      "title": "Historiated Initial (A) Excised from a Gradual: Christ in Majesty with King David and Prophets",
+      "artist": "",
+      "date": "c. 1300–1340",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.107/1952.107_web.jpg",
+      "url": "https://clevelandart.org/art/1952.107",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133653",
+      "museum": "클리블랜드 미술관",
+      "title": "They Have Flown, Plate 61",
+      "artist": "Francisco de Goya (Spanish, 1746–1828)",
+      "date": "1799",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.272/1956.272_web.jpg",
+      "url": "https://clevelandart.org/art/1956.272",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137613",
+      "museum": "클리블랜드 미술관",
+      "title": "Preparation for the marriage of Mahmuda to the Young Vizier, from a Tuti-nama (Tales of a Parrot): Thirty-third Night",
+      "artist": "",
+      "date": "c. 1560",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.279.219.b/1962.279.219.b_web.jpg",
+      "url": "https://clevelandart.org/art/1962.279.219.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-137716",
+      "museum": "클리블랜드 미술관",
+      "title": "The soldier receives a garland of roses from his wife which will remain fresh as long as she is faithful, from a Tuti-nama (Tales of a Parrot): Fourth Night",
+      "artist": "",
+      "date": "c. 1560",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.279.27.a/1962.279.27.a_web.jpg",
+      "url": "https://clevelandart.org/art/1962.279.27.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138504",
+      "museum": "클리블랜드 미술관",
+      "title": "Souvenir of Seville",
+      "artist": "Charles Conder (British, 1868–1909)",
+      "date": "1905",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.398/1962.398_web.jpg",
+      "url": "https://clevelandart.org/art/1962.398",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140246",
+      "museum": "클리블랜드 미술관",
+      "title": "Low Table (kang zhuo) with Dragons in Clouds",
+      "artist": "",
+      "date": "1600s–1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.228/1964.228_web.jpg",
+      "url": "https://clevelandart.org/art/1964.228",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143929",
+      "museum": "클리블랜드 미술관",
+      "title": "Console Table Depicting Chronos, or Father Time",
+      "artist": "",
+      "date": "c. 1700",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.31/1968.31_web.jpg",
+      "url": "https://clevelandart.org/art/1968.31",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144268",
+      "museum": "클리블랜드 미술관",
+      "title": "Neck Pendant (Hei-tiki)",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.107/1969.107_web.jpg",
+      "url": "https://clevelandart.org/art/1969.107",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144317",
+      "museum": "클리블랜드 미술관",
+      "title": "Stater: Head (obverse); Horse with Victory (reverse)",
+      "artist": "",
+      "date": "c. 125–100 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.143/1969.143_web.jpg",
+      "url": "https://clevelandart.org/art/1969.143",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144320",
+      "museum": "클리블랜드 미술관",
+      "title": "Quarter Stater: Tree (obverse); Plain Field (reverse)",
+      "artist": "",
+      "date": "c. 125–20 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.144/1969.144_web.jpg",
+      "url": "https://clevelandart.org/art/1969.144",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144326",
+      "museum": "클리블랜드 미술관",
+      "title": "Verica Stater: Sunken Tablet (obverse); Horse and Rider (reverse)",
+      "artist": "",
+      "date": "c. 10–40 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.146/1969.146_web.jpg",
+      "url": "https://clevelandart.org/art/1969.146",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144329",
+      "museum": "클리블랜드 미술관",
+      "title": "Addedomaros Stater: Crescents (obverse); Horse, Branch, and Spiral Sun (reverse)",
+      "artist": "",
+      "date": "50 BCE–10 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.147/1969.147_web.jpg",
+      "url": "https://clevelandart.org/art/1969.147",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144332",
+      "museum": "클리블랜드 미술관",
+      "title": "Dubnovellaunos Stater: Wreath and Crescents (obverse); Horse with Branch (reverse)",
+      "artist": "",
+      "date": "20 BCE–10 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.148/1969.148_web.jpg",
+      "url": "https://clevelandart.org/art/1969.148",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144339",
+      "museum": "클리블랜드 미술관",
+      "title": "Tasciovanus Stater: Crossed Wreaths (obverse); Horse and Bucranium (Head of Ox) (reverse)",
+      "artist": "",
+      "date": "20 BCE–10 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.150/1969.150_web.jpg",
+      "url": "https://clevelandart.org/art/1969.150",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144342",
+      "museum": "클리블랜드 미술관",
+      "title": "Tasciovanus Stater: Wreath (obverse); Horse and Armed Rider (reverse)",
+      "artist": "",
+      "date": "c. 20 BCE–10 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.151/1969.151_web.jpg",
+      "url": "https://clevelandart.org/art/1969.151",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144348",
+      "museum": "클리블랜드 미술관",
+      "title": "Cunobeline Quarter Stater: Corn (obverse); Horse and Branch (reverse)",
+      "artist": "",
+      "date": "c. 10–40 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.153/1969.153_web.jpg",
+      "url": "https://clevelandart.org/art/1969.153",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144351",
+      "museum": "클리블랜드 미술관",
+      "title": "Catti Stater: Tree Symbol on Plain Field (obverse); Horse and Wheel (reverse)",
+      "artist": "",
+      "date": "20–45 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.154/1969.154_web.jpg",
+      "url": "https://clevelandart.org/art/1969.154",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144357",
+      "museum": "클리블랜드 미술관",
+      "title": "Stater: Three-Petal Flower (obverse); Horse and wheels (reverse)",
+      "artist": "",
+      "date": "20 BCE–10 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.156/1969.156_web.jpg",
+      "url": "https://clevelandart.org/art/1969.156",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144360",
+      "museum": "클리블랜드 미술관",
+      "title": "Stater: Wreath, Crescents, and Wheel (obverse); Horse and Diamond (reverse)",
+      "artist": "",
+      "date": "10 BCE–30 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.157/1969.157_web.jpg",
+      "url": "https://clevelandart.org/art/1969.157",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144804",
+      "museum": "클리블랜드 미술관",
+      "title": "Eight-faceted Bottle",
+      "artist": "",
+      "date": "1800s–1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.58/1969.58_web.jpg",
+      "url": "https://clevelandart.org/art/1969.58",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144933",
+      "museum": "클리블랜드 미술관",
+      "title": "Box in Form of Lotus Leaf",
+      "artist": "",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.137.1.a/1970.137.1.a_web.jpg",
+      "url": "https://clevelandart.org/art/1970.137.1.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144934",
+      "museum": "클리블랜드 미술관",
+      "title": "Box in Form of Lotus Leaf (lid)",
+      "artist": "",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.137.1.b/1970.137.1.b_web.jpg",
+      "url": "https://clevelandart.org/art/1970.137.1.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144936",
+      "museum": "클리블랜드 미술관",
+      "title": "Box in Form of Lotus Leaf (lid)",
+      "artist": "",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.137.2.b/1970.137.2.b_web.jpg",
+      "url": "https://clevelandart.org/art/1970.137.2.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147592",
+      "museum": "클리블랜드 미술관",
+      "title": "Weizheng Riding on an Ox",
+      "artist": "Yamaguchi Sekkei (Japanese, 1644–1732), Nanyuan Xingpai (Chinese, 1631–1692)",
+      "date": "1687",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.86/1973.86_web.jpg",
+      "url": "https://clevelandart.org/art/1973.86",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148360",
+      "museum": "클리블랜드 미술관",
+      "title": "Sugriva",
+      "artist": "",
+      "date": "c. 1720",
+      "image": "https://openaccess-cdn.clevelandart.org/1975.73/1975.73_web.jpg",
+      "url": "https://clevelandart.org/art/1975.73",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150051",
+      "museum": "클리블랜드 미술관",
+      "title": "Alpine Landscape:  The Handegg, Switzerland",
+      "artist": "Jean-Léon Gérôme (French, 1824–1904)",
+      "date": "1850s",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.262/1980.262_web.jpg",
+      "url": "https://clevelandart.org/art/1980.262",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150113",
+      "museum": "클리블랜드 미술관",
+      "title": "Rue du Regard",
+      "artist": "Eugène Atget (French, 1857–1927)",
+      "date": "1899",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.35/1980.35_web.jpg",
+      "url": "https://clevelandart.org/art/1980.35",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151480",
+      "museum": "클리블랜드 미술관",
+      "title": "Fujiwara no Muchimaro",
+      "artist": "",
+      "date": "1200s or 1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1983.5/1983.5_web.jpg",
+      "url": "https://clevelandart.org/art/1983.5",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151879",
+      "museum": "클리블랜드 미술관",
+      "title": "Krishna asks for sweets, from a Sursagar of Surdas (Indian, c. 1480–1580)",
+      "artist": "",
+      "date": "1705–10",
+      "image": "https://openaccess-cdn.clevelandart.org/1984.172/1984.172_web.jpg",
+      "url": "https://clevelandart.org/art/1984.172",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152164",
+      "museum": "클리블랜드 미술관",
+      "title": "Mask (mbap mteng): Elephant (aka)",
+      "artist": "",
+      "date": "early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.1082/1985.1082_web.jpg",
+      "url": "https://clevelandart.org/art/1985.1082",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152184",
+      "museum": "클리블랜드 미술관",
+      "title": "Water-Moon Kannon",
+      "artist": "Gakuō Zōkyū (Japanese, active about 1482–1514)",
+      "date": "c. 1500",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.110/1985.110_web.jpg",
+      "url": "https://clevelandart.org/art/1985.110",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152413",
+      "museum": "클리블랜드 미술관",
+      "title": "Copy of Zhai Dakun's Landscapes in the Styles of Old Masters",
+      "artist": "Tsubaki Chinzan (Japanese, 1801–1854)",
+      "date": "1847",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.251/1985.251_web.jpg",
+      "url": "https://clevelandart.org/art/1985.251",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152505",
+      "museum": "클리블랜드 미술관",
+      "title": "Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse",
+      "artist": "Katsushika Hokusai (Japanese, 1760–1849)",
+      "date": "1835–36",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.326/1985.326_web.jpg",
+      "url": "https://clevelandart.org/art/1985.326",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153386",
+      "museum": "클리블랜드 미술관",
+      "title": "Male Fertility Divinity, Possibly Shiva",
+      "artist": "",
+      "date": "c. 120–200 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1986.71/1986.71_web.jpg",
+      "url": "https://clevelandart.org/art/1986.71",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155492",
+      "museum": "클리블랜드 미술관",
+      "title": "Offering Group: Plaque with Frontal and Profile Faces",
+      "artist": "",
+      "date": "800–1200(?)",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.213/1990.213_web.jpg",
+      "url": "https://clevelandart.org/art/1990.213",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157225",
+      "museum": "클리블랜드 미술관",
+      "title": "Bust of a Woman, Seen from Behind",
+      "artist": "Adolph von Menzel (German, 1815–1905)",
+      "date": "1893",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.103/1994.103_web.jpg",
+      "url": "https://clevelandart.org/art/1994.103",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157440",
+      "museum": "클리블랜드 미술관",
+      "title": "Brocade with Soaring Phoenixes among Clouds",
+      "artist": "",
+      "date": "1100s–1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/1994.292/1994.292_web.jpg",
+      "url": "https://clevelandart.org/art/1994.292",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157644",
+      "museum": "클리블랜드 미술관",
+      "title": "Prostitute Soliciting a Fat, Ugly Man, Folio 49 (recto)",
+      "artist": "Francisco de Goya (Spanish, 1746–1828)",
+      "date": "1796–97",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.15.a/1995.15.a_web.jpg",
+      "url": "https://clevelandart.org/art/1995.15.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-157645",
+      "museum": "클리블랜드 미술관",
+      "title": "Young Woman Wringing Her Hands over a Man's Naked Body, Folio 50 (verso)",
+      "artist": "Francisco de Goya (Spanish, 1746–1828)",
+      "date": "1796–97",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.15.b/1995.15.b_web.jpg",
+      "url": "https://clevelandart.org/art/1995.15.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159178",
+      "museum": "클리블랜드 미술관",
+      "title": "Octafoil Mirror with Hunters and Prey",
+      "artist": "",
+      "date": "late 600s–early 700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1995.365/1995.365_web.jpg",
+      "url": "https://clevelandart.org/art/1995.365",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159647",
+      "museum": "클리블랜드 미술관",
+      "title": "King Dasharatha confers with Kaikeyi, from the “Shangri” Ramayana",
+      "artist": "",
+      "date": "c. 1700–1725",
+      "image": "https://openaccess-cdn.clevelandart.org/1996.361/1996.361_web.jpg",
+      "url": "https://clevelandart.org/art/1996.361",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160784",
+      "museum": "클리블랜드 미술관",
+      "title": "Matra Reinhard",
+      "artist": "Jacques-Philippe Potteau (French, 1807–1876)",
+      "date": "1868",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.114/1999.114_web.jpg",
+      "url": "https://clevelandart.org/art/1999.114",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161652",
+      "museum": "클리블랜드 미술관",
+      "title": "Stand for a Hen and Chicks Tureen",
+      "artist": "Chelsea Porcelain Factory (Britain, London, 1745–84)",
+      "date": "c. 1755",
+      "image": "https://openaccess-cdn.clevelandart.org/2000.3/2000.3_web.jpg",
+      "url": "https://clevelandart.org/art/2000.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-162146",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Book of Hours: Adam and Eve and the Fall of Man (Prefatory Miniature to the Office of the Virgin) (recto) and Text with Illustrated Border (verso) (1 of 3 Excised Leaves)",
+      "artist": "",
+      "date": "c. 1510",
+      "image": "https://openaccess-cdn.clevelandart.org/2001.79/2001.79_web.jpg",
+      "url": "https://clevelandart.org/art/2001.79",
+      "type": "작품"
+    },
+    {
+      "id": "cma-162868",
+      "museum": "클리블랜드 미술관",
+      "title": "Calligraphy in Semi-Cursive Style (xing-caoshu)",
+      "artist": "Yueshan Daozong (Chinese, 1629–1709)",
+      "date": "c. 1660–1709",
+      "image": "https://openaccess-cdn.clevelandart.org/2003.353/2003.353_web.jpg",
+      "url": "https://clevelandart.org/art/2003.353",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163146",
+      "museum": "클리블랜드 미술관",
+      "title": "Album of Daoist and Buddhist Themes: Search the Mountain: Leaf 46",
+      "artist": "",
+      "date": "1200s",
+      "image": "https://openaccess-cdn.clevelandart.org/2004.1.46/2004.1.46_web.jpg",
+      "url": "https://clevelandart.org/art/2004.1.46",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163653",
+      "museum": "클리블랜드 미술관",
+      "title": "Angels bring food to Jesus in the wilderness (folio 55 recto), from a Mirror of Holiness (Mir’at al-quds) of Father Jerome Xavier",
+      "artist": "Muhammad Sharif (Indian, active c. 1600)",
+      "date": "1602–4",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.145.55.a/2005.145.55.a_web.jpg",
+      "url": "https://clevelandart.org/art/2005.145.55.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163657",
+      "museum": "클리블랜드 미술관",
+      "title": "Jesus being awakened during a tempest on the Sea of Galilee (folio 77 recto), from a Mirror of Holiness (Mir’at al-quds) of Father Jerome Xavier",
+      "artist": "",
+      "date": "1602–4",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.145.77.a/2005.145.77.a_web.jpg",
+      "url": "https://clevelandart.org/art/2005.145.77.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-166638",
+      "museum": "클리블랜드 미술관",
+      "title": "Notre-Dame de Paris",
+      "artist": "Luc-Olivier Merson (French, 1846–1920)",
+      "date": "c. 1881",
+      "image": "https://openaccess-cdn.clevelandart.org/2008.359/2008.359_web.jpg",
+      "url": "https://clevelandart.org/art/2008.359",
+      "type": "작품"
+    },
+    {
+      "id": "cma-168755",
+      "museum": "클리블랜드 미술관",
+      "title": "Half-Figure",
+      "artist": "",
+      "date": "late 1800s–early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.457/2010.457_web.jpg",
+      "url": "https://clevelandart.org/art/2010.457",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169189",
+      "museum": "클리블랜드 미술관",
+      "title": "Tunic",
+      "artist": "",
+      "date": "1100–1532",
+      "image": "https://openaccess-cdn.clevelandart.org/2011.111.1/2011.111.1_web.jpg",
+      "url": "https://clevelandart.org/art/2011.111.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169257",
+      "museum": "클리블랜드 미술관",
+      "title": "Maharana Jagat Singh Attending the Raslila",
+      "artist": "Jai Ram (Indian, active 1710–40), Jiva (Indian, active mid-1700s)",
+      "date": "1736",
+      "image": "https://openaccess-cdn.clevelandart.org/2011.141/2011.141_web.jpg",
+      "url": "https://clevelandart.org/art/2011.141",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169741",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Book of Hours: Saint Barbara (6 of 6 Excised Leaves)",
+      "artist": "Henri d'Orquevaulx (French), Workshop",
+      "date": "c. 1420–30",
+      "image": "https://openaccess-cdn.clevelandart.org/2011.57/2011.57_web.jpg",
+      "url": "https://clevelandart.org/art/2011.57",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170222",
+      "museum": "클리블랜드 미술관",
+      "title": "Seated Zenki and Koki",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.40/2012.40_web.jpg",
+      "url": "https://clevelandart.org/art/2012.40",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170223",
+      "museum": "클리블랜드 미술관",
+      "title": "Seated Zenki",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.40.1/2012.40.1_web.jpg",
+      "url": "https://clevelandart.org/art/2012.40.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170224",
+      "museum": "클리블랜드 미술관",
+      "title": "Seated Koki",
+      "artist": "",
+      "date": "1400s",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.40.2/2012.40.2_web.jpg",
+      "url": "https://clevelandart.org/art/2012.40.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170713",
+      "museum": "클리블랜드 미술관",
+      "title": "Barnaby Rudge Helping Lead the Gordon Riots",
+      "artist": "Charles Green (British, 1840–1898)",
+      "date": "1884",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.238/2013.238_web.jpg",
+      "url": "https://clevelandart.org/art/2013.238",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170805",
+      "museum": "클리블랜드 미술관",
+      "title": "Battle of Ravana and Jatayu, from Chapters 50 and 51 of the Aranya Kanda (Book of the Forest) of Valmiki's Ramayana (Rama’s Journey); folio from the \"Burnt\" Ramayana",
+      "artist": "",
+      "date": "c. 1605",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.306/2013.306_web.jpg",
+      "url": "https://clevelandart.org/art/2013.306",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170874",
+      "museum": "클리블랜드 미술관",
+      "title": "Women bathing before an architectural panorama",
+      "artist": "Fayzullah (Indian, active c. 1730–1765)",
+      "date": "c. 1765",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.344/2013.344_web.jpg",
+      "url": "https://clevelandart.org/art/2013.344",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170875",
+      "museum": "클리블랜드 미술관",
+      "title": "Lovers and beloveds: A composite of scenes from Persian, Urdu, and Sanskrit literature",
+      "artist": "Chitarman II (Indian, c. 1680–с. 1750)",
+      "date": "c. 1735",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.345/2013.345_web.jpg",
+      "url": "https://clevelandart.org/art/2013.345",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170895",
+      "museum": "클리블랜드 미술관",
+      "title": "Vase with flower arrangement and scrollwork",
+      "artist": "",
+      "date": "c. 1750–1800",
+      "image": "https://openaccess-cdn.clevelandart.org/2013.354/2013.354_web.jpg",
+      "url": "https://clevelandart.org/art/2013.354",
+      "type": "작품"
+    },
+    {
+      "id": "cma-285876",
+      "museum": "클리블랜드 미술관",
+      "title": "Writing Box (Suzuribako) with Phoenix in Paulownia",
+      "artist": "",
+      "date": "late 1500s",
+      "image": "https://openaccess-cdn.clevelandart.org/2016.34/2016.34_web.jpg",
+      "url": "https://clevelandart.org/art/2016.34",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314236",
+      "museum": "클리블랜드 미술관",
+      "title": "Krishna celebrates Holi",
+      "artist": "",
+      "date": "c. 1770",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.104/2018.104_web.jpg",
+      "url": "https://clevelandart.org/art/2018.104",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314242",
+      "museum": "클리블랜드 미술관",
+      "title": "Heroine with attendant and a pair of deer",
+      "artist": "",
+      "date": "c. 1710–20",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.108/2018.108_web.jpg",
+      "url": "https://clevelandart.org/art/2018.108",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314247",
+      "museum": "클리블랜드 미술관",
+      "title": "Descent of the Ganges",
+      "artist": "",
+      "date": "c. 1700–1710",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.111/2018.111_web.jpg",
+      "url": "https://clevelandart.org/art/2018.111",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314365",
+      "museum": "클리블랜드 미술관",
+      "title": "The Heroine Who Waits Anxiously for Her Absent Lover: Utka Nayika",
+      "artist": "",
+      "date": "c. 1760–65",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.114/2018.114_web.jpg",
+      "url": "https://clevelandart.org/art/2018.114",
+      "type": "작품"
+    },
+    {
+      "id": "cma-313396",
+      "museum": "클리블랜드 미술관",
+      "title": "Tomb with Sphinxes and an Owl",
+      "artist": "Louis Jean Desprez (French, 1743–1804)",
+      "date": "c. 1779–84",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.207/2018.207_web.jpg",
+      "url": "https://clevelandart.org/art/2018.207",
+      "type": "작품"
+    },
+    {
+      "id": "cma-314140",
+      "museum": "클리블랜드 미술관",
+      "title": "Raja Bikram Singh of Guler smoking a hookah",
+      "artist": "",
+      "date": "c. 1678–90",
+      "image": "https://openaccess-cdn.clevelandart.org/2018.89/2018.89_web.jpg",
+      "url": "https://clevelandart.org/art/2018.89",
+      "type": "작품"
+    },
+    {
+      "id": "cma-370220",
+      "museum": "클리블랜드 미술관",
+      "title": "Dish with Landscape and Inscription",
+      "artist": "",
+      "date": "1662–1722",
+      "image": "https://openaccess-cdn.clevelandart.org/2019.176/2019.176_web.jpg",
+      "url": "https://clevelandart.org/art/2019.176",
+      "type": "작품"
+    },
+    {
+      "id": "cma-75575",
+      "museum": "클리블랜드 미술관",
+      "title": "Baluster Jar and Cover",
+      "artist": "",
+      "date": "1600–1650",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.179/2020.179_web.jpg",
+      "url": "https://clevelandart.org/art/2020.179",
+      "type": "작품"
+    },
+    {
+      "id": "cma-438933",
+      "museum": "클리블랜드 미술관",
+      "title": "Vase for a Garniture Set",
+      "artist": "",
+      "date": "1736–1770",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.421.2/2020.421.2_web.jpg",
+      "url": "https://clevelandart.org/art/2020.421.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-438934",
+      "museum": "클리블랜드 미술관",
+      "title": "Vase for a Garniture Set",
+      "artist": "",
+      "date": "1736–1770",
+      "image": "https://openaccess-cdn.clevelandart.org/2020.421.3/2020.421.3_web.jpg",
+      "url": "https://clevelandart.org/art/2020.421.3",
+      "type": "작품"
+    },
+    {
+      "id": "cma-447826",
+      "museum": "클리블랜드 미술관",
+      "title": "High-Footed Bowl with Lotus Pond",
+      "artist": "Seifū Yohei III (Japanese, 1851–1914)",
+      "date": "1887–92",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.155/2022.155_web.jpg",
+      "url": "https://clevelandart.org/art/2022.155",
+      "type": "작품"
+    },
+    {
+      "id": "cma-299436",
+      "museum": "클리블랜드 미술관",
+      "title": "Lidded Jar with Peonies",
+      "artist": "Seifū Yohei III (Japanese, 1851–1914)",
+      "date": "1897–1912",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.200/2022.200_web.jpg",
+      "url": "https://clevelandart.org/art/2022.200",
+      "type": "작품"
+    },
+    {
+      "id": "cma-299434",
+      "museum": "클리블랜드 미술관",
+      "title": "Prunus Vase with Amaranth",
+      "artist": "Seifū Yohei IV (Japanese, 1872–1951)",
+      "date": "1914–46",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.229/2022.229_web.jpg",
+      "url": "https://clevelandart.org/art/2022.229",
+      "type": "작품"
+    },
+    {
+      "id": "cma-299433",
+      "museum": "클리블랜드 미술관",
+      "title": "Bowl with Numinous Fungi and Kirin",
+      "artist": "Seifū Yohei III (Japanese, 1851–1914)",
+      "date": "1893–1900",
+      "image": "https://openaccess-cdn.clevelandart.org/2022.241/2022.241_web.jpg",
+      "url": "https://clevelandart.org/art/2022.241",
+      "type": "작품"
+    },
+    {
+      "id": "cma-540412",
+      "museum": "클리블랜드 미술관",
+      "title": "Inkstone in the Shape of a Roof Tile with Seal Script Characters",
+      "artist": "Workshop of Jian Guzhai",
+      "date": "1700s–1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/2023.50/2023.50_web.jpg",
+      "url": "https://clevelandart.org/art/2023.50",
+      "type": "작품"
+    },
+    {
+      "id": "cma-542082",
+      "museum": "클리블랜드 미술관",
+      "title": "Retreat on an Autumn Day, in Cursive Script",
+      "artist": "Zhu Yunming (Chinese, 1460–1527)",
+      "date": "1523",
+      "image": "https://openaccess-cdn.clevelandart.org/2025.192/2025.192_web.jpg",
+      "url": "https://clevelandart.org/art/2025.192",
+      "type": "작품"
+    },
+    {
+      "id": "cma-139694",
+      "museum": "클리블랜드 미술관",
+      "title": "The Virgin and Child",
+      "artist": "Lorenzo di Credi (Italian, 1459–1537)",
+      "date": "c. 1510",
+      "image": "https://openaccess-cdn.clevelandart.org/1963.472/1963.472_web.jpg",
+      "url": "https://clevelandart.org/art/1963.472",
+      "type": "작품"
+    },
+    {
+      "id": "cma-104607",
+      "museum": "클리블랜드 미술관",
+      "title": "The Passion: Christ Bearing the Cross",
+      "artist": "Martin Schongauer (German, c. 1450–1491)",
+      "date": "c. 1480",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.86/1922.86_web.jpg",
+      "url": "https://clevelandart.org/art/1922.86",
+      "type": "작품"
+    },
+    {
+      "id": "cma-105054",
+      "museum": "클리블랜드 미술관",
+      "title": "The Passion:  The Flagellation",
+      "artist": "Martin Schongauer (German, c. 1450–1491)",
+      "date": "c. 1480",
+      "image": "https://openaccess-cdn.clevelandart.org/1923.276/1923.276_web.jpg",
+      "url": "https://clevelandart.org/art/1923.276",
+      "type": "작품"
+    },
+    {
+      "id": "cma-120435",
+      "museum": "클리블랜드 미술관",
+      "title": "Prisoners on a Projecting Platform, Plate 10",
+      "artist": "Giovanni Battista Piranesi (Italian, 1720–1778)",
+      "date": "1749–50",
+      "image": "https://openaccess-cdn.clevelandart.org/1941.26.8/1941.26.8_web.jpg",
+      "url": "https://clevelandart.org/art/1941.26.8",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125851",
+      "museum": "클리블랜드 미술관",
+      "title": "Stenciled Velvet",
+      "artist": "Tiffany Studios (United States, New York, 1902–32), Dorothy Marshall Hornblower (American, 1886–1968)",
+      "date": "c. 1902–10",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.101/1948.101_web.jpg",
+      "url": "https://clevelandart.org/art/1948.101",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140319",
+      "museum": "클리블랜드 미술관",
+      "title": "Square Jar with Birds and Flowers",
+      "artist": "",
+      "date": "late 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.277.a/1964.277.a_web.jpg",
+      "url": "https://clevelandart.org/art/1964.277.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144815",
+      "museum": "클리블랜드 미술관",
+      "title": "Writing Box (Suzuribako) with Europeans",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.59/1969.59_web.jpg",
+      "url": "https://clevelandart.org/art/1969.59",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154767",
+      "museum": "클리블랜드 미술관",
+      "title": "Maharao Chattar Sal (reigned 1758–64) of Kota in a Palanquin",
+      "artist": "",
+      "date": "c. 1760",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.344/1989.344_web.jpg",
+      "url": "https://clevelandart.org/art/1989.344",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159599",
+      "museum": "클리블랜드 미술관",
+      "title": "Man on a Horse",
+      "artist": "Nadar (French, 1820–1910)",
+      "date": "c. 1860s",
+      "image": "https://openaccess-cdn.clevelandart.org/1996.336/1996.336_web.jpg",
+      "url": "https://clevelandart.org/art/1996.336",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160973",
+      "museum": "클리블랜드 미술관",
+      "title": "Child Standing on a Chair Holding Flowers, with Mother",
+      "artist": "",
+      "date": "c. 1855",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.23/1999.23_web.jpg",
+      "url": "https://clevelandart.org/art/1999.23",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170459",
+      "museum": "클리블랜드 미술관",
+      "title": "Bacchanales: The Satyr's Dance ",
+      "artist": "Jean-Honoré Fragonard (French, 1732–1806)",
+      "date": "1763",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.64.4/2012.64.4_web.jpg",
+      "url": "https://clevelandart.org/art/2012.64.4",
+      "type": "작품"
+    },
+    {
+      "id": "cma-93945",
+      "museum": "클리블랜드 미술관",
+      "title": "Lace Pillow",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1914.533/1914.533_web.jpg",
+      "url": "https://clevelandart.org/art/1914.533",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95027",
+      "museum": "클리블랜드 미술관",
+      "title": "Lectern",
+      "artist": "",
+      "date": "1707",
+      "image": "https://openaccess-cdn.clevelandart.org/1915.572/1915.572_web.jpg",
+      "url": "https://clevelandart.org/art/1915.572",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95343",
+      "museum": "클리블랜드 미술관",
+      "title": "A Low Tide Pentaptych",
+      "artist": "Utagawa Kuniyoshi (Japanese, 1797–1861)",
+      "date": "c. 1830",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1108/1916.1108_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1108",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95449",
+      "museum": "클리블랜드 미술관",
+      "title": "Pendant with Matsya (fish incarnation of Vishnu) defeating Hayagriva",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.119/1916.119_web.jpg",
+      "url": "https://clevelandart.org/art/1916.119",
+      "type": "작품"
+    },
+    {
+      "id": "cma-103935",
+      "museum": "클리블랜드 미술관",
+      "title": "Samson and Delilah",
+      "artist": "Hans Brosamer (German, c. 1500–1554)",
+      "date": "1545",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.132/1922.132_web.jpg",
+      "url": "https://clevelandart.org/art/1922.132",
+      "type": "작품"
+    },
+    {
+      "id": "cma-104013",
+      "museum": "클리블랜드 미술관",
+      "title": "Olympia",
+      "artist": "Édouard Manet (French, 1832–1883)",
+      "date": "1867",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.186/1922.186_web.jpg",
+      "url": "https://clevelandart.org/art/1922.186",
+      "type": "작품"
+    },
+    {
+      "id": "cma-104613",
+      "museum": "클리블랜드 미술관",
+      "title": "The Passion: The Agony in the Garden",
+      "artist": "Martin Schongauer (German, c. 1450–1491)",
+      "date": "c. 1480",
+      "image": "https://openaccess-cdn.clevelandart.org/1922.91/1922.91_web.jpg",
+      "url": "https://clevelandart.org/art/1922.91",
+      "type": "작품"
+    },
+    {
+      "id": "cma-107212",
+      "museum": "클리블랜드 미술관",
+      "title": "Elles: Woman In a Corset",
+      "artist": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+      "date": "1896",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.1204.10/1925.1204.10_web.jpg",
+      "url": "https://clevelandart.org/art/1925.1204.10",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108411",
+      "museum": "클리블랜드 미술관",
+      "title": "Roundel from a Blanket or Cover",
+      "artist": "",
+      "date": "300s–400s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.141/1926.141_web.jpg",
+      "url": "https://clevelandart.org/art/1926.141",
+      "type": "작품"
+    },
+    {
+      "id": "cma-108417",
+      "museum": "클리블랜드 미술관",
+      "title": "Ornamental Shoulder Bands from a Tunic",
+      "artist": "",
+      "date": "500s",
+      "image": "https://openaccess-cdn.clevelandart.org/1926.145/1926.145_web.jpg",
+      "url": "https://clevelandart.org/art/1926.145",
+      "type": "작품"
+    },
+    {
+      "id": "cma-109234",
+      "museum": "클리블랜드 미술관",
+      "title": "Torso of a Woman",
+      "artist": "",
+      "date": "100 BCE–400 CE, or modern, before 1927?",
+      "image": "https://openaccess-cdn.clevelandart.org/1927.383/1927.383_web.jpg",
+      "url": "https://clevelandart.org/art/1927.383",
+      "type": "작품"
+    },
+    {
+      "id": "cma-111117",
+      "museum": "클리블랜드 미술관",
+      "title": "The Four Continents",
+      "artist": "Christophe Philippe Oberkampf (French, 1738–1815), Jean-Baptiste Marie Hüet (French, 1745–1811)",
+      "date": "1790",
+      "image": "https://openaccess-cdn.clevelandart.org/1929.6/1929.6_web.jpg",
+      "url": "https://clevelandart.org/art/1929.6",
+      "type": "작품"
+    },
+    {
+      "id": "cma-112826",
+      "museum": "클리블랜드 미술관",
+      "title": "The Drinking Customs of Society or Worship of Bacchus",
+      "artist": "George Cruikshank (British, 1792–1878), Charles Mottram (British, 1807–1876)",
+      "date": "1864",
+      "image": "https://openaccess-cdn.clevelandart.org/1931.434/1931.434_web.jpg",
+      "url": "https://clevelandart.org/art/1931.434",
+      "type": "작품"
+    },
+    {
+      "id": "cma-113499",
+      "museum": "클리블랜드 미술관",
+      "title": "Hair-Pipe Necklace",
+      "artist": "",
+      "date": "early 1900s",
+      "image": "https://openaccess-cdn.clevelandart.org/1932.50/1932.50_web.jpg",
+      "url": "https://clevelandart.org/art/1932.50",
+      "type": "작품"
+    },
+    {
+      "id": "cma-114235",
+      "museum": "클리블랜드 미술관",
+      "title": "Qur'an Manuscript Folio",
+      "artist": "",
+      "date": "1300s",
+      "image": "https://openaccess-cdn.clevelandart.org/1933.480/1933.480_web.jpg",
+      "url": "https://clevelandart.org/art/1933.480",
+      "type": "작품"
+    },
+    {
+      "id": "cma-115871",
+      "museum": "클리블랜드 미술관",
+      "title": "Splinter Beach\r\n",
+      "artist": "George Bellows (American, 1882–1925)",
+      "date": "1916",
+      "image": "https://openaccess-cdn.clevelandart.org/1936.582/1936.582_web.jpg",
+      "url": "https://clevelandart.org/art/1936.582",
+      "type": "작품"
+    },
+    {
+      "id": "cma-119682",
+      "museum": "클리블랜드 미술관",
+      "title": "Mummy Bundle \"Mask\"",
+      "artist": "",
+      "date": "200–1 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.520/1940.520_web.jpg",
+      "url": "https://clevelandart.org/art/1940.520",
+      "type": "작품"
+    },
+    {
+      "id": "cma-125852",
+      "museum": "클리블랜드 미술관",
+      "title": "Stenciled Velvet",
+      "artist": "Dorothy Marshall Hornblower (American, 1886–1968), Tiffany Studios (United States, New York, 1902–32)",
+      "date": "c. 1902–10",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.102/1948.102_web.jpg",
+      "url": "https://clevelandart.org/art/1948.102",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130762",
+      "museum": "클리블랜드 미술관",
+      "title": "Band with Trophy Heads",
+      "artist": "",
+      "date": "100 BCE–700 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.475/1953.475_web.jpg",
+      "url": "https://clevelandart.org/art/1953.475",
+      "type": "작품"
+    },
+    {
+      "id": "cma-131990",
+      "museum": "클리블랜드 미술관",
+      "title": "St. John on the Island of Patmos",
+      "artist": "Virgil Solis (German, 1514–1562)",
+      "date": "c. 1545–55",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.565/1954.565_web.jpg",
+      "url": "https://clevelandart.org/art/1954.565",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133662",
+      "museum": "클리블랜드 미술관",
+      "title": "Tiger in the Jungle",
+      "artist": "Paul Elie Ranson (French, 1862–1909), Andre Marty (French, b. 1857)",
+      "date": "1893",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.280/1956.280_web.jpg",
+      "url": "https://clevelandart.org/art/1956.280",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133681",
+      "museum": "클리블랜드 미술관",
+      "title": "Christ",
+      "artist": "Odilon Redon (French, 1840–1916), Lemercier & Cie.",
+      "date": "1887",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.298/1956.298_web.jpg",
+      "url": "https://clevelandart.org/art/1956.298",
+      "type": "작품"
+    },
+    {
+      "id": "cma-134850",
+      "museum": "클리블랜드 미술관",
+      "title": "Snuff Box (Tabatière) with Portrait of Marie-Thérèse of Austria",
+      "artist": "Jean Petitot (Swiss, 1607–1691), Charles Le Bastier (French)",
+      "date": "miniature, c. 1676; box, 1775–76",
+      "image": "https://openaccess-cdn.clevelandart.org/1957.405/1957.405_web.jpg",
+      "url": "https://clevelandart.org/art/1957.405",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135083",
+      "museum": "클리블랜드 미술관",
+      "title": "Snuff Box (Tabatière)",
+      "artist": "Francois Guillaume Tiron (French)",
+      "date": "1761–62",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.126/1958.126_web.jpg",
+      "url": "https://clevelandart.org/art/1958.126",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135323",
+      "museum": "클리블랜드 미술관",
+      "title": "White Mare",
+      "artist": "Winslow Homer (American, 1836–1910)",
+      "date": "c. 1868",
+      "image": "https://openaccess-cdn.clevelandart.org/1958.33/1958.33_web.jpg",
+      "url": "https://clevelandart.org/art/1958.33",
+      "type": "작품"
+    },
+    {
+      "id": "cma-135782",
+      "museum": "클리블랜드 미술관",
+      "title": "Strolling Actresses Dressing in a Barn",
+      "artist": "William Hogarth (British, 1697–1764)",
+      "date": "1738",
+      "image": "https://openaccess-cdn.clevelandart.org/1959.310/1959.310_web.jpg",
+      "url": "https://clevelandart.org/art/1959.310",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136268",
+      "museum": "클리블랜드 미술관",
+      "title": "Saint Francis Receiving the Stigmata",
+      "artist": "Niccolo Boldrini (Italian, c. 1500–after 1566), Titian (Italian, c. 1488–1576)",
+      "date": "1535–45",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.160/1960.160_web.jpg",
+      "url": "https://clevelandart.org/art/1960.160",
+      "type": "작품"
+    },
+    {
+      "id": "cma-138431",
+      "museum": "클리블랜드 미술관",
+      "title": "Door Lintel (Pare)",
+      "artist": "",
+      "date": "1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1962.350/1962.350_web.jpg",
+      "url": "https://clevelandart.org/art/1962.350",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140320",
+      "museum": "클리블랜드 미술관",
+      "title": "Square Jar with Birds and Flowers (lid)",
+      "artist": "",
+      "date": "late 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.277.b/1964.277.b_web.jpg",
+      "url": "https://clevelandart.org/art/1964.277.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-140326",
+      "museum": "클리블랜드 미술관",
+      "title": "Sheet of Sketches (recto)",
+      "artist": "Théodore Géricault (French, 1791–1824)",
+      "date": "1819",
+      "image": "https://openaccess-cdn.clevelandart.org/1964.28.a/1964.28.a_web.jpg",
+      "url": "https://clevelandart.org/art/1964.28.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142839",
+      "museum": "클리블랜드 미술관",
+      "title": "Bracelet",
+      "artist": "",
+      "date": "1700s",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.516/1966.516_web.jpg",
+      "url": "https://clevelandart.org/art/1966.516",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143818",
+      "museum": "클리블랜드 미술관",
+      "title": "Cover for a Standing Cup",
+      "artist": "",
+      "date": "1593",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.241.b/1968.241.b_web.jpg",
+      "url": "https://clevelandart.org/art/1968.241.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146195",
+      "museum": "클리블랜드 미술관",
+      "title": "Babur meeting with Sultan Ali Mirza at the Kohik River, from a Babur-nama (Memoirs of Babur)",
+      "artist": "",
+      "date": "c. 1590",
+      "image": "https://openaccess-cdn.clevelandart.org/1971.85/1971.85_web.jpg",
+      "url": "https://clevelandart.org/art/1971.85",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146878",
+      "museum": "클리블랜드 미술관",
+      "title": "Green Parrot",
+      "artist": "",
+      "date": "c. 1820",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.285/1972.285_web.jpg",
+      "url": "https://clevelandart.org/art/1972.285",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147901",
+      "museum": "클리블랜드 미술관",
+      "title": "The Tomb of Nero",
+      "artist": "Giovanni Battista Piranesi (Italian, 1720–1778), Giovanni Bouchard (Italian, 1700-1850)",
+      "date": "1747–48",
+      "image": "https://openaccess-cdn.clevelandart.org/1974.255/1974.255_web.jpg",
+      "url": "https://clevelandart.org/art/1974.255",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148832",
+      "museum": "클리블랜드 미술관",
+      "title": "Footed Platter",
+      "artist": "",
+      "date": "1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1976.73/1976.73_web.jpg",
+      "url": "https://clevelandart.org/art/1976.73",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150910",
+      "museum": "클리블랜드 미술관",
+      "title": "Roundel from a Tunic with Palmette Tree",
+      "artist": "",
+      "date": "700s–800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.296/1982.296_web.jpg",
+      "url": "https://clevelandart.org/art/1982.296",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152502",
+      "museum": "클리블랜드 미술관",
+      "title": "Nissaka: The Night-Weeping Stone at Sayo no Nakayama, from the series The Fifty-Three Stations of the Tōkaidō",
+      "artist": "Utagawa Hiroshige (Japanese, 1797–1858)",
+      "date": "c. 1848–50",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.323/1985.323_web.jpg",
+      "url": "https://clevelandart.org/art/1985.323",
+      "type": "작품"
+    },
+    {
+      "id": "cma-159638",
+      "museum": "클리블랜드 미술관",
+      "title": "Village Scene (Southern France)",
+      "artist": "André Adolphe-Eugène Disdéri (French, 1819–1889)",
+      "date": "c. 1853",
+      "image": "https://openaccess-cdn.clevelandart.org/1996.352/1996.352_web.jpg",
+      "url": "https://clevelandart.org/art/1996.352",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160440",
+      "museum": "클리블랜드 미술관",
+      "title": "Young Girl Seated on Straw, Leaning on a Basket",
+      "artist": "Edmond Bacot (French, 1814–1875)",
+      "date": "1862",
+      "image": "https://openaccess-cdn.clevelandart.org/1998.273/1998.273_web.jpg",
+      "url": "https://clevelandart.org/art/1998.273",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161035",
+      "museum": "클리블랜드 미술관",
+      "title": "Female Peasant Carrying a Basket and Hay",
+      "artist": "Auguste Giraudon (French)",
+      "date": "c. 1870",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.27/1999.27_web.jpg",
+      "url": "https://clevelandart.org/art/1999.27",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161864",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of Giacomo Meyerbeer (1791–1864)",
+      "artist": "Adrien Tournachon (French, 1825–1903)",
+      "date": "1857",
+      "image": "https://openaccess-cdn.clevelandart.org/2001.151/2001.151_web.jpg",
+      "url": "https://clevelandart.org/art/2001.151",
+      "type": "작품"
+    },
+    {
+      "id": "cma-161865",
+      "museum": "클리블랜드 미술관",
+      "title": "Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu)",
+      "artist": "Richard Banner Oakeley (British, 1834–1914)",
+      "date": "1856–57",
+      "image": "https://openaccess-cdn.clevelandart.org/2001.152/2001.152_web.jpg",
+      "url": "https://clevelandart.org/art/2001.152",
+      "type": "작품"
+    },
+    {
+      "id": "cma-162450",
+      "museum": "클리블랜드 미술관",
+      "title": "Krishna quells the serpent Kaliya (verso), from a Kalighat album",
+      "artist": "",
+      "date": "c. 1890",
+      "image": "https://openaccess-cdn.clevelandart.org/2003.113.b/2003.113.b_web.jpg",
+      "url": "https://clevelandart.org/art/2003.113.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-163658",
+      "museum": "클리블랜드 미술관",
+      "title": "The Annunciation (folio 15 recto), from a Mirror of Holiness (Mir’at al-quds) of Father Jerome Xavier",
+      "artist": "",
+      "date": "1602–4",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.145.15.a/2005.145.15.a_web.jpg",
+      "url": "https://clevelandart.org/art/2005.145.15.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-164419",
+      "museum": "클리블랜드 미술관",
+      "title": "Peruvian Textiles: Mantle or Hanging, Loincloth, Turban, Padded Hat, Band with Tassels",
+      "artist": "",
+      "date": "1405–1640",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.5/2005.5_web.jpg",
+      "url": "https://clevelandart.org/art/2005.5",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169038",
+      "museum": "클리블랜드 미술관",
+      "title": "Man with Walking Stick",
+      "artist": "Auguste Giraudon's Artist (French)",
+      "date": "late 1870s",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.7/2010.7_web.jpg",
+      "url": "https://clevelandart.org/art/2010.7",
+      "type": "작품"
+    },
+    {
+      "id": "cma-169149",
+      "museum": "클리블랜드 미술관",
+      "title": "Two Shepherdesses Resting with Two Sheep",
+      "artist": "Auguste Giraudon's Artist (French)",
+      "date": "late 1870s",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.8/2010.8_web.jpg",
+      "url": "https://clevelandart.org/art/2010.8",
+      "type": "작품"
+    },
+    {
+      "id": "cma-170456",
+      "museum": "클리블랜드 미술관",
+      "title": "Bacchanales: Nymph Supported by Two Satyrs ",
+      "artist": "Jean-Honoré Fragonard (French, 1732–1806)",
+      "date": "1763",
+      "image": "https://openaccess-cdn.clevelandart.org/2012.64.1/2012.64.1_web.jpg",
+      "url": "https://clevelandart.org/art/2012.64.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130218",
+      "museum": "클리블랜드 미술관",
+      "title": "Shiva and Devi on Gajasura's hide",
+      "artist": "",
+      "date": "c. 1675–80",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.587/1952.587_web.jpg",
+      "url": "https://clevelandart.org/art/1952.587",
+      "type": "작품"
+    },
+    {
+      "id": "cma-101492",
+      "museum": "클리블랜드 미술관",
+      "title": "Virgin and Child",
+      "artist": "Pietro Lombardo (Italian, c. 1435–1515)",
+      "date": "c. 1475–1485",
+      "image": "https://openaccess-cdn.clevelandart.org/1920.273/1920.273_web.jpg",
+      "url": "https://clevelandart.org/art/1920.273",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130134",
+      "museum": "클리블랜드 미술관",
+      "title": "Lion",
+      "artist": "",
+      "date": "100s–200s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1952.514/1952.514_web.jpg",
+      "url": "https://clevelandart.org/art/1952.514",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143894",
+      "museum": "클리블랜드 미술관",
+      "title": "Bodhisattva of Compassion (Avalokiteshvara)",
+      "artist": "Choying Dorje, the Tenth Black Hat Karmapa (Tibetan, 1604–1674)",
+      "date": "1647–48 or 1658",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.280/1968.280_web.jpg",
+      "url": "https://clevelandart.org/art/1968.280",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147565",
+      "museum": "클리블랜드 미술관",
+      "title": "Necklace Bead and Pair of Pendants in the Shape of an Auspicious Symbol",
+      "artist": "",
+      "date": "c. 150 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.66/1973.66_web.jpg",
+      "url": "https://clevelandart.org/art/1973.66",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150022",
+      "museum": "클리블랜드 미술관",
+      "title": "Arion on a Sea Horse and Bacchante on a Panther (pair)",
+      "artist": "William Adolphe Bouguereau (French, 1825–1905)",
+      "date": "1855",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.238/1980.238_web.jpg",
+      "url": "https://clevelandart.org/art/1980.238",
+      "type": "작품"
+    },
+    {
+      "id": "cma-164661",
+      "museum": "클리블랜드 미술관",
+      "title": "Leaf from a Psalter and Prayerbook: Initial E with Ornamental Border Containing a Seated Satyr and a Bird Eating Grapes (recto) and Ornamental Border with Flowers and Squirrel (verso) (2 of 3 Excised Leaves)",
+      "artist": "",
+      "date": "c. 1524",
+      "image": "https://openaccess-cdn.clevelandart.org/2006.15/2006.15_web.jpg",
+      "url": "https://clevelandart.org/art/2006.15",
+      "type": "작품"
+    },
+    {
+      "id": "cma-122572",
+      "museum": "클리블랜드 미술관",
+      "title": "Altar Frontal: Scenes from the Childhood of Christ",
+      "artist": "",
+      "date": "c. 1500",
+      "image": "https://openaccess-cdn.clevelandart.org/1942.826/1942.826_web.jpg",
+      "url": "https://clevelandart.org/art/1942.826",
+      "type": "작품"
+    },
+    {
+      "id": "cma-134933",
+      "museum": "클리블랜드 미술관",
+      "title": "Children Dancing",
+      "artist": "Le Nain (French)",
+      "date": "c. 1650",
+      "image": "https://openaccess-cdn.clevelandart.org/1957.489/1957.489_web.jpg",
+      "url": "https://clevelandart.org/art/1957.489",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147521",
+      "museum": "클리블랜드 미술관",
+      "title": "The Little Milkmaid",
+      "artist": "Théodule Ribot (French, 1823–1891)",
+      "date": "c. 1865",
+      "image": "https://openaccess-cdn.clevelandart.org/1973.31/1973.31_web.jpg",
+      "url": "https://clevelandart.org/art/1973.31",
+      "type": "작품"
+    },
+    {
+      "id": "cma-151962",
+      "museum": "클리블랜드 미술관",
+      "title": "Striding Goat",
+      "artist": "",
+      "date": "c. 3200–3000 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1984.35/1984.35_web.jpg",
+      "url": "https://clevelandart.org/art/1984.35",
+      "type": "작품"
+    },
+    {
+      "id": "cma-94449",
+      "museum": "클리블랜드 미술관",
+      "title": "Sidelocks and Elements of Wig Decoration",
+      "artist": "",
+      "date": "1980–1801 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1914.795/1914.795_web.jpg",
+      "url": "https://clevelandart.org/art/1914.795",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95800",
+      "museum": "클리블랜드 미술관",
+      "title": "Small Sword",
+      "artist": "",
+      "date": "c. 1720–60",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1489/1916.1489_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1489",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95807",
+      "museum": "클리블랜드 미술관",
+      "title": "Pillow Sword",
+      "artist": "",
+      "date": "c. 1650",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1495/1916.1495_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1495",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95857",
+      "museum": "클리블랜드 미술관",
+      "title": "Close Helmet, from a Small Garniture, perhaps for Siegmund Friedrich, Freiherr von Herbertstein (d. 1621)",
+      "artist": "",
+      "date": "c. 1580",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1531/1916.1531_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1531",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95968",
+      "museum": "클리블랜드 미술관",
+      "title": "Dagger",
+      "artist": "",
+      "date": "late 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1713/1916.1713_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1713",
+      "type": "작품"
+    },
+    {
+      "id": "cma-95992",
+      "museum": "클리블랜드 미술관",
+      "title": "Crossbow",
+      "artist": "",
+      "date": "early 1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1916.1729/1916.1729_web.jpg",
+      "url": "https://clevelandart.org/art/1916.1729",
+      "type": "작품"
+    },
+    {
+      "id": "cma-99068",
+      "museum": "클리블랜드 미술관",
+      "title": "Snaphance Pistol",
+      "artist": "",
+      "date": "1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1918.68/1918.68_web.jpg",
+      "url": "https://clevelandart.org/art/1918.68",
+      "type": "작품"
+    },
+    {
+      "id": "cma-101377",
+      "museum": "클리블랜드 미술관",
+      "title": "Arched Sistrum",
+      "artist": "",
+      "date": "380–343 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1920.1990/1920.1990_web.jpg",
+      "url": "https://clevelandart.org/art/1920.1990",
+      "type": "작품"
+    },
+    {
+      "id": "cma-110241",
+      "museum": "클리블랜드 미술관",
+      "title": "Guardian Griffin",
+      "artist": "",
+      "date": "1150–1175",
+      "image": "https://openaccess-cdn.clevelandart.org/1928.861.1/1928.861.1_web.jpg",
+      "url": "https://clevelandart.org/art/1928.861.1",
+      "type": "작품"
+    },
+    {
+      "id": "cma-119454",
+      "museum": "클리블랜드 미술관",
+      "title": "Christ in the Garden of Gethsemane and The Kiss of Judas (pair)",
+      "artist": "Everhard Rensig (German), Gerhard Remisch (German)",
+      "date": "1522–1526",
+      "image": "https://openaccess-cdn.clevelandart.org/1940.340/1940.340_web.jpg",
+      "url": "https://clevelandart.org/art/1940.340",
+      "type": "작품"
+    },
+    {
+      "id": "cma-130958",
+      "museum": "클리블랜드 미술관",
+      "title": "Mounted Rock Crystal",
+      "artist": "",
+      "date": "500s-600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1953.640/1953.640_web.jpg",
+      "url": "https://clevelandart.org/art/1953.640",
+      "type": "작품"
+    },
+    {
+      "id": "cma-132329",
+      "museum": "클리블랜드 미술관",
+      "title": "Inkwell and Candlestick with the Infant Hercules Killing the Serpents",
+      "artist": "Severo da Ravenna (Italian, c. 1496–c. 1543)",
+      "date": "c. 1510–20",
+      "image": "https://openaccess-cdn.clevelandart.org/1954.798/1954.798_web.jpg",
+      "url": "https://clevelandart.org/art/1954.798",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133706",
+      "museum": "클리블랜드 미술관",
+      "title": "Spouted Pitcher",
+      "artist": "",
+      "date": "300–600 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.32/1956.32_web.jpg",
+      "url": "https://clevelandart.org/art/1956.32",
+      "type": "작품"
+    },
+    {
+      "id": "cma-136523",
+      "museum": "클리블랜드 미술관",
+      "title": "Flower Stand (Jardinière)",
+      "artist": "Pierre Philippe Thomire (French, 1751–1843)",
+      "date": "c. 1800",
+      "image": "https://openaccess-cdn.clevelandart.org/1960.94/1960.94_web.jpg",
+      "url": "https://clevelandart.org/art/1960.94",
+      "type": "작품"
+    },
+    {
+      "id": "cma-142998",
+      "museum": "클리블랜드 미술관",
+      "title": "Enamel Plaque from the Altar Frontal of Saint Martin at Orense (Spain)",
+      "artist": "",
+      "date": "1174–1213 (probably before 1188)",
+      "image": "https://openaccess-cdn.clevelandart.org/1966.735/1966.735_web.jpg",
+      "url": "https://clevelandart.org/art/1966.735",
+      "type": "작품"
+    },
+    {
+      "id": "cma-143964",
+      "museum": "클리블랜드 미술관",
+      "title": "Engaged Capital with a Fantastic Creature and Three Birds",
+      "artist": "",
+      "date": "early 1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1968.34/1968.34_web.jpg",
+      "url": "https://clevelandart.org/art/1968.34",
+      "type": "작품"
+    },
+    {
+      "id": "cma-146975",
+      "museum": "클리블랜드 미술관",
+      "title": "Bird with Human Head, possibly Hermes",
+      "artist": "",
+      "date": "c. 200s–300s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.365/1972.365_web.jpg",
+      "url": "https://clevelandart.org/art/1972.365",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147012",
+      "museum": "클리블랜드 미술관",
+      "title": "Cylindrical Container with Cover (Lian)",
+      "artist": "",
+      "date": "100 BCE–100 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.44.a/1972.44.a_web.jpg",
+      "url": "https://clevelandart.org/art/1972.44.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147013",
+      "museum": "클리블랜드 미술관",
+      "title": "Cylindrical Container with Cover (Lian)",
+      "artist": "",
+      "date": "100 BCE–100 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1972.44.b/1972.44.b_web.jpg",
+      "url": "https://clevelandart.org/art/1972.44.b",
+      "type": "작품"
+    },
+    {
+      "id": "cma-147715",
+      "museum": "클리블랜드 미술관",
+      "title": "Portrait of John VIII Palaeologus, Emperor of Constantinople, 1424-1428 (obverse) and (reverse)",
+      "artist": "Pisanello (Italian, Ferrara, c. 1395–1455)",
+      "date": "c. 1438–39",
+      "image": "https://openaccess-cdn.clevelandart.org/1974.109/1974.109_web.jpg",
+      "url": "https://clevelandart.org/art/1974.109",
+      "type": "작품"
+    },
+    {
+      "id": "cma-148991",
+      "museum": "클리블랜드 미술관",
+      "title": "Giraffe Head",
+      "artist": "",
+      "date": "c. 1540–1296 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.146/1977.146_web.jpg",
+      "url": "https://clevelandart.org/art/1977.146",
+      "type": "작품"
+    },
+    {
+      "id": "cma-149951",
+      "museum": "클리블랜드 미술관",
+      "title": "Winged Chimera (Bixie)",
+      "artist": "",
+      "date": "400s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1980.184/1980.184_web.jpg",
+      "url": "https://clevelandart.org/art/1980.184",
+      "type": "작품"
+    },
+    {
+      "id": "cma-150988",
+      "museum": "클리블랜드 미술관",
+      "title": "Chair or Bed Leg with the God Bes",
+      "artist": "",
+      "date": "1540–1296 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1982.42/1982.42_web.jpg",
+      "url": "https://clevelandart.org/art/1982.42",
+      "type": "작품"
+    },
+    {
+      "id": "cma-152437",
+      "museum": "클리블랜드 미술관",
+      "title": "Landscape with Boaters",
+      "artist": "Kimura Kenkadō (Japanese, 1736–1802)",
+      "date": "late 1700s–early 1800s",
+      "image": "https://openaccess-cdn.clevelandart.org/1985.265/1985.265_web.jpg",
+      "url": "https://clevelandart.org/art/1985.265",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154259",
+      "museum": "클리블랜드 미술관",
+      "title": "Face from a Cosmetic Spoon",
+      "artist": "",
+      "date": "1391–1353 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1988.7/1988.7_web.jpg",
+      "url": "https://clevelandart.org/art/1988.7",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154727",
+      "museum": "클리블랜드 미술관",
+      "title": "Mit Rahina Ware Vessel",
+      "artist": "",
+      "date": "200–100 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.31/1989.31_web.jpg",
+      "url": "https://clevelandart.org/art/1989.31",
+      "type": "작품"
+    },
+    {
+      "id": "cma-154769",
+      "museum": "클리블랜드 미술관",
+      "title": "Plaque with a Male Head",
+      "artist": "",
+      "date": "100s CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1989.346/1989.346_web.jpg",
+      "url": "https://clevelandart.org/art/1989.346",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155538",
+      "museum": "클리블랜드 미술관",
+      "title": "Ballgame Palma",
+      "artist": "",
+      "date": "c. 900–1100",
+      "image": "https://openaccess-cdn.clevelandart.org/1990.249/1990.249_web.jpg",
+      "url": "https://clevelandart.org/art/1990.249",
+      "type": "작품"
+    },
+    {
+      "id": "cma-155788",
+      "museum": "클리블랜드 미술관",
+      "title": "Ceremonial Axe (Fu)",
+      "artist": "",
+      "date": "c. 1900–1500 BCE",
+      "image": "https://openaccess-cdn.clevelandart.org/1991.115/1991.115_web.jpg",
+      "url": "https://clevelandart.org/art/1991.115",
+      "type": "작품"
+    },
+    {
+      "id": "cma-156522",
+      "museum": "클리블랜드 미술관",
+      "title": "Chariot Canopy Shaft",
+      "artist": "",
+      "date": "202 BCE–9 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1992.233/1992.233_web.jpg",
+      "url": "https://clevelandart.org/art/1992.233",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160196",
+      "museum": "클리블랜드 미술관",
+      "title": "Hunchback Seated on a Stool",
+      "artist": "",
+      "date": "c. 600–800",
+      "image": "https://openaccess-cdn.clevelandart.org/1998.115/1998.115_web.jpg",
+      "url": "https://clevelandart.org/art/1998.115",
+      "type": "작품"
+    },
+    {
+      "id": "cma-160921",
+      "museum": "클리블랜드 미술관",
+      "title": "Container with Deity Head and Winged Attendants",
+      "artist": "",
+      "date": "600–1000 (Thermoluminescence date, 730–1190)",
+      "image": "https://openaccess-cdn.clevelandart.org/1999.2/1999.2_web.jpg",
+      "url": "https://clevelandart.org/art/1999.2",
+      "type": "작품"
+    },
+    {
+      "id": "cma-115050",
+      "museum": "클리블랜드 미술관",
+      "title": "Storm Clouds",
+      "artist": "John Henry Twachtman (American, 1853–1902)",
+      "date": "1880",
+      "image": "https://openaccess-cdn.clevelandart.org/1935.217/1935.217_web.jpg",
+      "url": "https://clevelandart.org/art/1935.217",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124166",
+      "museum": "클리블랜드 미술관",
+      "title": "Shamsa (recto) from right folio from a double-page frontispiece of a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025)",
+      "artist": "",
+      "date": "c. 1444",
+      "image": "https://openaccess-cdn.clevelandart.org/1945.169.a/1945.169.a_web.jpg",
+      "url": "https://clevelandart.org/art/1945.169.a",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153753",
+      "museum": "클리블랜드 미술관",
+      "title": "An Effect of the Sun, Normandy",
+      "artist": "Gustave Le Gray (French, 1820–1884)",
+      "date": "c. 1856",
+      "image": "https://openaccess-cdn.clevelandart.org/1987.54/1987.54_web.jpg",
+      "url": "https://clevelandart.org/art/1987.54",
+      "type": "작품"
+    },
+    {
+      "id": "cma-133816",
+      "museum": "클리블랜드 미술관",
+      "title": "Design for a Candelabrum, Allegorical Figure of Abundance, Ornamental Relief Design",
+      "artist": "Bernardo Parentino (Italian)",
+      "date": "c. 1490s",
+      "image": "https://openaccess-cdn.clevelandart.org/1956.41/1956.41_web.jpg",
+      "url": "https://clevelandart.org/art/1956.41",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144286",
+      "museum": "클리블랜드 미술관",
+      "title": "Landscape in the Style of Dong Yuan and Juran",
+      "artist": "Gong Xian (Chinese, 1599–1689)",
+      "date": "c. 1650",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.123/1969.123_web.jpg",
+      "url": "https://clevelandart.org/art/1969.123",
+      "type": "작품"
+    },
+    {
+      "id": "cma-124800",
+      "museum": "클리블랜드 미술관",
+      "title": "Vessel with Abstract Heads",
+      "artist": "",
+      "date": "100 BCE–700 CE",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.279/1946.279_web.jpg",
+      "url": "https://clevelandart.org/art/1946.279",
+      "type": "작품"
+    },
+    {
+      "id": "cma-144283",
+      "museum": "클리블랜드 미술관",
+      "title": "Hevajra and Consort",
+      "artist": "",
+      "date": "1600s",
+      "image": "https://openaccess-cdn.clevelandart.org/1969.120/1969.120_web.jpg",
+      "url": "https://clevelandart.org/art/1969.120",
+      "type": "작품"
+    },
+    {
+      "id": "cma-153608",
+      "museum": "클리블랜드 미술관",
+      "title": "Naga Finial",
+      "artist": "",
+      "date": "1100s",
+      "image": "https://openaccess-cdn.clevelandart.org/1987.14.1/1987.14.1_web.jpg",
+      "url": "https://clevelandart.org/art/1987.14.1",
       "type": "작품"
     }
   ]
