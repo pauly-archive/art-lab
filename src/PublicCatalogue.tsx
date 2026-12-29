@@ -1,3 +1,4 @@
+import { CollectionGuide, ExhibitionWorks, hasWorks } from './CollectionGuide';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { isArrayOf, useStored } from './store';
@@ -92,14 +93,15 @@ export function PublicCatalogue() {
     {found ? <>
       <PageHeader title={found.title} desc={found.museum + ' / ' + typeLabel(found)} />
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)]">
-        <figure className="min-w-0">
+        {hasWorks(found.id) ? <ExhibitionWorks id={found.id} /> : <figure className="min-w-0">
           <ArtImage key={found.id+artworkImage(found,true)} item={found} large />
           {artworkImage(found) ? <figcaption className="muted mt-2 text-xs">{imageCredit(found)} <a href={found.url} className="link" target="_blank" rel="noreferrer">출처 확인</a>{found.commons ? <> / <a href={found.commons.source} className="link" target="_blank" rel="noreferrer">이미지 출처</a></> : null}</figcaption> : null}
-        </figure>
+        </figure>}
         <section className="min-w-0">
           <dl className="divide-y divide-[var(--border)] border-y border-[var(--border)] text-sm">
             {[[found.type==='전시'?'전시 정보':'작가',found.artist],['제작 시기 또는 기간',found.date],['소장 기관',found.museum]].filter(([,v])=>v).map(([label,value])=><div className="grid grid-cols-[6rem_1fr] gap-2 py-2" key={label}><dt className="muted">{label}</dt><dd>{value}</dd></div>)}
           </dl>
+          <CollectionGuide id={found.id} />
           <ItemRecord item={found} record={saved.find(r=>r.id===found.id)} toggle={()=>toggle(found)} onNote={note=>setSaved(prev=>prev.map(r=>r.id===found.id?{...r,note}:r))}/>
           {selectedIndex >= 0 ? <div className="mt-5 flex flex-wrap gap-2">
             {previousItem ? <Link className="btn" to={detailLink(previousItem.id)}>이전 작품</Link> : null}

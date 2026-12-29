@@ -1,0 +1,979 @@
+{
+  "guides": {
+    "cma-94979": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 90.5 x 78 x 6.5 cm"
+    },
+    "cma-102578": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 180.6 x 188.6 x 11 cm"
+    },
+    "cma-92937": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 110 x 140.5 x 8.5 cm"
+    },
+    "cma-151904": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 117 x 167 x 6.5 cm"
+    },
+    "cma-110180": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 84.5 x 102 x 6.5 cm"
+    },
+    "cma-141639": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Unframed: 101.6 x 162.6 cm"
+    },
+    "cma-149112": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 60 x 67.5 x 6 cm"
+    },
+    "cma-135299": {
+      "material": "oil on fabric",
+      "culture": "Netherlands",
+      "size": "Framed: 72.5 x 73.5 x 8.5 cm"
+    },
+    "cma-93014": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 132.5 x 193.5 x 13 cm"
+    },
+    "cma-135382": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 128.3 x 105.7 x 14.6 cm"
+    },
+    "cma-128391": {
+      "material": "oil on canvas",
+      "culture": "Netherlands",
+      "size": "Framed: 124.5 x 142.5 x 7 cm"
+    },
+    "cma-140161": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 97.2 x 82.2 x 6.4 cm"
+    },
+    "cma-125104": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 103 x 233.5 x 7 cm"
+    },
+    "cma-138464": {
+      "material": "oil on canvas",
+      "culture": "France",
+      "size": "Framed: 221 x 282 x 10 cm"
+    },
+    "cma-127571": {
+      "material": "oil on canvas",
+      "culture": "Italy",
+      "size": "Framed: 135.9 x 128 x 8.6 cm"
+    },
+    "cma-109245": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 88 x 87.5 x 9 cm"
+    },
+    "cma-160885": {
+      "material": "oil on canvas",
+      "culture": "Netherlands",
+      "size": "Framed: 139 x 109 x 5.5 cm"
+    },
+    "cma-140408": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 74.9 x 101 x 10.2 cm"
+    },
+    "cma-117032": {
+      "material": "oil on wood",
+      "culture": "Italy, Florence",
+      "size": "Framed: 208 x 171 x 12.5 cm"
+    },
+    "cma-135428": {
+      "material": "oil, originally on wood, transferred to masonite",
+      "culture": "Germany",
+      "size": "Framed: 133 x 185.5 x 7.3 cm"
+    },
+    "cma-131819": {
+      "material": "oil on canvas",
+      "culture": "Flanders",
+      "size": "Framed: 266.5 x 184 x 12 cm"
+    },
+    "cma-150389": {
+      "material": "oil on canvas",
+      "culture": "France",
+      "size": "Framed: 103.5 x 135.3 x 13.3 cm"
+    },
+    "cma-148758": {
+      "material": "oil on canvas",
+      "culture": "Italy, Naples",
+      "size": "Framed: 233.5 x 184 x 12 cm"
+    },
+    "cma-138359": {
+      "material": "oil on canvas",
+      "culture": "Netherlands",
+      "size": "Framed: 81 x 70.5 x 7.5 cm"
+    },
+    "cma-137259": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 112.4 x 93 x 12.1 cm"
+    },
+    "cma-98268": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 153 x 144 x 7 cm"
+    },
+    "cma-122351": {
+      "material": "oil on canvas",
+      "culture": "England, 19th century",
+      "size": "Framed: 123.5 x 153.5 x 12 cm"
+    },
+    "cma-126769": {
+      "material": "oil on fabric",
+      "culture": "France, late 19th-early 20th Century",
+      "size": "Framed: 183 x 203 x 4.5 cm"
+    },
+    "cma-149410": {
+      "material": "oil on canvas",
+      "culture": "France",
+      "size": "Framed: 123.8 x 106 x 7 cm"
+    },
+    "cma-135661": {
+      "material": "oil on canvas",
+      "culture": "Flanders",
+      "size": "Framed: 261 x 225 x 11 cm"
+    },
+    "cma-135214": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 99.5 x 73 x 8 cm"
+    },
+    "cma-97155": {
+      "material": "oil on canvas",
+      "culture": "Northern Italy, late 16th century",
+      "size": "Framed: 132 x 173 x 10.5 cm"
+    },
+    "cma-134072": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 111.4 x 137.5 x 12.1 cm"
+    },
+    "cma-125249": {
+      "material": "oil on fabric",
+      "culture": "Netherlands",
+      "size": "Framed: 104.5 x 124.5 x 7.6 cm"
+    },
+    "cma-124089": {
+      "material": "oil on wood",
+      "culture": "Netherlands",
+      "size": "Framed: 97.8 x 83.8 x 6.4 cm"
+    },
+    "cma-136510": {
+      "material": "oil on canvas",
+      "culture": "France, late 19th century-early 20th century",
+      "size": "Framed: 204.9 x 430.3 x 6 cm"
+    },
+    "cma-155783": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 67 x 78 x 7.5 cm"
+    },
+    "cma-136911": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 125.4 x 186.7 x 9.2 cm"
+    },
+    "cma-147017": {
+      "material": "oil on canvas",
+      "culture": "England, 19th century",
+      "size": "Framed: 89 x 105.5 x 11.5 cm"
+    },
+    "cma-143602": {
+      "material": "oil on canvas",
+      "culture": "Netherlands",
+      "size": "Framed: 123 x 157 x 9.5 cm"
+    },
+    "cma-135539": {
+      "material": "vizille alabaster",
+      "culture": "Netherlands, active Dijon, 15th century",
+      "size": "Overall: 41.1 x 17.6 x 11 cm"
+    },
+    "cma-149768": {
+      "material": "oil on panel",
+      "culture": "Flanders, Bruges",
+      "size": "Unframed: 40.2 x 12.5 cm"
+    },
+    "cma-156112": {
+      "material": "inlaid wood (mahogany?), cast and gilded bronze mounts, inlays of ivory or bone, metal, and mother-of-pearl (marine mussels or pearl oysters)",
+      "culture": "France, Paris",
+      "size": "Overall: 71.5 x 67.1 x 41.3 cm"
+    },
+    "cma-111811": {
+      "material": "Bronze",
+      "culture": "South India, Tamil Nadu, Chola period (900–1200s)",
+      "size": "Overall: 113 x 102 x 30 cm"
+    },
+    "cma-149665": {
+      "material": "oil on fabric",
+      "culture": "Switzerland",
+      "size": "Framed: 132.1 x 102.9 x 8.3 cm"
+    },
+    "cma-155665": {
+      "material": "ceramic",
+      "culture": "South Italian, Lucanian",
+      "size": "Diameter of mouth: 49.9 cm"
+    },
+    "cma-122338": {
+      "material": "oil on wood",
+      "culture": "Netherlands, Leuven, 15th century",
+      "size": "Framed: 75.2 x 69 x 8.5 cm"
+    },
+    "cma-123985": {
+      "material": "brass inlaid with silver",
+      "culture": "Iran, Seljuq period of Iran (1037–1194)",
+      "size": "Overall: 11.5 cm"
+    },
+    "cma-171296": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 94.9 x 154.6 x 12.1 cm"
+    },
+    "cma-148753": {
+      "material": "pastel on gray wove paper",
+      "culture": "France, early 20th Century",
+      "size": "Unframed: 72 x 92 cm"
+    },
+    "cma-106841": {
+      "material": "gilt-silver and translucent enamels",
+      "culture": "France, Paris",
+      "size": "Overall: 33.8 x 25.4 x 26 cm"
+    },
+    "cma-135920": {
+      "material": "lindenwood with polychromy and gilding",
+      "culture": "Germany, Würzburg, 16th century",
+      "size": "Overall: 93.8 x 38.5 x 21.8 cm"
+    },
+    "cma-147938": {
+      "material": "oil on canvas",
+      "culture": "Italy",
+      "size": "Framed: 147.5 x 120 x 5 cm"
+    },
+    "cma-128392": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 166 x 204 x 16.5 cm"
+    },
+    "cma-128842": {
+      "material": "oil on canvas",
+      "culture": "France",
+      "size": "Framed: 140.3 x 119.1 x 7 cm"
+    },
+    "cma-98823": {
+      "material": "bronze with traces of gilding",
+      "culture": "Korea, Joseon dynasty (1392–1910)",
+      "size": "Overall: 40.6 x 16.5 x 54.6 cm"
+    },
+    "cma-153603": {
+      "material": "oil on wood",
+      "culture": "Flanders",
+      "size": "Framed: 107 x 97 x 8 cm"
+    },
+    "cma-155860": {
+      "material": "oil on fabric",
+      "culture": "Austria",
+      "size": "Framed: 106.5 x 90.5 x 9 cm"
+    },
+    "cma-160289": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 249 x 134 x 9.5 cm"
+    },
+    "cma-142792": {
+      "material": "oil on canvas",
+      "culture": "Germany, 20th century",
+      "size": "Framed: 107.5 x 121 x 7 cm"
+    },
+    "cma-283088": {
+      "material": "Tempera and gold on wood panel (poplar)",
+      "culture": "Byzantium, Constantinople",
+      "size": "35.5 x 62.5 x 2.7 cm"
+    },
+    "cma-145412": {
+      "material": "Hinoki cypress wood with lacquer, metal staples and fittings",
+      "culture": "Japan, Kamakura period (1185–1333)",
+      "size": "Overall: 91.4 cm"
+    },
+    "cma-103366": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 90 x 78 x 8 cm"
+    },
+    "cma-119143": {
+      "material": "salins alabaster",
+      "culture": "Spanish, Burgundy, Dijon, 15th century",
+      "size": "Overall: 41 x 20.3 x 12.4 cm"
+    },
+    "cma-138885": {
+      "material": "ink, tempera, and gold on vellum",
+      "culture": "Flanders, Bruges and Ghent",
+      "size": "Codex: 23.5 x 17.3 x 4.8 cm"
+    },
+    "cma-140078": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 130 x 167.5 x 9.5 cm"
+    },
+    "cma-142560": {
+      "material": "brass with silver and copper inlay",
+      "culture": "India, Kashmir",
+      "size": "Overall: 98.1 cm"
+    },
+    "cma-129799": {
+      "material": "mixed media:  wood, gold alloy, pigment, shell inlay",
+      "culture": "Central Andes, North Coast, Chimú people, late Intermediate period",
+      "size": "Overall: 60.4 x 95 cm"
+    },
+    "cma-148021": {
+      "material": "gilt bronze with silver and copper inlay",
+      "culture": "Western Himalayas",
+      "size": "Overall: 39.4 x 14 x 7.6 cm"
+    },
+    "cma-122349": {
+      "material": "oil on canvas",
+      "culture": "England, 18th century",
+      "size": "Framed: 224.5 x 201.3 x 11.4 cm"
+    },
+    "cma-98627": {
+      "material": "bronze",
+      "culture": "France",
+      "size": "with base: 182.2 x 66.4 x 47 cm"
+    },
+    "cma-145450": {
+      "material": "oil on canvas",
+      "culture": "Netherlands",
+      "size": "Framed: 89.5 x 80.5 x 6.5 cm"
+    },
+    "cma-149146": {
+      "material": "hammered silver soldered together, with chased decoration",
+      "culture": "China, Yuan (1271-1368) or early Ming dynasty (1368-1644)",
+      "size": "Overall: 16 cm"
+    },
+    "cma-127239": {
+      "material": "stone, pigment",
+      "culture": "Central Mexico, Aztec style, 13th-16th century",
+      "size": "Overall: 31.1 x 24.1 x 30.5 cm"
+    },
+    "cma-146148": {
+      "material": "oil on canvas",
+      "culture": "France",
+      "size": "Unframed: 38 x 46.2 cm"
+    },
+    "cma-113202": {
+      "material": "tempera and oil on wood",
+      "culture": "Italy",
+      "size": "Framed: 184 x 186 x 9.5 cm"
+    },
+    "cma-172815": {
+      "material": "oil on canvas on panel-back stretcher",
+      "culture": "United States",
+      "size": "Framed: 135.3 x 181 x 15.6 cm"
+    },
+    "cma-145407": {
+      "material": "bronze",
+      "culture": "South India, Medieval period, Chola dynasty(10th-13th century)",
+      "size": "Overall: 50.8 x 25.4 x 17.8 cm"
+    },
+    "cma-122979": {
+      "material": "gypsum",
+      "culture": "Neo-Assyrian (911–609 BCE), Iraq, Nimrud, Northwest Palace, reign of Ashurnasirpal II (883–859 BCE)",
+      "size": "Overall: 229.9 x 137 cm"
+    },
+    "cma-137198": {
+      "material": "porcelain with underglaze painted decoration",
+      "culture": "China, Jiangxi Province, Jingdezhen, Yuan dynasty (1271–1368)",
+      "size": "Diameter of mouth: 15.6 cm"
+    },
+    "cma-145463": {
+      "material": "oil on canvas",
+      "culture": "Italy",
+      "size": "Framed: 202.5 x 270 x 9 cm"
+    },
+    "cma-159234": {
+      "material": "tempera with gold on panel",
+      "culture": "Italy, Pisa",
+      "size": "Framed: 186.6 x 160.7 x 12.7 cm"
+    },
+    "cma-106088": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 111 x 160 x 12 cm"
+    },
+    "cma-115405": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 95.5 x 113 x 7 cm"
+    },
+    "cma-135310": {
+      "material": "oil on fabric",
+      "culture": "Netherlands",
+      "size": "Framed: 81 x 66.7 x 7.3 cm"
+    },
+    "cma-152834": {
+      "material": "walnut",
+      "culture": "America, Pennsylvania, Philadelphia?, 19th century",
+      "size": "Overall: 290.4 x 211.4 x 69.4 cm"
+    },
+    "cma-130130": {
+      "material": "Pale greenish-white jade",
+      "culture": "China, Qing dynasty (1644–1911), Qianlong period (1736–95)",
+      "size": "Diameter of mouth: 10.3 cm"
+    },
+    "cma-144743": {
+      "material": "oil on canvas",
+      "culture": "France",
+      "size": "Framed: 118 x 92.5 x 6 cm"
+    },
+    "cma-149041": {
+      "material": "silver",
+      "culture": "France, Paris",
+      "size": ""
+    },
+    "cma-114974": {
+      "material": "chloritic schist",
+      "culture": "Northeastern India, Bihar, Tetravan, Pala Period (750-1197)",
+      "size": "Overall: 94 cm"
+    },
+    "cma-153765": {
+      "material": "wood",
+      "culture": "Africa, Central Africa, Cameroon, Bangwa Kingdom",
+      "size": "Overall: 92.1 x 20.3 cm"
+    },
+    "cma-168322": {
+      "material": "tempera and gold on wood",
+      "culture": "Republic of Venice, Kingdom of Candia, Candia (Heraklion, Crete, Greece) or Byzantine Empire, Constantinople (Istanbul, Turkey)",
+      "size": "Unframed: 96 x 70 cm"
+    },
+    "cma-129216": {
+      "material": "nielloed silver plaques within gilt-silver borders",
+      "culture": "Italy, Florence",
+      "size": "Overall: 41.6 x 29.6 x 1.6 cm"
+    },
+    "cma-136944": {
+      "material": "sandstone",
+      "culture": "Central India",
+      "size": "Overall: 160.7 x 67 cm"
+    },
+    "cma-149101": {
+      "material": "red sandstone",
+      "culture": "India, Mathura, Kushan period",
+      "size": "Overall: 80 x 22.9 x 24 cm"
+    },
+    "cma-112876": {
+      "material": "gold, cloisonné enamel, porphyry, gems, pearls, niello, wood core",
+      "culture": "Germany, Lower Saxony?, Romanesque period, 11th century",
+      "size": "Overall: 10.5 x 27.5 x 21 cm"
+    },
+    "cma-141644": {
+      "material": "marble",
+      "culture": "Anatolia, late Roman-early Christian",
+      "size": "Overall: 41.5 x 36 x 18.5 cm"
+    },
+    "cma-147084": {
+      "material": "Gilt bronze with silver, stones, and pigment",
+      "culture": "China, Ming dynasty (1368-1644), Yongle reign (1403-1424)",
+      "size": "Overall: 43.6 cm"
+    },
+    "cma-137298": {
+      "material": "ceramic mosaic",
+      "culture": "Iran, Isfahan, in the style of the Safavid period (1501–1722)",
+      "size": "Mihrab: 290.7 x 245.3 cm"
+    },
+    "cma-147480": {
+      "material": "greenstone, pigment",
+      "culture": "Mexico, Gulf Coast, Classic Veracruz style (600-1100)",
+      "size": "Overall: 41.5 x 37.5 x 11 cm"
+    },
+    "cma-147155": {
+      "material": "wood",
+      "culture": "Japan, Kamakura period (1185–1333)",
+      "size": "Average: 106.7 cm"
+    },
+    "cma-135185": {
+      "material": "oil on fabric",
+      "culture": "France, late 19th-early 20th Century",
+      "size": "Framed: 87.5 x 106.5 x 7 cm"
+    },
+    "cma-152017": {
+      "material": "Earthenware with carved and applied decoration",
+      "culture": "Japan, Jōmon period (c. 10,500–300 BCE)",
+      "size": "height: 61 cm"
+    },
+    "cma-121188": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 106.7 x 89.2 x 8.9 cm"
+    },
+    "cma-123168": {
+      "material": "oil on canvas",
+      "culture": "France, late 19th–early 20th century",
+      "size": "Framed: 160.5 x 119 x 9.5 cm"
+    },
+    "cma-94136": {
+      "material": "boxwood with inscription inlaid in Egyptian blue",
+      "culture": "Egypt, New Kingdom (1540–1069 BCE), Dynasty 18, reign of Amenhotep II (1425–1400 BCE)",
+      "size": "Overall: 2.2 x 21 x 3.6 cm"
+    },
+    "cma-141935": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 172.5 x 142.5 x 14 cm"
+    },
+    "cma-136217": {
+      "material": "oil on canvas",
+      "culture": "Spain",
+      "size": "Framed: 201 x 256 x 10 cm"
+    },
+    "cma-135420": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 96.5 x 81.3 x 5.4 cm"
+    },
+    "cma-130939": {
+      "material": "jade (nephrite)",
+      "culture": "Northeast China, Neolithic period, probably Hongshan culture (4700–2920 BCE)",
+      "size": "14.6 x 6 x 4.1 cm"
+    },
+    "cma-144495": {
+      "material": "Wood, plant fibers, paint, and iron",
+      "culture": "Africa, West Africa, Burkina Faso, possibly Bwa-style maker",
+      "size": "Overall: 69.8 cm"
+    },
+    "cma-161427": {
+      "material": "glazed earthenware, sancai (three-color) ware",
+      "culture": "China, probably Shaanxi province, Xi'an, Tang dynasty (618-907)",
+      "size": "Overall: 92.3 x 43.8 x 41.9 cm"
+    },
+    "cma-114684": {
+      "material": "oil on wood",
+      "culture": "Flanders, Bruges",
+      "size": "Framed: 41.3 x 31.4 x 4.1 cm"
+    },
+    "cma-147519": {
+      "material": "stone",
+      "culture": "Mexico, Gulf Coast, Classic Veracruz style (600-1100)",
+      "size": "Overall: 49.2 x 23.5 x 11.4 cm"
+    },
+    "cma-119326": {
+      "material": "Silver, Wood",
+      "culture": "America",
+      "size": "with handle: 14.5 x 24.4 cm"
+    },
+    "cma-144280": {
+      "material": "serpentinite",
+      "culture": "Egypt, Greco-Roman period (332 BCE–395 CE), Ptolemaic dynasty (305–30 BCE)",
+      "size": "Overall: 53 x 19 x 59 cm"
+    },
+    "cma-142298": {
+      "material": "oil on linen",
+      "culture": "France",
+      "size": "Framed: 74.5 x 91.5 x 11 cm"
+    },
+    "cma-129300": {
+      "material": "oil on canvas",
+      "culture": "United States",
+      "size": "Framed: 152 x 127 x 9.5 cm"
+    },
+    "cma-93992": {
+      "material": "limestone",
+      "culture": "China, Hebei province, Eastern Wei dynasty (534-550)",
+      "size": "Overall: 77.5 x 44.4 cm"
+    },
+    "cma-145473": {
+      "material": "oil on canvas",
+      "culture": "France",
+      "size": "Framed: 68.5 x 89 x 6.5 cm"
+    },
+    "cma-130360": {
+      "material": "marble",
+      "culture": "Greece, Archaic period",
+      "size": "Overall: 62.5 cm"
+    },
+    "cma-165154": {
+      "material": "granite",
+      "culture": "South India, Tamil Nadu, Chola dynasty, late 10th - early 11th century",
+      "size": "Overall: 162.6 x 48 cm"
+    },
+    "cma-125101": {
+      "material": "cast gold",
+      "culture": "Panama, Darién or Venado Beach region, Openwork style, 5th-8th Century",
+      "size": "Overall: 7.8 x 5.3 x 2.3 cm"
+    },
+    "cma-93984": {
+      "material": "gessoed and painted sycamore fig",
+      "culture": "Egypt, Thebes, Third Intermediate (1069–715 BCE), Dynasties 21–22",
+      "size": "Overall: 208 x 68 cm"
+    },
+    "cma-149105": {
+      "material": "oil on canvas",
+      "culture": "Italy",
+      "size": "Framed: 76.2 x 9.6 cm"
+    },
+    "cma-149107": {
+      "material": "oil on canvas",
+      "culture": "Italy",
+      "size": "Framed: 76.2 x 9.6 cm"
+    },
+    "cma-108541": {
+      "material": "oil on canvas",
+      "culture": "Spain",
+      "size": "Framed: 160 x 131 x 7.5 cm"
+    },
+    "cma-102549": {
+      "material": "glazed terracotta",
+      "culture": "Italy, Florence",
+      "size": "Overall: 174 x 96 x 27 cm"
+    },
+    "cma-170235": {
+      "material": "oil on copper",
+      "culture": "Austria",
+      "size": "Framed: 55.6 x 73.3 cm"
+    },
+    "cma-108544": {
+      "material": "pastel on brown paper",
+      "culture": "France",
+      "size": "Sheet: 68.8 x 56.8 cm"
+    },
+    "cma-137194": {
+      "material": "silver gilt",
+      "culture": "Iran, Sasanian Empire (224–651 CE)",
+      "size": "Overall: 4.6 x 20.8 cm"
+    },
+    "cma-125103": {
+      "material": "alabaster, traces of polychromy",
+      "culture": "Germany, Würzburg, late 15th Century",
+      "size": "Overall: 37.8 x 28.1 x 15.9 cm"
+    },
+    "cma-149108": {
+      "material": "oil on canvas",
+      "culture": "Italy",
+      "size": "Framed: 76.2 x 9.6 cm"
+    },
+    "cma-137319": {
+      "material": "limestone",
+      "culture": "France, Saint-Aignan-sur-Cher, 12th century",
+      "size": "Overall: 72.4 x 68.6 x 36.2 cm"
+    },
+    "cma-173641": {
+      "material": "oil on fabric",
+      "culture": "France",
+      "size": "Framed: 204 x 156 x 15 cm"
+    },
+    "cma-97165": {
+      "material": "tempera and gold on wood",
+      "culture": "Italy, Florence",
+      "size": "Framed: 46.5 x 143.5 x 7 cm"
+    },
+    "cma-117824": {
+      "material": "hammered and cut gold",
+      "culture": "Peru, North Coast, Chongoyape(?), Chavín style (900-200 BCE)",
+      "size": "Overall: 12.5 x 13.8 cm"
+    },
+    "cma-145960": {
+      "material": "oil on wood",
+      "culture": "Germany",
+      "size": "Framed: 32.4 x 32.4 x 4.5 cm"
+    },
+    "cma-110232": {
+      "material": "Greek marble",
+      "culture": "Italy, Rome, Roman Empire",
+      "size": "Overall: 210 cm"
+    },
+    "cma-132367": {
+      "material": "tempera and gold on wood",
+      "culture": "Italy, Tuscany",
+      "size": "Framed: 196.2 x 68.6 x 9.5 cm"
+    }
+  },
+  "related": {
+    "cma-exhi-705279": [
+      {
+        "id": "cma-122979",
+        "title": "Saluting Protective Spirit",
+        "image": "https://openaccess-cdn.clevelandart.org/1943.246/1943.246_web.jpg",
+        "url": "https://www.clevelandart.org/art/1943.246",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "883–859 BCE",
+        "artist": "",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-94136",
+        "title": "Paint Box of Vizier Amenemope",
+        "image": "https://openaccess-cdn.clevelandart.org/1914.680/1914.680_web.jpg",
+        "url": "https://www.clevelandart.org/art/1914.680",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "c. 1427–1401 BCE",
+        "artist": "",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-125103",
+        "title": "Saint Jerome and the Lion (From the former Church of St. Peter in Erfurt)",
+        "image": "https://openaccess-cdn.clevelandart.org/1946.82/1946.82_web.jpg",
+        "url": "https://www.clevelandart.org/art/1946.82",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "c. 1495",
+        "artist": "Tilman Riemenschneider (German, active Würzburg, c. 1460–1531)",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-677239": [
+      {
+        "id": "cma-149041",
+        "title": "Covered Tureen on Stand (Pot-à-oille)",
+        "image": "https://openaccess-cdn.clevelandart.org/1977.182/1977.182_web.jpg",
+        "url": "https://www.clevelandart.org/art/1977.182",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1735–38",
+        "artist": "Juste-Aurèle Meissonnier (French, 1695–1750)",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-130150",
+        "title": "Fountain with Two Tritons Blowing Conch Shells",
+        "image": "https://openaccess-cdn.clevelandart.org/1952.529/1952.529_web.jpg",
+        "url": "https://www.clevelandart.org/art/1952.529",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "c. 1736",
+        "artist": "François Boucher (French, 1703–1770)",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-119220",
+        "title": "Candelabrum Pair ",
+        "image": "https://openaccess-cdn.clevelandart.org/1940.14/1940.14_web.jpg",
+        "url": "https://www.clevelandart.org/art/1940.14",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1757–1758",
+        "artist": "François Thomas Germain (French, 1726–1791)",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-686413": [
+      {
+        "id": "cma-149683",
+        "title": "Arhat",
+        "image": "https://openaccess-cdn.clevelandart.org/1979.71/1979.71_web.jpg",
+        "url": "https://www.clevelandart.org/art/1979.71",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1235",
+        "artist": "",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-310353",
+        "title": "The Fourth King of Hell",
+        "image": "https://openaccess-cdn.clevelandart.org/2019.224/2019.224_web.jpg",
+        "url": "https://www.clevelandart.org/art/2019.224",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "late 1300s",
+        "artist": "",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-152212",
+        "title": "Basin with Inscribed Figures and Calligraphy",
+        "image": "https://openaccess-cdn.clevelandart.org/1985.112/1985.112_web.jpg",
+        "url": "https://www.clevelandart.org/art/1985.112",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1100s–1200s",
+        "artist": "",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-699057": [
+      {
+        "id": "cma-173965",
+        "title": "Lighthouse Village (also known as Cape Elizabeth)",
+        "image": "https://openaccess-cdn.clevelandart.org/1930.851/1930.851_web.jpg",
+        "url": "https://www.clevelandart.org/art/1930.851",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1929",
+        "artist": "Edward Hopper (American, 1882–1967)",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-131337",
+        "title": "Boy with Anchor",
+        "image": "https://openaccess-cdn.clevelandart.org/1954.128/1954.128_web.jpg",
+        "url": "https://www.clevelandart.org/art/1954.128",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1873",
+        "artist": "Winslow Homer (American, 1836–1910)",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-707773": [
+      {
+        "id": "cma-153374",
+        "title": "King Bana in his court, from an Usha-Aniruddha",
+        "image": "https://openaccess-cdn.clevelandart.org/1986.62/1986.62_web.jpg",
+        "url": "https://www.clevelandart.org/art/1986.62",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "c. 1760–70",
+        "artist": "",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-113026",
+        "title": "The heroine who waits anxiously for her absent lover (Utka Nayika)",
+        "image": "https://openaccess-cdn.clevelandart.org/1932.118/1932.118_web.jpg",
+        "url": "https://www.clevelandart.org/art/1932.118",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "c. 1800",
+        "artist": "",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-115987",
+        "title": "Bhima’s consultation with the astrologer, from a Nala-Damayanti",
+        "image": "https://openaccess-cdn.clevelandart.org/1936.684/1936.684_web.jpg",
+        "url": "https://www.clevelandart.org/art/1936.684",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "c. 1790–1800",
+        "artist": "",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-540653": [
+      {
+        "id": "cma-95272",
+        "title": "Gardener's House at Antibes",
+        "image": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_web.jpg",
+        "url": "https://www.clevelandart.org/art/1916.1044",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1888",
+        "artist": "Claude Monet (French, 1840–1926)",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-705668": [
+      {
+        "id": "cma-146144",
+        "title": "Scenes from Essays in Idleness",
+        "image": "https://openaccess-cdn.clevelandart.org/1971.43.1/1971.43.1_web.jpg",
+        "url": "https://www.clevelandart.org/art/1971.43.1",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "late 1700s–early 1800s",
+        "artist": "Matsumura Goshun (Japanese, 1752–1811)",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-146145",
+        "title": "Scenes from Essays in Idleness",
+        "image": "https://openaccess-cdn.clevelandart.org/1971.43.2/1971.43.2_web.jpg",
+        "url": "https://www.clevelandart.org/art/1971.43.2",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "late 1700s–early 1800s",
+        "artist": "Matsumura Goshun (Japanese, 1752–1811)",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-149685",
+        "title": "Reverberations of Taiga",
+        "image": "https://openaccess-cdn.clevelandart.org/1979.73/1979.73_web.jpg",
+        "url": "https://www.clevelandart.org/art/1979.73",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "mid-1700s–1802",
+        "artist": "Aoki Shukuya (Japanese, d. 1802)",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-705729": [
+      {
+        "id": "cma-86491",
+        "title": "The Bread Line",
+        "image": "https://openaccess-cdn.clevelandart.org/2015.161/2015.161_web.jpg",
+        "url": "https://www.clevelandart.org/art/2015.161",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1926",
+        "artist": "Max Kalish (American, born Russia [now Belarus], 1891–1945)",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-144960",
+        "title": "Scepter in the Shape of a Ruyi Fungus",
+        "image": "https://openaccess-cdn.clevelandart.org/1970.155/1970.155_web.jpg",
+        "url": "https://www.clevelandart.org/art/1970.155",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1700s",
+        "artist": "",
+        "imageLicense": "CC0"
+      },
+      {
+        "id": "cma-140200",
+        "title": "Daoist Immortal Lü Dongbin",
+        "image": "https://openaccess-cdn.clevelandart.org/1964.193/1964.193_web.jpg",
+        "url": "https://www.clevelandart.org/art/1964.193",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "1662–1722",
+        "artist": "",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-703224": [
+      {
+        "id": "cma-127182",
+        "title": "Orphrey Band: The Tree of Jesse",
+        "image": "https://openaccess-cdn.clevelandart.org/1949.503/1949.503_web.jpg",
+        "url": "https://www.clevelandart.org/art/1949.503",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "c. 1350",
+        "artist": "",
+        "imageLicense": "CC0"
+      }
+    ],
+    "cma-exhi-718856": [
+      {
+        "id": "cma-169523",
+        "title": "Bag with Human Face",
+        "image": "https://openaccess-cdn.clevelandart.org/2011.35/2011.35_web.jpg",
+        "url": "https://www.clevelandart.org/art/2011.35",
+        "type": "작품",
+        "museum": "클리블랜드 미술관",
+        "date": "600–1000",
+        "artist": "",
+        "imageLicense": "CC0"
+      }
+    ]
+  }
+}
