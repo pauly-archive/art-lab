@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:37:10.433061+00:00",
+  "updatedAt": "2026-12-31T01:05:39.201098+00:00",
   "items": [
     {
       "id": "met-436535",
@@ -3690,6 +3690,16 @@
       "image": "https://images.metmuseum.org/CRDImages/es/web-large/DP162240.jpg",
       "url": "https://www.metmuseum.org/art/collection/search/202614",
       "type": "작품"
+    },
+    {
+      "id": "met-48147",
+      "museum": "메트로폴리탄 미술관",
+      "title": "Cup",
+      "artist": "",
+      "date": "",
+      "image": "https://images.metmuseum.org/CRDImages/as/web-large/62780.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/48147",
+      "type": "한국 작품"
     }
   ]
 }
